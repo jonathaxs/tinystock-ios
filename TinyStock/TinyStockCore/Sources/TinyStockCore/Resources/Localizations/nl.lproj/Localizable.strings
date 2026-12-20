@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/nl.lproj/Localizable.strings
+
+  Propósito: Dutch UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Pakketten";
+"tab.sales" = "Agenda";
+"tab.reports" = "Rapporten";
+"tab.settings" = "Instellingen";
+
+
+/* MARK: - Common actions */
+"common.save" = "Opslaan";
+"common.apply" = "Toepassen";
+"common.cancel" = "Annuleren";
+"common.done" = "Gereed";
+"common.edit" = "Bewerken";
+"common.delete" = "Verwijderen";
+"common.ok" = "OK";
+"keyboard.previous" = "Vorig veld";
+"keyboard.next" = "Volgend veld";
+"common.close" = "Sluiten";
+"common.decrease" = "Verlagen";
+"common.increase" = "Verhogen";
+"common.clear" = "Wissen";
+
+
+/* MARK: - Products */
+"products.empty.title" = "Nog geen producten";
+"products.empty.message" = "Voeg je eerste product toe om je voorraad bij te houden.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Product toevoegen";
+"product.form.section.prices" = "Prijzen";
+"product.form.name" = "Naam of categorie";
+"product.form.costPrice" = "Kostprijs";
+"product.form.salePrice" = "Verkoopprijs";
+"product.form.unitProfit" = "Winst per stuk";
+"product.form.title.edit" = "Product bewerken";
+"products.details" = "Details bekijken";
+"product.details.title" = "Details";
+"product.details.stock" = "Voorraad";
+"product.details.totalStock" = "Totale voorraad";
+"product.details.potentialRevenue" = "Omzet";
+"product.details.potentialProfit" = "Winst";
+"product.details.potentialFooter" = "Gebaseerd op de huidige voorraad en geregistreerde prijzen, zonder kosten van verkoopkanalen.";
+"product.form.photo.choose" = "Foto kiezen";
+"product.form.photo.change" = "Foto wijzigen";
+"product.form.photo.remove" = "Foto verwijderen";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "Dit product verwijderen?";
+"product.error.emptyName" = "Voer een naam in voor het product.";
+"product.error.duplicateName" = "Er bestaat al een product met deze naam in deze winkel.";
+"product.error.negativeCostPrice" = "De productiekosten kunnen niet negatief zijn.";
+"product.error.negativeSalePrice" = "De verkoopprijs kan niet negatief zijn.";
+"variant.error.emptyName" = "Voer een naam in voor de variant.";
+"variant.error.duplicateName" = "Er bestaat al een variant met deze naam voor dit product.";
+"variant.error.negativeQuantity" = "Het aantal van de variant kan niet negatief zijn.";
+"variant.error.productMismatch" = "Deze variant hoort bij een ander product.";
+"stock.error.invalidQuantity" = "Voer een aantal groter dan nul in.";
+"stock.error.negativeBalance" = "De voorraad kan niet negatief worden.";
+"stock.error.noChange" = "Het nieuwe aantal is gelijk aan de huidige voorraad.";
+"stock.error.quantityOverflow" = "Dit aantal overschrijdt de ondersteunde voorraadlimiet.";
+"stock.error.productMismatch" = "Deze variant hoort bij een ander product.";
+"stock.error.movementMismatch" = "Deze voorraadmutatie hoort bij een andere variant.";
+"stock.error.alreadyReversed" = "Deze voorraadmutatie is al teruggedraaid.";
+"stock.error.reversalNotAllowed" = "Een terugboeking kan niet rechtstreeks worden teruggedraaid.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "Vandaag";
+"sales.day.yesterday" = "Gisteren";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "Nieuwe verkoop";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Kies een product voordat je bevestigt.";
+"sale.error.invalidQuantity" = "Het aantal moet minstens één stuk zijn.";
+"sale.error.insufficientStock" = "Er zijn nog maar %1$d stuks van %2$@ op voorraad.";
+"sale.error.invalidChannelFeePercentage" = "De kanaalkosten moeten tussen 0% en 100% liggen.";
+"sale.error.mixedStores" = "Voeg producten uit dezelfde winkel toe.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Contant";
+"payment.card" = "Kaart";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "Nog geen gegevens";
+"reports.placeholder.message" = "Rapporten verschijnen hier zodra je bestellingen registreert.";
+"reports.period.today" = "Vandaag";
+"reports.period.sevenDays" = "7 dagen";
+"reports.period.month" = "Maand";
+"reports.period.all" = "Alles";
+"reports.period.custom" = "Aangepast";
+"reports.period.label" = "Periode";
+"reports.custom.title" = "Aangepaste periode";
+"reports.custom.start" = "Begindatum";
+"reports.custom.end" = "Einddatum";
+"reports.custom.invalid" = "De einddatum kan niet vóór de begindatum liggen.";
+"reports.received.title" = "Ontvangen bestellingen in deze periode";
+"reports.metric.revenue" = "Bestelwaarde";
+"reports.metric.netProfit" = "Geschatte nettowinst";
+"reports.metric.orders" = "Ontvangen bestellingen";
+"reports.metric.units" = "Stuks";
+"reports.metric.cost" = "Productiekosten";
+"reports.metric.fees" = "Kanaalkosten";
+"reports.activity.title" = "Activiteit in deze periode";
+"reports.activity.dispatched" = "Verzonden";
+"reports.activity.completed" = "Voltooid";
+"reports.activity.cancelled" = "Geannuleerd";
+"reports.operation.title" = "Actuele status";
+"reports.operation.toProduce" = "Te produceren";
+"reports.operation.readyToShip" = "Verzendklaar";
+"reports.operation.overdue" = "Te laat";
+"reports.operation.shipped" = "Verzonden";
+"reports.operation.openCalendar" = "Opent de Agenda met dit filter.";
+"reports.count.orders.one" = "%d bestelling";
+"reports.count.orders.other" = "%d bestellingen";
+"reports.count.units.one" = "%@ stuk";
+"reports.count.units" = "%@ stuks";
+"reports.daily.title" = "Per dag";
+"reports.daily.profit" = "Nettowinst: %@";
+"reports.empty.period.title" = "Geen verkopen in deze periode";
+"reports.empty.period.message" = "Kies een andere periode of registreer een nieuwe verkoop.";
+"reports.bestSellers.title" = "Meest verkocht";
+"reports.bestSellers.units.one" = "%@ stuk verkocht";
+"reports.bestSellers.units.other" = "%@ stuks verkocht";
+"reports.channels.title" = "Per verkoopkanaal";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "Dit bestand is geen geldige TinyStock-back-up.";
+"backup.error.unsupportedVersion" = "Deze back-up is gemaakt met een incompatibele versie van TinyStock.";
+"settings.backup.file.section" = "Lokaal";
+"settings.backup.export" = "Back-up exporteren";
+"settings.backup.import" = "Back-up importeren";
+"settings.backup.section.footer" = "Het JSON-bestand bevat alle winkels, foto's, producten, varianten, voorraadgeschiedenis en bestellingen.";
+"settings.backup.import.confirm.title" = "Huidige gegevens vervangen?";
+"settings.backup.import.confirm.message.v2" = "Deze back-up bevat %1$d winkels, %2$d producten, %3$d varianten en %4$d bestellingen. Alle huidige gegevens in TinyStock worden vervangen.";
+"settings.backup.import.confirm.legacy" = "Deze oudere back-up bevat %1$d producten en %2$d verkopen. De geselecteerde winkel wordt vervangen en de gegevens worden omgezet naar het huidige formaat.";
+"settings.backup.import.confirm.action" = "Back-up herstellen";
+"settings.backup.success.title" = "Back-up voltooid";
+"settings.backup.export.success" = "De TinyStock-back-up is geëxporteerd.";
+"settings.backup.import.success" = "De TinyStock-back-up is hersteld.";
+"settings.backup.restore.legacy.success" = "De oudere back-up is hersteld en omgezet naar het huidige formaat.";
+"settings.backup.error.title" = "Back-up mislukt";
+"icloud.error.unavailable" = "iCloud Drive is niet beschikbaar. Controleer je Apple Account en de instellingen voor iCloud Drive.";
+"icloud.error.downloadTimeout" = "De iCloud-back-up kon niet op tijd worden gedownload. Probeer het opnieuw.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Nu back-up maken";
+"settings.backup.icloud.restore" = "Back-up herstellen";
+"settings.backup.icloud.unavailable" = "iCloud Drive niet beschikbaar";
+"settings.backup.icloud.unavailable.footer" = "Log in bij je Apple Account en schakel iCloud Drive in om cloudback-ups te gebruiken.";
+"settings.backup.icloud.noBackup" = "Er is nog geen handmatige back-up opgeslagen op iCloud Drive.";
+"settings.backup.icloud.lastBackup" = "Laatste back-up: %@";
+"settings.backup.icloud.restore.confirm.title" = "iCloud-back-up herstellen?";
+"settings.backup.icloud.restore.confirm.message" = "De iCloud-back-up wordt gecontroleerd voordat de huidige gegevens in TinyStock worden vervangen.";
+"settings.backup.icloud.save.success" = "De TinyStock-back-up is opgeslagen op iCloud Drive.";
+"settings.backup.icloud.restore.success" = "De iCloud-back-up is hersteld.";
+"backup.legacy.variant.default" = "Standaard";
+
+
+/* MARK: - Stores */
+"store.default.name" = "Mijn winkel";
+"store.error.emptyName" = "Voer een naam in voor de winkel.";
+"store.error.duplicateName" = "Er bestaat al een winkel met deze naam.";
+"store.error.lastActiveStore" = "Behoud minstens één actieve winkel.";
+"store.error.archivedStore" = "Kies een actieve winkel.";
+"store.error.trashedStore" = "Herstel deze winkel voordat je deze bewerkt.";
+"store.error.storeNotInTrash" = "Verplaats deze winkel naar de prullenmand voordat je deze definitief verwijdert.";
+"store.error.title" = "Winkel kon niet worden opgeslagen";
+"store.switcher.accessibility" = "Winkel kiezen";
+"store.form.title.new" = "Winkel toevoegen";
+"store.form.title.edit" = "Winkel bewerken";
+"store.form.section.identification" = "Identificatie";
+"store.form.name" = "Winkelnaam";
+"store.form.photo.choose" = "Winkelafbeelding kiezen";
+"store.form.photo.remove" = "Afbeelding verwijderen";
+"stores.title" = "Winkels";
+"stores.add" = "Winkel toevoegen";
+"stores.section.active" = "Actief";
+"stores.section.organization" = "Organisatie";
+"stores.section.footer" = "Elke winkel houdt zijn eigen producten, bestellingen en rapporten gescheiden.";
+"stores.archived.title" = "Gearchiveerde winkels";
+"stores.archived.empty.title" = "Geen gearchiveerde winkels";
+"stores.archived.empty.message" = "Winkels die je archiveert verschijnen hier.";
+"stores.trash.title" = "Prullenmand";
+"stores.trash.empty.title" = "Prullenmand is leeg";
+"stores.trash.empty.message" = "Winkels die naar de prullenmand zijn verplaatst blijven hier 30 dagen staan.";
+"stores.trash.footer" = "Winkels in de prullenmand worden na 30 dagen definitief verwijderd.";
+"stores.trash.expires" = "Wordt verwijderd op %@";
+"stores.archive" = "Archiveren";
+"stores.restore" = "Herstellen";
+"stores.moveToTrash" = "Naar prullenmand";
+"stores.deletePermanently" = "Definitief verwijderen";
+"stores.current" = "Huidige winkel";
+"stores.actions.accessibility" = "Acties voor %@";
+"stores.select.hint" = "Selecteert deze winkel.";
+"stores.error.title" = "De winkelbewerking kon niet worden voltooid";
+"stores.trash.confirm.title" = "Winkel naar de prullenmand verplaatsen?";
+"stores.trash.confirm.message" = "\"%@\" en alle bijbehorende gegevens blijven 30 dagen in de prullenmand staan voordat ze definitief worden verwijderd.";
+"stores.delete.confirm.title" = "Winkel definitief verwijderen?";
+"stores.delete.confirm.message" = "\"%@\" en alle bijbehorende gegevens worden definitief verwijderd:\n\nProducten: %@\nVarianten: %@\nVoorraadmutaties: %@\nBestellingen: %@\n\nActiviteiten die al in de iPhone-agenda zijn opgeslagen, worden niet gewijzigd. Deze actie kan niet ongedaan worden gemaakt.";
+"settings.store.manage" = "Winkels beheren";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "Kan de database niet openen";
+"app.error.dataStore.message" = "Sluit de app geforceerd af en open deze opnieuw. Als het probleem blijft bestaan, start je je apparaat opnieuw op.";
+"product.form.error.title" = "Kan product niet opslaan";
+"product.form.error.missingVariation" = "Voeg minstens één variant aan het product toe.";
+"product.form.error.multipleVariations" = "Een product met meerdere varianten kan deze niet verbergen.";
+"product.form.variant.title" = "Variant";
+"product.form.variant.enabled" = "Heeft varianten";
+"product.form.variant.name" = "Variant of kleur";
+"product.form.variant.initialStock" = "Beginvoorraad";
+"product.form.variant.available" = "Huidige voorraad";
+"product.form.variant.disabled.footer" = "Zonder varianten blijft de voorraad op het product zelf staan.";
+"product.form.variant.multiple.footer" = "Meerdere bestaande varianten moeten ingeschakeld blijven om hun voorraad en geschiedenis te behouden.";
+"product.form.photo.camera" = "Foto maken";
+"product.form.photo.error" = "Deze foto kan niet worden gelezen. Kies een andere afbeelding.";
+"product.form.photo.permission" = "Toegang tot de camera is uitgeschakeld. Geef toegang in de iPhone-instellingen om een productfoto te maken.";
+"products.catalog.search" = "Zoeken op product of variant";
+"products.catalog.quantity" = "%@ op voorraad";
+"products.edit.hint" = "Opent de producteditor.";
+"product.form.variant.edit.hint" = "Opent de varianteditor.";
+"products.delete.stock.message" = "Het product, de varianten en voorraadmutaties worden verwijderd. Geregistreerde verkopen blijven bewaard. Dit kan niet ongedaan worden gemaakt.";
+"products.error.title" = "Kan product niet verwijderen";
+"stock.entry.navigationTitle" = "Aanvulling";
+"stock.entry.newVariant" = "Variant toevoegen";
+"stock.entry.new" = "Voorraad toevoegen";
+"product.variant.edit.title" = "Variant bewerken";
+"product.variant.edit.name" = "Naam";
+"product.variant.edit.stock" = "Voorraad";
+"product.variant.new.defaultFooter" = "Dit product heeft nog geen varianten. Bewerk het product en zet Heeft varianten aan voordat je er nog een toevoegt.";
+"stock.entry.quantity" = "Voorraadaanvulling";
+"stock.entry.note" = "Notitie";
+"stock.entry.error" = "Kan voorraadaanvulling niet registreren";
+"order.channel.direct" = "Directe verkoop";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "Overig";
+"order.channel.unknown" = "Onbekend kanaal";
+"order.fulfillment.readyStock" = "Uit voorraad";
+"order.fulfillment.production" = "Produceren";
+"order.status.new" = "Nieuw";
+"order.status.awaitingProduction" = "Wacht op productie";
+"order.status.inProduction" = "In productie";
+"order.status.readyToShip" = "Verzendklaar";
+"order.status.shipped" = "Verzonden";
+"order.status.completed" = "Voltooid";
+"order.status.cancelled" = "Geannuleerd";
+"order.item.error.quantity" = "Voer een aantal groter dan nul in.";
+"order.item.error.variant" = "Deze variant hoort niet bij het geselecteerde product en de winkel.";
+"order.item.error.prices" = "De productprijs en kostprijs moeten geldige, niet-negatieve bedragen zijn.";
+"order.error.empty" = "Voeg minstens één artikel aan de bestelling toe.";
+"order.error.store" = "Selecteer een beschikbare, niet-gearchiveerde winkel.";
+"order.error.product" = "Dit product is niet beschikbaar in de geselecteerde winkel.";
+"order.error.variant" = "Deze variant is niet beschikbaar voor het geselecteerde product.";
+"order.error.quantity" = "Voer een aantal groter dan nul in.";
+"order.error.quantityOverflow" = "Het totale aantal overschrijdt de ondersteunde limiet.";
+"order.error.stock" = "Je hebt %1$@ stuks van %2$@ (%3$@) aangevraagd, maar er zijn er maar %4$@ beschikbaar.";
+"order.error.money" = "De productprijzen of besteltotalen zijn ongeldig of overschrijden de ondersteunde limiet.";
+"order.error.fee" = "Voer kanaalkosten in tussen 0 en 100 procent.";
+"order.error.dates" = "Voer geldige bestel- en deadlinedata in.";
+"order.error.futureDate" = "De verkoopdatum kan niet in de toekomst liggen.";
+"order.error.shippingDate" = "De verzenddatum kan niet vóór de verkoopdatum liggen.";
+"order.error.productionRequired" = "Selecteer een productiedatum voor deze bestelling.";
+"order.error.productionDate" = "De productiedatum moet tussen de verkoop- en verzenddatum liggen.";
+"order.error.duplicate" = "Deze bestelling is al geregistreerd.";
+"stock.error.orderManaged" = "Deze mutatie hoort bij een bestelling. Annuleer de bestelling om het effect op de voorraad terug te draaien.";
+"product.error.activeOrders" = "Dit product heeft openstaande bestellingen. Voltooi of annuleer deze voordat je het verwijdert.";
+"order.form.title" = "Nieuwe verkoop";
+"order.form.save" = "Toevoegen";
+"order.form.error.title" = "Kan verkoop niet registreren";
+"order.form.section.product" = "Product";
+"order.form.noVariants" = "Voeg een variant aan dit product toe voordat je een verkoop registreert.";
+"order.form.variant.option" = "%1$@ (%2$@ beschikbaar)";
+"order.form.quantity" = "Aantal";
+"order.form.fulfillment" = "Afhandeling";
+"order.form.fulfillment.ready.footer" = "Gebruikt de beschikbare voorraad en zet de bestelling direct verzendklaar.";
+"order.form.fulfillment.production.footer" = "Laat de huidige voorraad ongewijzigd en zet de bestelling in de productiewachtrij.";
+"order.form.section.customer" = "Klant";
+"order.form.buyer" = "Klantnaam";
+"order.form.reference" = "Bestelreferentie (optioneel)";
+"order.form.section.dates" = "Data";
+"order.form.orderedAt" = "Verkoop";
+"order.form.productionDueAt" = "Productie";
+"order.form.shippingDueAt" = "Verzending";
+"order.form.section.channel" = "Verkoopkanaal";
+"order.form.channel" = "Kanaal";
+"order.form.customChannel" = "Kanaalnaam";
+"order.form.channelFee" = "Kanaalkosten";
+"order.form.section.summary" = "Overzicht";
+"order.form.total" = "Totaal";
+"order.form.fee" = "Kanaalkosten";
+"order.form.netProfit" = "Nettowinst";
+"order.form.section.notes" = "Notities";
+"order.form.note" = "Notitie (optioneel)";
+"order.management.error.unavailable" = "Deze bestelling is niet meer beschikbaar.";
+"order.management.error.editing" = "Verzonden, voltooide of geannuleerde bestellingen kunnen niet worden bewerkt.";
+"order.management.error.cancellation" = "Deze bestelling kan niet meer automatisch worden geannuleerd.";
+"order.management.error.data" = "De bestelling bevat gegevens die deze versie van TinyStock niet veilig kan wijzigen.";
+"order.management.error.stockHistory" = "De voorraadgeschiedenis komt niet overeen met deze bestelling. Er zijn geen wijzigingen aangebracht.";
+"order.management.error.quantityOverflow" = "Het terugzetten van deze bestelling zou de ondersteunde voorraadlimiet overschrijden.";
+"order.management.error.transition" = "Deze bestelling kan niet naar de geselecteerde status worden verplaatst.";
+"order.management.error.transitionDate" = "De statusdatum kan niet vóór de verkoop of de vorige stap liggen.";
+"order.queue.empty.title" = "Nog geen bestellingen";
+"order.queue.empty.message" = "Registreer een verkoop vanuit een product om deze aan deze wachtrij toe te voegen.";
+"order.queue.unknown" = "Onbekende status";
+"order.queue.untitled" = "Bestelling zonder artikelen";
+"order.queue.moreItems" = "%1$@ en nog %2$@";
+"order.queue.productionDate" = "Produceren uiterlijk %@";
+"order.queue.shippingDate" = "Verzenden uiterlijk %@";
+"order.queue.shippedDate" = "Verzonden op %@";
+"order.queue.completedDate" = "Voltooid op %@";
+"order.queue.cancelledDate" = "Geannuleerd op %@";
+"order.queue.orderDate" = "Verkocht op %@";
+"order.action.produced" = "Geproduceerd";
+"order.action.shipped" = "Verzonden";
+"order.action.completed" = "Voltooien";
+"order.action.cancel" = "Bestelling annuleren";
+"order.cancel.title" = "Deze bestelling annuleren?";
+"order.cancel.message" = "Artikelen uit voorraad worden weer toegevoegd aan hun varianten. Deze actie kan niet ongedaan worden gemaakt.";
+"order.cancel.reason" = "Reden (optioneel)";
+"order.operation.error.title" = "Kan bestelling niet bijwerken";
+"order.detail.title" = "Bestelling";
+"order.detail.open.hint" = "Opent de details van de bestelling.";
+"order.detail.status" = "Status";
+"order.detail.items" = "Artikelen";
+"order.detail.buyer" = "Koper";
+"order.detail.reference" = "Referentie";
+"order.detail.productionStartedAt" = "Productie gestart";
+"order.detail.producedAt" = "Geproduceerd";
+"order.detail.shippedAt" = "Verzonden";
+"order.detail.completedAt" = "Voltooid";
+"order.detail.cancelledAt" = "Geannuleerd";
+"order.detail.grossProfit" = "Brutowinst";
+"order.detail.additional" = "Aanvullende informatie";
+"order.detail.cancellationReason" = "Reden van annulering";
+"order.edit.title" = "Bestelling bewerken";
+"order.edit.items.footer" = "Product, variant, aantal en afhandeling blijven behouden van de oorspronkelijke verkoop.";
+"order.edit.tracking" = "Track & trace-code";
+
+// Calendario operacional
+"order.calendar.mode" = "Weergave";
+"order.calendar.day" = "Dag";
+"order.calendar.list" = "Lijst";
+"order.calendar.today" = "Vandaag";
+"order.calendar.previousMonth" = "Vorige maand";
+"order.calendar.nextMonth" = "Volgende maand";
+"order.calendar.dayCount" = "Bestellingen: %@";
+"order.calendar.filter" = "Bestellingen filteren";
+"order.calendar.filter.label" = "Tonen";
+"order.calendar.allStatuses" = "Alle bestellingen";
+"order.calendar.overdue" = "Te laat";
+"order.calendar.overdueBadge" = "Te laat";
+"order.calendar.empty" = "Geen bestellingen voor deze selectie";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Productie morgen klaar";
+"reminder.production.today" = "Productie vandaag klaar";
+"reminder.production.overdue" = "Productie te laat";
+"reminder.shipping.tomorrow" = "Verzending morgen";
+"reminder.shipping.today" = "Verzending vandaag";
+"reminder.shipping.overdue" = "Verzending te laat";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Bestelling";
+
+/* Notification settings */
+"notifications.title" = "Meldingen";
+"notifications.enabled" = "Herinneringen voor bestellingen";
+"notifications.scope" = "Alle actieve winkels op dit apparaat.";
+"notifications.permission" = "iOS-toestemming";
+"notifications.permission.status" = "Status";
+"notifications.permission.request" = "Meldingen toestaan";
+"notifications.permission.settings" = "Meldingsinstellingen openen";
+"notifications.authorization.notDetermined" = "Niet gevraagd";
+"notifications.authorization.denied" = "Geblokkeerd in iOS";
+"notifications.authorization.authorized" = "Toegestaan";
+"notifications.authorization.provisional" = "Stil bezorgen";
+"notifications.authorization.unknown" = "Niet beschikbaar";
+"notifications.stages" = "Fasen";
+"notifications.production" = "Productie";
+"notifications.shipping" = "Verzending";
+"notifications.when" = "Wanneer herinneren";
+"notifications.dayBefore" = "Dag vóór de deadline";
+"notifications.dueDay" = "Op de deadline";
+"notifications.overdue" = "Eerste dag te laat";
+"notifications.time" = "Tijdstip van herinnering";
+"notifications.time.footer" = "Herinneringen gebruiken deze lokale tijd, niet het tijdstip van de bestelling. De melding voor vertraging verschijnt maar één keer, op de dag na de deadline.";
+"notifications.sound" = "Geluid";
+"notifications.scheduled" = "Geplande herinneringen";
+"notifications.deferred" = "Wacht op ruimte";
+"notifications.capacity.footer" = "De eerstvolgende herinneringen krijgen voorrang. Open TinyStock regelmatig om de overige herinneringen in te plannen zodra er ruimte vrijkomt.";
+"notifications.retry" = "Opnieuw proberen";
+"notifications.error.preferences" = "Meldingsvoorkeuren konden niet worden geladen of opgeslagen. Stel je voorkeuren opnieuw in.";
+"notifications.error.permission" = "iOS kon het toestemmingsverzoek niet voltooien. Probeer het opnieuw.";
+"notifications.error.data" = "Bestellingen konden niet worden gelezen. Eerder geplande herinneringen zijn behouden.";
+"notifications.error.scheduling" = "Sommige herinneringen konden niet worden bijgewerkt. Probeer het opnieuw.";
+"notifications.order.unavailable" = "Bestelling niet beschikbaar of winkel gearchiveerd.";
+"notifications.order.error" = "De bestelling kon niet worden geopend. Probeer het opnieuw vanuit Agenda.";
+
+/* Settings */
+"settings.section.system" = "Systeem";
+"settings.section.about" = "Over";
+"settings.section.visual" = "Weergave";
+"settings.language" = "Taal";
+"settings.language.hint" = "Opent de app-instellingen op dit apparaat.";
+"settings.backup.title" = "Back-ups";
+"settings.appearance.title" = "Uiterlijk";
+"settings.appearance.mode.header" = "Modus";
+"settings.appearance.mode.system" = "Apparaat";
+"settings.appearance.mode.light" = "Licht";
+"settings.appearance.mode.dark" = "Donker";
+"settings.appearance.mode.hint" = "Tik om deze modus te gebruiken.";
+"settings.color.subtitle" = "Accentkleur die in de hele app wordt gebruikt";
+"settings.color.preview" = "Voorbeeld";
+"settings.color.preview.product" = "T-shirt";
+"settings.color.hint" = "Tik om deze kleur te gebruiken.";
+"accessibility.selected" = "Geselecteerd";
+"accessibility.notSelected" = "Niet geselecteerd";
+"color.green" = "Groen";
+"color.blue" = "Blauw";
+"color.purple" = "Paars";
+"color.red" = "Rood";
+"color.orange" = "Oranje";
+"color.yellow" = "Geel";
+"color.cyan" = "Cyaan";
+"color.pink" = "Roze";
+"settings.about.title" = "Over TinyStock";
+"settings.about.description" = "TinyStock helpt kleine ondernemers om producten, varianten, voorraad, bestellingen, productie en verzenddeadlines te organiseren.";
+"settings.about.developer" = "Ontwikkelaar";
+"settings.about.feedback" = "Feedback sturen";
+"settings.about.website" = "Website van de ontwikkelaar";
+"settings.about.versionBuild" = "Versie %1$@ (%2$@)";
+"settings.privacy.title" = "Privacy";
+"settings.privacy.local.title" = "Gegevens op dit apparaat";
+"settings.privacy.local.message" = "Producten, voorraad, winkels en bestellingen worden door TinyStock op je apparaat opgeslagen. TinyStock vereist geen account en stuurt deze gegevens niet naar de ontwikkelaar.";
+"settings.privacy.icloud.title" = "Apple-diensten";
+"settings.privacy.icloud.message" = "Wanneer je back-up- of synchronisatiefuncties gebruikt, kunnen gegevens worden opgeslagen in je persoonlijke iCloud-account en worden verwerkt volgens de instellingen van je Apple Account.";
+"settings.privacy.notifications.title" = "Meldingen";
+"settings.privacy.notifications.message" = "Herinneringen voor bestellingen worden lokaal door iOS gepland. De toestemming en bezorging van meldingen worden beheerd in de iOS-instellingen.";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone-agenda";
+"settings.calendar.export.section" = "Activiteiten exporteren";
+"settings.calendar.showExport" = "Exportopties tonen";
+"settings.calendar.showExport.footer" = "Wanneer dit is ingeschakeld, bieden geschikte bestellingen productie- en verzendactiviteiten aan om te exporteren.";
+"settings.calendar.privacy" = "Privacy";
+"settings.calendar.privacy.message" = "Elke activiteit wordt eerst bekeken in de editor van Apple Agenda voordat deze wordt opgeslagen. TinyStock leest je agenda's niet.";
+"calendar.export.section" = "iPhone-agenda";
+"calendar.export.production.action" = "Productie toevoegen";
+"calendar.export.shipping.action" = "Verzending toevoegen";
+"calendar.export.production.title" = "Produceren: %@";
+"calendar.export.shipping.title" = "Verzenden: %@";
+"calendar.export.subject.fallback" = "Bestelling";
+"calendar.export.subject.multiple" = "%1$@ + nog %2$d";
+"calendar.export.notes.store" = "Winkel: %@";
+"calendar.export.notes.buyer" = "Koper: %@";
+"calendar.export.notes.reference" = "Referentie: %@";
+"calendar.export.notes.channel" = "Verkoopkanaal: %@";
+"calendar.export.open.hint" = "Opent de Agenda-editor.";
+"stock.entry.notePlaceholder" = "Optioneel";
+"stock.entry.currentSummary" = "Huidige voorraad: %@";
+"stock.entry.resultSummary" = "Voorraad na aanvulling: %@";
+"product.form.unitProfitSummary" = "Winst per stuk: %@";
+"product.form.variants" = "Varianten";
+"order.form.section.reference" = "Bestelreferentie";
+"order.form.optional" = "Optioneel";
+"order.form.orderedAtTitle" = "Verkoopdatum";
+"order.form.productionDueAtTitle" = "Produceren uiterlijk";
+"order.form.shippingDueAtTitle" = "Verzenden uiterlijk";
+"product.details.potential" = "Als alle voorraad verkoopt";
+"products.mode" = "Weergave";
+"products.mode.products" = "Producten";
+"products.mode.variants" = "Varianten";
+"products.variants.noVariation" = "Geen variant";
+"products.actions" = "Productacties";
+"products.viewMode.showGrid" = "Weergeven als raster";
+"products.viewMode.showList" = "Weergeven als lijst";
+"products.grid.hint" = "Tik om acties te bekijken.";
+"store.switcher.current" = "Huidige winkel";
+"store.switcher.others" = "Winkel wisselen";
+
+/* MARK: - Home */
+"home.add" = "Toevoegen";
+"home.box.products" = "producten";
+"home.box.units" = "op voorraad";
+"home.box.hint" = "Laat zien wat elk getal betekent.";
+"home.box.a11y" = "Winkeloverzicht: %d producten, %d stuks op voorraad, %d bestellingen in productie, %d verzendklaar, %d verzonden";
+"home.box.info.title" = "Winkeloverzicht";
+"home.box.info.products" = "Producten";
+"home.box.info.units" = "Op voorraad";
+"home.box.info.production" = "In productie";
+"home.box.info.ready" = "Te verzenden";
+"home.box.info.shipped" = "Verzonden";
+"home.box.info.orders" = "Openstaande bestellingen";
+"home.box.info.catalog" = "Catalogus";
+"home.status.empty" = "Voeg een product toe om te beginnen";
+"home.status.overdue" = "Te late bestellingen: %d";
+"home.status.outOfStock" = "Uitverkochte producten: %d";
+"home.status.open" = "Openstaande bestellingen: %d";
+"home.status.allGood" = "Helemaal bij";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Aan de slag";
+"welcome.button.continue" = "Doorgaan";
+"welcome.button.skip" = "Overslaan";
+"welcome.button.back" = "Terug";
+"welcome.button.finish" = "TinyStock gebruiken";
+"welcome.start.restore" = "Back-up herstellen";
+"welcome.restore.icloud" = "Vanuit iCloud Drive";
+"welcome.restore.file" = "Uit een JSON-bestand";
+"welcome.step.start.title" = "Hallo!";
+"welcome.step.start.subtitle" = "TinyStock houdt de producten, voorraad en bestellingen van je kleine bedrijf overzichtelijk.";
+"welcome.step.store.title" = "Je winkel";
+"welcome.step.store.subtitle" = "Hoe heet je winkel? Je kunt dit overslaan en later wijzigen in Instellingen.";
+"welcome.store.field" = "Winkelnaam";
+"welcome.button.addNow" = "Nu toevoegen";
+"welcome.button.addProduct" = "Product toevoegen";
+"welcome.step.product.title" = "Je eerste product";
+"welcome.step.product.subtitle" = "Voeg iets toe wat je verkoopt. Het duurt nog geen minuut.";
+"welcome.product.photo.title" = "Foto";
+"welcome.product.photo.desc" = "Maak er nu een of kies er een uit je bibliotheek.";
+"welcome.product.price.title" = "Prijs en kostprijs";
+"welcome.product.price.desc" = "Met beide laat de app de winst van elke verkoop zien.";
+"welcome.product.stock.title" = "Voorraad";
+"welcome.product.stock.desc" = "Hoeveel stuks je nu hebt. Verkopen en aanvullingen werken dit automatisch bij.";
+"welcome.step.variants.title" = "Varianten";
+"welcome.step.variants.subtitle" = "Uitvoeringen van hetzelfde product, zoals kleur of maat. Elke variant heeft een eigen voorraad.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "Met varianten";
+"welcome.variants.with.desc" = "Een T-shirt in S, M en L, met voor elke maat een eigen aantal.";
+"welcome.variants.without.title" = "Zonder varianten";
+"welcome.variants.without.desc" = "Een product dat maar in één uitvoering bestaat. Zet in het formulier Heeft varianten uit.";
+"welcome.step.ready.title" = "Helemaal klaar";
+"welcome.step.ready.subtitle" = "Voordat je begint, zie je hier waar je je verkopen en deadlines kunt volgen.";
+"welcome.ready.reports.title" = "Rapporten";
+"welcome.ready.reports.desc" = "Verkopen, winst en meest verkochte producten.";
+"welcome.ready.calendar.title" = "Agenda";
+"welcome.ready.calendar.desc" = "Productie- en verzenddata.";
+"welcome.ready.notifications.title" = "Herinneringen voor bestellingen";
+"welcome.ready.notifications.desc" = "Meldingen een dag van tevoren, op de dag zelf en wanneer een bestelling te laat is.";
+"welcome.ready.allow" = "Toestaan";
+"welcome.ready.allowed" = "Toegestaan";
+"welcome.ready.denied" = "Geweigerd";
+"a11y.welcome.progress" = "Stap %d van %d";

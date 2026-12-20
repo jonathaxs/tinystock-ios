@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/tr.lproj/Localizable.strings
+
+  Propósito: Turkish UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Paketler";
+"tab.sales" = "Takvim";
+"tab.reports" = "Raporlar";
+"tab.settings" = "Ayarlar";
+
+
+/* MARK: - Common actions */
+"common.save" = "Kaydet";
+"common.apply" = "Uygula";
+"common.cancel" = "İptal";
+"common.done" = "Bitti";
+"common.edit" = "Düzenle";
+"common.delete" = "Sil";
+"common.ok" = "Tamam";
+"keyboard.previous" = "Önceki alan";
+"keyboard.next" = "Sonraki alan";
+"common.close" = "Kapat";
+"common.decrease" = "Azalt";
+"common.increase" = "Artır";
+"common.clear" = "Temizle";
+
+
+/* MARK: - Products */
+"products.empty.title" = "Henüz ürün yok";
+"products.empty.message" = "Stoğunuzu takip etmeye başlamak için ilk ürününüzü ekleyin.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Ürün ekle";
+"product.form.section.prices" = "Fiyatlar";
+"product.form.name" = "Ad veya kategori";
+"product.form.costPrice" = "Maliyet";
+"product.form.salePrice" = "Satış fiyatı";
+"product.form.unitProfit" = "Birim kâr";
+"product.form.title.edit" = "Ürünü düzenle";
+"products.details" = "Ayrıntıları gör";
+"product.details.title" = "Ayrıntılar";
+"product.details.stock" = "Stok";
+"product.details.totalStock" = "Toplam stok";
+"product.details.potentialRevenue" = "Gelir";
+"product.details.potentialProfit" = "Kâr";
+"product.details.potentialFooter" = "Mevcut stok ve kayıtlı fiyatlara göre, satış kanalı komisyonları hariç hesaplanır.";
+"product.form.photo.choose" = "Fotoğraf seç";
+"product.form.photo.change" = "Fotoğrafı değiştir";
+"product.form.photo.remove" = "Fotoğrafı kaldır";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "Bu ürün silinsin mi?";
+"product.error.emptyName" = "Ürün için bir ad girin.";
+"product.error.duplicateName" = "Bu mağazada bu adda bir ürün zaten var.";
+"product.error.negativeCostPrice" = "Üretim maliyeti negatif olamaz.";
+"product.error.negativeSalePrice" = "Satış fiyatı negatif olamaz.";
+"variant.error.emptyName" = "Varyant için bir ad girin.";
+"variant.error.duplicateName" = "Bu üründe bu adda bir varyant zaten var.";
+"variant.error.negativeQuantity" = "Varyant adedi negatif olamaz.";
+"variant.error.productMismatch" = "Bu varyant başka bir ürüne ait.";
+"stock.error.invalidQuantity" = "Sıfırdan büyük bir adet girin.";
+"stock.error.negativeBalance" = "Stok negatife düşemez.";
+"stock.error.noChange" = "Yeni adet mevcut stokla aynı.";
+"stock.error.quantityOverflow" = "Bu adet desteklenen stok sınırını aşıyor.";
+"stock.error.productMismatch" = "Bu varyant başka bir ürüne ait.";
+"stock.error.movementMismatch" = "Bu stok hareketi başka bir varyanta ait.";
+"stock.error.alreadyReversed" = "Bu stok hareketi zaten geri alındı.";
+"stock.error.reversalNotAllowed" = "Bir geri alma işlemi doğrudan geri alınamaz.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "Bugün";
+"sales.day.yesterday" = "Dün";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "Yeni satış";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Onaylamadan önce bir ürün seçin.";
+"sale.error.invalidQuantity" = "Adet en az bir olmalıdır.";
+"sale.error.insufficientStock" = "%2$@ ürününden stokta yalnızca %1$d adet kaldı.";
+"sale.error.invalidChannelFeePercentage" = "Kanal komisyonu %0 ile %100 arasında olmalıdır.";
+"sale.error.mixedStores" = "Aynı mağazadan ürünler ekleyin.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Nakit";
+"payment.card" = "Kart";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "Henüz veri yok";
+"reports.placeholder.message" = "Sipariş kaydettiğinizde raporlar burada görünür.";
+"reports.period.today" = "Bugün";
+"reports.period.sevenDays" = "7 gün";
+"reports.period.month" = "Ay";
+"reports.period.all" = "Tümü";
+"reports.period.custom" = "Özel";
+"reports.period.label" = "Dönem";
+"reports.custom.title" = "Özel dönem";
+"reports.custom.start" = "Başlangıç tarihi";
+"reports.custom.end" = "Bitiş tarihi";
+"reports.custom.invalid" = "Bitiş tarihi başlangıç tarihinden önce olamaz.";
+"reports.received.title" = "Dönemde alınan siparişler";
+"reports.metric.revenue" = "Sipariş tutarı";
+"reports.metric.netProfit" = "Tahmini net kâr";
+"reports.metric.orders" = "Alınan siparişler";
+"reports.metric.units" = "Adet";
+"reports.metric.cost" = "Üretim maliyeti";
+"reports.metric.fees" = "Kanal komisyonları";
+"reports.activity.title" = "Dönemdeki hareketler";
+"reports.activity.dispatched" = "Gönderilen";
+"reports.activity.completed" = "Tamamlanan";
+"reports.activity.cancelled" = "İptal edilen";
+"reports.operation.title" = "Güncel durum";
+"reports.operation.toProduce" = "Üretilecek";
+"reports.operation.readyToShip" = "Gönderime hazır";
+"reports.operation.overdue" = "Geciken";
+"reports.operation.shipped" = "Gönderilen";
+"reports.operation.openCalendar" = "Takvimi bu filtreyle açar.";
+"reports.count.orders.one" = "%d sipariş";
+"reports.count.orders.other" = "%d sipariş";
+"reports.count.units.one" = "%@ adet";
+"reports.count.units" = "%@ adet";
+"reports.daily.title" = "Günlük";
+"reports.daily.profit" = "Net kâr: %@";
+"reports.empty.period.title" = "Bu dönemde satış yok";
+"reports.empty.period.message" = "Başka bir dönem seçin veya yeni bir satış kaydedin.";
+"reports.bestSellers.title" = "En çok satanlar";
+"reports.bestSellers.units.one" = "%@ adet satıldı";
+"reports.bestSellers.units.other" = "%@ adet satıldı";
+"reports.channels.title" = "Satış kanalına göre";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "Bu dosya geçerli bir TinyStock yedeği değil.";
+"backup.error.unsupportedVersion" = "Bu yedek uyumsuz bir TinyStock sürümüyle oluşturulmuş.";
+"settings.backup.file.section" = "Yerel";
+"settings.backup.export" = "Yedeği dışa aktar";
+"settings.backup.import" = "Yedeği içe aktar";
+"settings.backup.section.footer" = "JSON dosyası tüm mağazaları, fotoğrafları, ürünleri, varyantları, stok geçmişini ve siparişleri içerir.";
+"settings.backup.import.confirm.title" = "Mevcut veriler değiştirilsin mi?";
+"settings.backup.import.confirm.message.v2" = "Bu yedekte %1$d mağaza, %2$d ürün, %3$d varyant ve %4$d sipariş var. Mevcut tüm TinyStock verileri değiştirilecek.";
+"settings.backup.import.confirm.legacy" = "Bu eski yedekte %1$d ürün ve %2$d satış var. Seçili mağazanın yerini alacak ve verileri mevcut biçime aktarılacak.";
+"settings.backup.import.confirm.action" = "Yedeği geri yükle";
+"settings.backup.success.title" = "Yedekleme tamamlandı";
+"settings.backup.export.success" = "TinyStock yedeği dışa aktarıldı.";
+"settings.backup.import.success" = "TinyStock yedeği geri yüklendi.";
+"settings.backup.restore.legacy.success" = "Eski yedek geri yüklendi ve mevcut biçime aktarıldı.";
+"settings.backup.error.title" = "Yedekleme başarısız";
+"icloud.error.unavailable" = "iCloud Drive kullanılamıyor. Apple Hesabınızı ve iCloud Drive ayarlarınızı kontrol edin.";
+"icloud.error.downloadTimeout" = "iCloud yedeği zamanında indirilemedi. Lütfen tekrar deneyin.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Şimdi yedekle";
+"settings.backup.icloud.restore" = "Yedeği geri yükle";
+"settings.backup.icloud.unavailable" = "iCloud Drive kullanılamıyor";
+"settings.backup.icloud.unavailable.footer" = "Bulut yedeklemeyi kullanmak için Apple Hesabınızla giriş yapın ve iCloud Drive'ı açın.";
+"settings.backup.icloud.noBackup" = "iCloud Drive'a henüz manuel bir yedek kaydedilmedi.";
+"settings.backup.icloud.lastBackup" = "Son yedekleme: %@";
+"settings.backup.icloud.restore.confirm.title" = "iCloud yedeği geri yüklensin mi?";
+"settings.backup.icloud.restore.confirm.message" = "Mevcut TinyStock verileri değiştirilmeden önce iCloud yedeği doğrulanacak.";
+"settings.backup.icloud.save.success" = "TinyStock yedeği iCloud Drive'a kaydedildi.";
+"settings.backup.icloud.restore.success" = "iCloud yedeği geri yüklendi.";
+"backup.legacy.variant.default" = "Varsayılan";
+
+
+/* MARK: - Stores */
+"store.default.name" = "Mağazam";
+"store.error.emptyName" = "Mağaza için bir ad girin.";
+"store.error.duplicateName" = "Bu adda bir mağaza zaten var.";
+"store.error.lastActiveStore" = "En az bir aktif mağaza bulundurun.";
+"store.error.archivedStore" = "Aktif bir mağaza seçin.";
+"store.error.trashedStore" = "Düzenlemeden önce bu mağazayı geri yükleyin.";
+"store.error.storeNotInTrash" = "Kalıcı olarak silmeden önce bu mağazayı Çöp Kutusuna taşıyın.";
+"store.error.title" = "Mağaza kaydedilemedi";
+"store.switcher.accessibility" = "Mağaza seç";
+"store.form.title.new" = "Mağaza ekle";
+"store.form.title.edit" = "Mağazayı düzenle";
+"store.form.section.identification" = "Bilgiler";
+"store.form.name" = "Mağaza adı";
+"store.form.photo.choose" = "Mağaza görseli seç";
+"store.form.photo.remove" = "Görseli kaldır";
+"stores.title" = "Mağazalar";
+"stores.add" = "Mağaza ekle";
+"stores.section.active" = "Aktif";
+"stores.section.organization" = "Düzenleme";
+"stores.section.footer" = "Her mağaza ürünlerini, siparişlerini ve raporlarını ayrı tutar.";
+"stores.archived.title" = "Arşivlenen mağazalar";
+"stores.archived.empty.title" = "Arşivlenen mağaza yok";
+"stores.archived.empty.message" = "Arşivlediğiniz mağazalar burada görünür.";
+"stores.trash.title" = "Çöp Kutusu";
+"stores.trash.empty.title" = "Çöp Kutusu boş";
+"stores.trash.empty.message" = "Çöp Kutusuna taşınan mağazalar 30 gün boyunca burada görünür.";
+"stores.trash.footer" = "Çöp Kutusundaki mağazalar 30 gün sonra kalıcı olarak silinir.";
+"stores.trash.expires" = "%@ tarihinde silinir";
+"stores.archive" = "Arşivle";
+"stores.restore" = "Geri yükle";
+"stores.moveToTrash" = "Çöp Kutusuna taşı";
+"stores.deletePermanently" = "Kalıcı olarak sil";
+"stores.current" = "Mevcut mağaza";
+"stores.actions.accessibility" = "%@ için işlemler";
+"stores.select.hint" = "Bu mağazayı seçer.";
+"stores.error.title" = "Mağaza işlemi tamamlanamadı";
+"stores.trash.confirm.title" = "Mağaza Çöp Kutusuna taşınsın mı?";
+"stores.trash.confirm.message" = "\"%@\" ve tüm verileri kalıcı olarak silinmeden önce 30 gün boyunca Çöp Kutusunda kalacak.";
+"stores.delete.confirm.title" = "Mağaza kalıcı olarak silinsin mi?";
+"stores.delete.confirm.message" = "\"%@\" ve tüm verileri kalıcı olarak silinecek:\n\nÜrünler: %@\nVaryantlar: %@\nStok hareketleri: %@\nSiparişler: %@\n\niPhone Takvimi'ne kaydedilmiş etkinlikler değiştirilmeyecek. Bu işlem geri alınamaz.";
+"settings.store.manage" = "Mağazaları yönet";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "Veritabanı açılamadı";
+"app.error.dataStore.message" = "Lütfen uygulamayı kapatmaya zorlayıp yeniden açın. Sorun devam ederse cihazınızı yeniden başlatın.";
+"product.form.error.title" = "Ürün kaydedilemedi";
+"product.form.error.missingVariation" = "Ürüne en az bir varyant ekleyin.";
+"product.form.error.multipleVariations" = "Birden fazla varyantı olan bir ürün bunları gizleyemez.";
+"product.form.variant.title" = "Varyant";
+"product.form.variant.enabled" = "Varyantları var";
+"product.form.variant.name" = "Varyant veya renk";
+"product.form.variant.initialStock" = "Başlangıç stoğu";
+"product.form.variant.available" = "Mevcut stok";
+"product.form.variant.disabled.footer" = "Varyant olmadan stok doğrudan ürünün üzerinde tutulur.";
+"product.form.variant.multiple.footer" = "Stoklarını ve geçmişlerini korumak için mevcut birden fazla varyant etkin kalmalıdır.";
+"product.form.photo.camera" = "Fotoğraf çek";
+"product.form.photo.error" = "Bu fotoğraf okunamadı. Lütfen başka bir görsel seçin.";
+"product.form.photo.permission" = "Kamera erişimi kapalı. Ürün fotoğrafı çekmek için iPhone Ayarları'ndan erişime izin verin.";
+"products.catalog.search" = "Ürün veya varyant ara";
+"products.catalog.quantity" = "%@ stokta";
+"products.edit.hint" = "Ürün düzenleyiciyi açar.";
+"product.form.variant.edit.hint" = "Varyant düzenleyiciyi açar.";
+"products.delete.stock.message" = "Ürün, varyantları ve stok hareketleri silinecek. Kayıtlı satışlar korunacak. Bu işlem geri alınamaz.";
+"products.error.title" = "Ürün silinemedi";
+"stock.entry.navigationTitle" = "Giriş";
+"stock.entry.newVariant" = "Varyant ekle";
+"stock.entry.new" = "Stok ekle";
+"product.variant.edit.title" = "Varyantı düzenle";
+"product.variant.edit.name" = "Ad";
+"product.variant.edit.stock" = "Stok";
+"product.variant.new.defaultFooter" = "Bu ürünün henüz varyantı yok. Yenisini eklemeden önce ürünü düzenleyip Varyantları var seçeneğini açın.";
+"stock.entry.quantity" = "Stok girişi";
+"stock.entry.note" = "Not";
+"stock.entry.error" = "Stok girişi kaydedilemedi";
+"order.channel.direct" = "Doğrudan satış";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "Diğer";
+"order.channel.unknown" = "Bilinmeyen kanal";
+"order.fulfillment.readyStock" = "Hazır stok";
+"order.fulfillment.production" = "Üret";
+"order.status.new" = "Yeni";
+"order.status.awaitingProduction" = "Üretim bekliyor";
+"order.status.inProduction" = "Üretimde";
+"order.status.readyToShip" = "Gönderime hazır";
+"order.status.shipped" = "Gönderildi";
+"order.status.completed" = "Tamamlandı";
+"order.status.cancelled" = "İptal edildi";
+"order.item.error.quantity" = "Sıfırdan büyük bir adet girin.";
+"order.item.error.variant" = "Bu varyant seçili ürüne ve mağazaya ait değil.";
+"order.item.error.prices" = "Ürün fiyatı ve maliyeti geçerli, negatif olmayan tutarlar olmalıdır.";
+"order.error.empty" = "Siparişe en az bir ürün ekleyin.";
+"order.error.store" = "Kullanılabilir, arşivlenmemiş bir mağaza seçin.";
+"order.error.product" = "Bu ürün seçili mağazada kullanılamıyor.";
+"order.error.variant" = "Bu varyant seçili ürün için kullanılamıyor.";
+"order.error.quantity" = "Sıfırdan büyük bir adet girin.";
+"order.error.quantityOverflow" = "Toplam adet desteklenen sınırı aşıyor.";
+"order.error.stock" = "%2$@ (%3$@) ürününden %1$@ adet istediniz ancak yalnızca %4$@ adet mevcut.";
+"order.error.money" = "Ürün fiyatları veya sipariş toplamları geçersiz ya da desteklenen sınırı aşıyor.";
+"order.error.fee" = "Sıfır ile yüzde 100 arasında bir kanal komisyonu girin.";
+"order.error.dates" = "Geçerli sipariş ve teslim tarihleri girin.";
+"order.error.futureDate" = "Satış tarihi gelecekte olamaz.";
+"order.error.shippingDate" = "Gönderim tarihi satış tarihinden önce olamaz.";
+"order.error.productionRequired" = "Bu sipariş için bir üretim tarihi seçin.";
+"order.error.productionDate" = "Üretim tarihi satış ve gönderim tarihleri arasında olmalıdır.";
+"order.error.duplicate" = "Bu sipariş zaten kaydedildi.";
+"stock.error.orderManaged" = "Bu hareket bir siparişe ait. Stok etkisini geri almak için siparişi iptal edin.";
+"product.error.activeOrders" = "Bu ürünün açık siparişleri var. Silmeden önce bunları tamamlayın veya iptal edin.";
+"order.form.title" = "Yeni satış";
+"order.form.save" = "Ekle";
+"order.form.error.title" = "Satış kaydedilemedi";
+"order.form.section.product" = "Ürün";
+"order.form.noVariants" = "Satış kaydetmeden önce bu ürüne bir varyant ekleyin.";
+"order.form.variant.option" = "%1$@ (%2$@ mevcut)";
+"order.form.quantity" = "Adet";
+"order.form.fulfillment" = "Hazırlama";
+"order.form.fulfillment.ready.footer" = "Mevcut stoğu kullanır ve siparişi gönderime hazır hale getirir.";
+"order.form.fulfillment.production.footer" = "Mevcut stoğu değiştirmez ve siparişi üretim sırasına ekler.";
+"order.form.section.customer" = "Müşteri";
+"order.form.buyer" = "Müşteri adı";
+"order.form.reference" = "Sipariş referansı (isteğe bağlı)";
+"order.form.section.dates" = "Tarihler";
+"order.form.orderedAt" = "Satış";
+"order.form.productionDueAt" = "Üretim";
+"order.form.shippingDueAt" = "Gönderim";
+"order.form.section.channel" = "Satış kanalı";
+"order.form.channel" = "Kanal";
+"order.form.customChannel" = "Kanal adı";
+"order.form.channelFee" = "Kanal komisyonu";
+"order.form.section.summary" = "Özet";
+"order.form.total" = "Toplam";
+"order.form.fee" = "Komisyon";
+"order.form.netProfit" = "Net kâr";
+"order.form.section.notes" = "Notlar";
+"order.form.note" = "Not (isteğe bağlı)";
+"order.management.error.unavailable" = "Bu sipariş artık kullanılamıyor.";
+"order.management.error.editing" = "Gönderilen, tamamlanan veya iptal edilen siparişler düzenlenemez.";
+"order.management.error.cancellation" = "Bu sipariş artık otomatik olarak iptal edilemiyor.";
+"order.management.error.data" = "Sipariş, TinyStock'un bu sürümünün güvenle değiştiremeyeceği veriler içeriyor.";
+"order.management.error.stockHistory" = "Stok geçmişi bu siparişle eşleşmiyor. Hiçbir değişiklik yapılmadı.";
+"order.management.error.quantityOverflow" = "Bu siparişi iade etmek desteklenen stok sınırını aşar.";
+"order.management.error.transition" = "Bu sipariş seçili duruma geçemez.";
+"order.management.error.transitionDate" = "Durum tarihi satıştan veya önceki işlemden önce olamaz.";
+"order.queue.empty.title" = "Henüz sipariş yok";
+"order.queue.empty.message" = "Bu sıraya eklemek için bir üründen satış kaydedin.";
+"order.queue.unknown" = "Bilinmeyen durum";
+"order.queue.untitled" = "Ürünsüz sipariş";
+"order.queue.moreItems" = "%1$@ ve %2$@ tane daha";
+"order.queue.productionDate" = "%@ tarihine kadar üret";
+"order.queue.shippingDate" = "%@ tarihine kadar gönder";
+"order.queue.shippedDate" = "Gönderildi: %@";
+"order.queue.completedDate" = "Tamamlandı: %@";
+"order.queue.cancelledDate" = "İptal edildi: %@";
+"order.queue.orderDate" = "Satış: %@";
+"order.action.produced" = "Üretildi";
+"order.action.shipped" = "Gönderildi";
+"order.action.completed" = "Tamamla";
+"order.action.cancel" = "Siparişi iptal et";
+"order.cancel.title" = "Bu sipariş iptal edilsin mi?";
+"order.cancel.message" = "Hazır stoktaki adetler varyantlarına geri eklenecek. Bu işlem geri alınamaz.";
+"order.cancel.reason" = "Neden (isteğe bağlı)";
+"order.operation.error.title" = "Sipariş güncellenemedi";
+"order.detail.title" = "Sipariş";
+"order.detail.open.hint" = "Sipariş ayrıntılarını açar.";
+"order.detail.status" = "Durum";
+"order.detail.items" = "Ürünler";
+"order.detail.buyer" = "Alıcı";
+"order.detail.reference" = "Referans";
+"order.detail.productionStartedAt" = "Üretim başladı";
+"order.detail.producedAt" = "Üretildi";
+"order.detail.shippedAt" = "Gönderildi";
+"order.detail.completedAt" = "Tamamlandı";
+"order.detail.cancelledAt" = "İptal edildi";
+"order.detail.grossProfit" = "Brüt kâr";
+"order.detail.additional" = "Ek bilgiler";
+"order.detail.cancellationReason" = "İptal nedeni";
+"order.edit.title" = "Siparişi düzenle";
+"order.edit.items.footer" = "Ürün, varyant, adet ve hazırlama şekli ilk satıştan korunur.";
+"order.edit.tracking" = "Kargo takip kodu";
+
+// Calendario operacional
+"order.calendar.mode" = "Görünüm";
+"order.calendar.day" = "Gün";
+"order.calendar.list" = "Liste";
+"order.calendar.today" = "Bugün";
+"order.calendar.previousMonth" = "Önceki ay";
+"order.calendar.nextMonth" = "Sonraki ay";
+"order.calendar.dayCount" = "Siparişler: %@";
+"order.calendar.filter" = "Siparişleri filtrele";
+"order.calendar.filter.label" = "Göster";
+"order.calendar.allStatuses" = "Tüm siparişler";
+"order.calendar.overdue" = "Geciken";
+"order.calendar.overdueBadge" = "Gecikti";
+"order.calendar.empty" = "Bu seçim için sipariş yok";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Üretim yarın";
+"reminder.production.today" = "Üretim bugün";
+"reminder.production.overdue" = "Üretim gecikti";
+"reminder.shipping.tomorrow" = "Gönderim yarın";
+"reminder.shipping.today" = "Gönderim bugün";
+"reminder.shipping.overdue" = "Gönderim gecikti";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Sipariş";
+
+/* Notification settings */
+"notifications.title" = "Bildirimler";
+"notifications.enabled" = "Sipariş hatırlatıcıları";
+"notifications.scope" = "Bu cihazdaki tüm aktif mağazalar.";
+"notifications.permission" = "iOS izni";
+"notifications.permission.status" = "Durum";
+"notifications.permission.request" = "Bildirimlere izin ver";
+"notifications.permission.settings" = "Bildirim ayarlarını aç";
+"notifications.authorization.notDetermined" = "İstenmedi";
+"notifications.authorization.denied" = "iOS'te engellendi";
+"notifications.authorization.authorized" = "İzin verildi";
+"notifications.authorization.provisional" = "Sessiz teslimat";
+"notifications.authorization.unknown" = "Kullanılamıyor";
+"notifications.stages" = "Aşamalar";
+"notifications.production" = "Üretim";
+"notifications.shipping" = "Gönderim";
+"notifications.when" = "Ne zaman hatırlatılsın";
+"notifications.dayBefore" = "Son tarihten bir gün önce";
+"notifications.dueDay" = "Son tarihte";
+"notifications.overdue" = "Gecikmenin ilk gününde";
+"notifications.time" = "Hatırlatıcı saati";
+"notifications.time.footer" = "Hatırlatıcılar sipariş saatini değil bu yerel saati kullanır. Gecikme uyarısı son tarihten sonraki gün yalnızca bir kez gönderilir.";
+"notifications.sound" = "Ses";
+"notifications.scheduled" = "Planlanan hatırlatıcılar";
+"notifications.deferred" = "Yer bekleniyor";
+"notifications.capacity.footer" = "En yakın hatırlatıcılar önceliklidir. Yer açıldıkça kalan hatırlatıcıların planlanması için TinyStock'u düzenli olarak açın.";
+"notifications.retry" = "Tekrar dene";
+"notifications.error.preferences" = "Bildirim tercihleri yüklenemedi veya kaydedilemedi. Tercihlerinizi yeniden ayarlayın.";
+"notifications.error.permission" = "iOS izin isteğini tamamlayamadı. Tekrar deneyin.";
+"notifications.error.data" = "Siparişler okunamadı. Önceden planlanan hatırlatıcılar korundu.";
+"notifications.error.scheduling" = "Bazı hatırlatıcılar güncellenemedi. Tekrar deneyin.";
+"notifications.order.unavailable" = "Sipariş kullanılamıyor veya mağaza arşivlenmiş.";
+"notifications.order.error" = "Sipariş açılamadı. Takvim üzerinden tekrar deneyin.";
+
+/* Settings */
+"settings.section.system" = "Sistem";
+"settings.section.about" = "Hakkında";
+"settings.section.visual" = "Ekran";
+"settings.language" = "Dil";
+"settings.language.hint" = "Bu cihazdaki uygulama ayarlarını açar.";
+"settings.backup.title" = "Yedeklemeler";
+"settings.appearance.title" = "Görünüm";
+"settings.appearance.mode.header" = "Mod";
+"settings.appearance.mode.system" = "Cihaz";
+"settings.appearance.mode.light" = "Açık";
+"settings.appearance.mode.dark" = "Koyu";
+"settings.appearance.mode.hint" = "Bu modu kullanmak için dokunun.";
+"settings.color.subtitle" = "Uygulama genelinde kullanılan vurgu rengi";
+"settings.color.preview" = "Önizleme";
+"settings.color.preview.product" = "Tişört";
+"settings.color.hint" = "Bu rengi kullanmak için dokunun.";
+"accessibility.selected" = "Seçili";
+"accessibility.notSelected" = "Seçili değil";
+"color.green" = "Yeşil";
+"color.blue" = "Mavi";
+"color.purple" = "Mor";
+"color.red" = "Kırmızı";
+"color.orange" = "Turuncu";
+"color.yellow" = "Sarı";
+"color.cyan" = "Camgöbeği";
+"color.pink" = "Pembe";
+"settings.about.title" = "TinyStock Hakkında";
+"settings.about.description" = "TinyStock, küçük satıcıların ürünleri, varyantları, stoğu, siparişleri, üretimi ve gönderim tarihlerini düzenlemesine yardımcı olur.";
+"settings.about.developer" = "Geliştirici";
+"settings.about.feedback" = "Geri bildirim gönder";
+"settings.about.website" = "Geliştirici web sitesi";
+"settings.about.versionBuild" = "Sürüm %1$@ (%2$@)";
+"settings.privacy.title" = "Gizlilik";
+"settings.privacy.local.title" = "Bu cihazdaki veriler";
+"settings.privacy.local.message" = "Ürünler, stok, mağazalar ve siparişler TinyStock tarafından cihazınızda saklanır. TinyStock hesap gerektirmez ve bu verileri geliştiriciye göndermez.";
+"settings.privacy.icloud.title" = "Apple servisleri";
+"settings.privacy.icloud.message" = "Yedekleme veya eşzamanlama özelliklerini kullandığınızda veriler özel iCloud hesabınızda saklanabilir ve Apple Hesabı ayarlarınıza göre işlenir.";
+"settings.privacy.notifications.title" = "Bildirimler";
+"settings.privacy.notifications.message" = "Sipariş hatırlatıcıları iOS tarafından yerel olarak planlanır. Bildirim izni ve teslimatı iOS Ayarları'ndan kontrol edilir.";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone Takvimi";
+"settings.calendar.export.section" = "Etkinlik dışa aktarma";
+"settings.calendar.showExport" = "Dışa aktarma seçeneklerini göster";
+"settings.calendar.showExport.footer" = "Etkinleştirildiğinde uygun siparişler dışa aktarmak için üretim ve gönderim etkinlikleri sunar.";
+"settings.calendar.privacy" = "Gizlilik";
+"settings.calendar.privacy.message" = "Her etkinlik kaydedilmeden önce Apple Takvim düzenleyicisinde gözden geçirilir. TinyStock takvimlerinizi okumaz.";
+"calendar.export.section" = "iPhone Takvimi";
+"calendar.export.production.action" = "Üretimi ekle";
+"calendar.export.shipping.action" = "Gönderimi ekle";
+"calendar.export.production.title" = "Üret: %@";
+"calendar.export.shipping.title" = "Gönder: %@";
+"calendar.export.subject.fallback" = "Sipariş";
+"calendar.export.subject.multiple" = "%1$@ + %2$d daha";
+"calendar.export.notes.store" = "Mağaza: %@";
+"calendar.export.notes.buyer" = "Alıcı: %@";
+"calendar.export.notes.reference" = "Referans: %@";
+"calendar.export.notes.channel" = "Satış kanalı: %@";
+"calendar.export.open.hint" = "Takvim düzenleyiciyi açar.";
+"stock.entry.notePlaceholder" = "İsteğe bağlı";
+"stock.entry.currentSummary" = "Mevcut stok: %@";
+"stock.entry.resultSummary" = "Giriş sonrası stok: %@";
+"product.form.unitProfitSummary" = "Birim kâr: %@";
+"product.form.variants" = "Varyantlar";
+"order.form.section.reference" = "Sipariş referansı";
+"order.form.optional" = "İsteğe bağlı";
+"order.form.orderedAtTitle" = "Satış tarihi";
+"order.form.productionDueAtTitle" = "Son üretim tarihi";
+"order.form.shippingDueAtTitle" = "Son gönderim tarihi";
+"product.details.potential" = "Tüm stok satılırsa";
+"products.mode" = "Görünüm";
+"products.mode.products" = "Ürünler";
+"products.mode.variants" = "Varyantlar";
+"products.variants.noVariation" = "Varyant yok";
+"products.actions" = "Ürün işlemleri";
+"products.viewMode.showGrid" = "Izgara olarak göster";
+"products.viewMode.showList" = "Liste olarak göster";
+"products.grid.hint" = "İşlemleri görmek için dokunun.";
+"store.switcher.current" = "Mevcut mağaza";
+"store.switcher.others" = "Mağaza değiştir";
+
+/* MARK: - Home */
+"home.add" = "Ekle";
+"home.box.products" = "ürün";
+"home.box.units" = "stokta";
+"home.box.hint" = "Her sayının ne anlama geldiğini gösterir.";
+"home.box.a11y" = "Mağaza özeti: %d ürün, stokta %d adet, üretimde %d sipariş, gönderime hazır %d, gönderilen %d";
+"home.box.info.title" = "Mağaza özeti";
+"home.box.info.products" = "Ürünler";
+"home.box.info.units" = "Stokta";
+"home.box.info.production" = "Üretimde";
+"home.box.info.ready" = "Gönderilecek";
+"home.box.info.shipped" = "Gönderildi";
+"home.box.info.orders" = "Açık siparişler";
+"home.box.info.catalog" = "Katalog";
+"home.status.empty" = "Başlamak için bir ürün ekleyin";
+"home.status.overdue" = "Geciken siparişler: %d";
+"home.status.outOfStock" = "Stoğu tükenen ürünler: %d";
+"home.status.open" = "Açık siparişler: %d";
+"home.status.allGood" = "Her şey yolunda";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Başla";
+"welcome.button.continue" = "Devam";
+"welcome.button.skip" = "Atla";
+"welcome.button.back" = "Geri";
+"welcome.button.finish" = "TinyStock'u kullanmaya başla";
+"welcome.start.restore" = "Yedeği geri yükle";
+"welcome.restore.icloud" = "iCloud Drive'dan";
+"welcome.restore.file" = "JSON dosyasından";
+"welcome.step.start.title" = "Merhaba!";
+"welcome.step.start.subtitle" = "TinyStock, küçük işletmenizin ürünlerini, stoğunu ve siparişlerini düzenli tutar.";
+"welcome.step.store.title" = "Mağazanız";
+"welcome.step.store.subtitle" = "Mağazanızın adı nedir? Bunu atlayıp daha sonra Ayarlar'dan değiştirebilirsiniz.";
+"welcome.store.field" = "Mağaza adı";
+"welcome.button.addNow" = "Şimdi ekle";
+"welcome.button.addProduct" = "Ürün ekle";
+"welcome.step.product.title" = "İlk ürününüz";
+"welcome.step.product.subtitle" = "Sattığınız bir şeyi ekleyin. Bir dakikadan az sürer.";
+"welcome.product.photo.title" = "Fotoğraf";
+"welcome.product.photo.desc" = "Şimdi çekin veya galerinizden seçin.";
+"welcome.product.price.title" = "Fiyat ve maliyet";
+"welcome.product.price.desc" = "İkisini de girdiğinizde uygulama her satıştaki kârı gösterir.";
+"welcome.product.stock.title" = "Stok";
+"welcome.product.stock.desc" = "Şu an kaç adediniz olduğu. Satışlar ve stok girişleri bunu sizin yerinize günceller.";
+"welcome.step.variants.title" = "Varyantlar";
+"welcome.step.variants.subtitle" = "Aynı ürünün renk veya beden gibi farklı türleri. Her birinin kendi stoğu olur.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "Varyantlı";
+"welcome.variants.with.desc" = "S, M ve L bedenlerinde bir tişört, her bedenin kendi adediyle.";
+"welcome.variants.without.title" = "Varyantsız";
+"welcome.variants.without.desc" = "Tek tip olan bir ürün. Formda Varyantları var seçeneğini kapatın.";
+"welcome.step.ready.title" = "Her şey hazır";
+"welcome.step.ready.subtitle" = "Başlamadan önce satışlarınızı ve teslim tarihlerinizi nereden takip edebileceğinize bakın.";
+"welcome.ready.reports.title" = "Raporlar";
+"welcome.ready.reports.desc" = "Satışlar, kâr ve en çok satanlar.";
+"welcome.ready.calendar.title" = "Takvim";
+"welcome.ready.calendar.desc" = "Üretim ve gönderim tarihleri.";
+"welcome.ready.notifications.title" = "Sipariş hatırlatıcıları";
+"welcome.ready.notifications.desc" = "Bir gün önce, o gün ve bir sipariş geciktiğinde uyarılar.";
+"welcome.ready.allow" = "İzin ver";
+"welcome.ready.allowed" = "İzin verildi";
+"welcome.ready.denied" = "Reddedildi";
+"a11y.welcome.progress" = "%2$d adımdan %1$d. adım";

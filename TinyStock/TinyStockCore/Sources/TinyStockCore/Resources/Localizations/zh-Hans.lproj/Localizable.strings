@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/zh-Hans.lproj/Localizable.strings
+
+  Propósito: Simplified Chinese UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "包裹";
+"tab.sales" = "日历";
+"tab.reports" = "报表";
+"tab.settings" = "设置";
+
+
+/* MARK: - Common actions */
+"common.save" = "保存";
+"common.apply" = "应用";
+"common.cancel" = "取消";
+"common.done" = "完成";
+"common.edit" = "编辑";
+"common.delete" = "删除";
+"common.ok" = "好";
+"keyboard.previous" = "上一栏";
+"keyboard.next" = "下一栏";
+"common.close" = "关闭";
+"common.decrease" = "减少";
+"common.increase" = "增加";
+"common.clear" = "清除";
+
+
+/* MARK: - Products */
+"products.empty.title" = "暂无商品";
+"products.empty.message" = "添加第一件商品，开始管理你的库存。";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "添加商品";
+"product.form.section.prices" = "价格";
+"product.form.name" = "名称或分类";
+"product.form.costPrice" = "成本";
+"product.form.salePrice" = "售价";
+"product.form.unitProfit" = "单件利润";
+"product.form.title.edit" = "编辑商品";
+"products.details" = "查看详情";
+"product.details.title" = "详情";
+"product.details.stock" = "库存";
+"product.details.totalStock" = "总库存";
+"product.details.potentialRevenue" = "营收";
+"product.details.potentialProfit" = "利润";
+"product.details.potentialFooter" = "按当前库存和已填价格计算，不含销售渠道费用。";
+"product.form.photo.choose" = "选择照片";
+"product.form.photo.change" = "更换照片";
+"product.form.photo.remove" = "移除照片";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "删除此商品？";
+"product.error.emptyName" = "请输入商品名称。";
+"product.error.duplicateName" = "此店铺中已存在同名商品。";
+"product.error.negativeCostPrice" = "制作成本不能为负数。";
+"product.error.negativeSalePrice" = "售价不能为负数。";
+"variant.error.emptyName" = "请输入规格名称。";
+"variant.error.duplicateName" = "此商品中已存在同名规格。";
+"variant.error.negativeQuantity" = "规格数量不能为负数。";
+"variant.error.productMismatch" = "此规格属于另一件商品。";
+"stock.error.invalidQuantity" = "请输入大于零的数量。";
+"stock.error.negativeBalance" = "库存不能为负数。";
+"stock.error.noChange" = "新数量与当前库存相同。";
+"stock.error.quantityOverflow" = "此数量超过了支持的库存上限。";
+"stock.error.productMismatch" = "此规格属于另一件商品。";
+"stock.error.movementMismatch" = "此库存变动属于另一个规格。";
+"stock.error.alreadyReversed" = "此库存变动已被撤销。";
+"stock.error.reversalNotAllowed" = "无法直接撤销一条冲销记录。";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "今天";
+"sales.day.yesterday" = "昨天";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "新增销售";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "请先选择商品再确认。";
+"sale.error.invalidQuantity" = "数量必须至少为 1 件。";
+"sale.error.insufficientStock" = "%2$@ 库存仅剩 %1$d 件。";
+"sale.error.invalidChannelFeePercentage" = "渠道费率必须在 0% 到 100% 之间。";
+"sale.error.mixedStores" = "请添加同一家店铺的商品。";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "现金";
+"payment.card" = "银行卡";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "暂无数据";
+"reports.placeholder.message" = "记录订单后，报表将显示在这里。";
+"reports.period.today" = "今天";
+"reports.period.sevenDays" = "7 天";
+"reports.period.month" = "本月";
+"reports.period.all" = "全部";
+"reports.period.custom" = "自定义";
+"reports.period.label" = "时间范围";
+"reports.custom.title" = "自定义时间范围";
+"reports.custom.start" = "开始日期";
+"reports.custom.end" = "结束日期";
+"reports.custom.invalid" = "结束日期不能早于开始日期。";
+"reports.received.title" = "期间收到的订单";
+"reports.metric.revenue" = "订单金额";
+"reports.metric.netProfit" = "预估净利润";
+"reports.metric.orders" = "收到订单";
+"reports.metric.units" = "件数";
+"reports.metric.cost" = "制作成本";
+"reports.metric.fees" = "渠道费用";
+"reports.activity.title" = "期间动态";
+"reports.activity.dispatched" = "已发货";
+"reports.activity.completed" = "已完成";
+"reports.activity.cancelled" = "已取消";
+"reports.operation.title" = "当前运营";
+"reports.operation.toProduce" = "待制作";
+"reports.operation.readyToShip" = "待发货";
+"reports.operation.overdue" = "已逾期";
+"reports.operation.shipped" = "已发货";
+"reports.operation.openCalendar" = "使用此筛选条件打开日历。";
+"reports.count.orders.one" = "%d 笔订单";
+"reports.count.orders.other" = "%d 笔订单";
+"reports.count.units.one" = "%@ 件";
+"reports.count.units" = "%@ 件";
+"reports.daily.title" = "按日统计";
+"reports.daily.profit" = "净利润：%@";
+"reports.empty.period.title" = "此期间暂无销售";
+"reports.empty.period.message" = "请选择其他时间范围或记录一笔新销售。";
+"reports.bestSellers.title" = "热销商品";
+"reports.bestSellers.units.one" = "已售 %@ 件";
+"reports.bestSellers.units.other" = "已售 %@ 件";
+"reports.channels.title" = "按销售渠道";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "此文件不是有效的 TinyStock 备份。";
+"backup.error.unsupportedVersion" = "此备份由不兼容的 TinyStock 版本创建。";
+"settings.backup.file.section" = "本地";
+"settings.backup.export" = "导出备份";
+"settings.backup.import" = "导入备份";
+"settings.backup.section.footer" = "JSON 文件包含所有店铺、照片、商品、规格、库存记录和订单。";
+"settings.backup.import.confirm.title" = "替换当前数据？";
+"settings.backup.import.confirm.message.v2" = "此备份包含 %1$d 家店铺、%2$d 件商品、%3$d 个规格和 %4$d 笔订单。当前所有 TinyStock 数据将被替换。";
+"settings.backup.import.confirm.legacy" = "此旧版备份包含 %1$d 件商品和 %2$d 笔销售记录。它将替换所选店铺并将其数据迁移至当前格式。";
+"settings.backup.import.confirm.action" = "恢复备份";
+"settings.backup.success.title" = "备份完成";
+"settings.backup.export.success" = "已导出 TinyStock 备份。";
+"settings.backup.import.success" = "已恢复 TinyStock 备份。";
+"settings.backup.restore.legacy.success" = "已恢复旧版备份并迁移至当前格式。";
+"settings.backup.error.title" = "备份失败";
+"icloud.error.unavailable" = "iCloud Drive 不可用。请检查你的 Apple 账户和 iCloud Drive 设置。";
+"icloud.error.downloadTimeout" = "未能及时下载 iCloud 备份，请重试。";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "立即备份";
+"settings.backup.icloud.restore" = "恢复备份";
+"settings.backup.icloud.unavailable" = "iCloud Drive 不可用";
+"settings.backup.icloud.unavailable.footer" = "登录你的 Apple 账户并开启 iCloud Drive 以使用云端备份。";
+"settings.backup.icloud.noBackup" = "尚未向 iCloud Drive 保存任何手动备份。";
+"settings.backup.icloud.lastBackup" = "上次备份：%@";
+"settings.backup.icloud.restore.confirm.title" = "恢复 iCloud 备份？";
+"settings.backup.icloud.restore.confirm.message" = "在替换当前 TinyStock 数据前，将先校验 iCloud 备份。";
+"settings.backup.icloud.save.success" = "已将 TinyStock 备份保存到 iCloud Drive。";
+"settings.backup.icloud.restore.success" = "已恢复 iCloud 备份。";
+"backup.legacy.variant.default" = "默认";
+
+
+/* MARK: - Stores */
+"store.default.name" = "我的店铺";
+"store.error.emptyName" = "请输入店铺名称。";
+"store.error.duplicateName" = "已存在同名店铺。";
+"store.error.lastActiveStore" = "请至少保留一家启用中的店铺。";
+"store.error.archivedStore" = "请选择一家启用中的店铺。";
+"store.error.trashedStore" = "请先恢复此店铺再编辑。";
+"store.error.storeNotInTrash" = "请先将此店铺移至回收站，再永久删除。";
+"store.error.title" = "无法保存店铺";
+"store.switcher.accessibility" = "选择店铺";
+"store.form.title.new" = "添加店铺";
+"store.form.title.edit" = "编辑店铺";
+"store.form.section.identification" = "基本信息";
+"store.form.name" = "店铺名称";
+"store.form.photo.choose" = "选择店铺图片";
+"store.form.photo.remove" = "移除图片";
+"stores.title" = "店铺";
+"stores.add" = "添加店铺";
+"stores.section.active" = "启用中";
+"stores.section.organization" = "管理";
+"stores.section.footer" = "每家店铺的商品、订单和报表均相互独立。";
+"stores.archived.title" = "已归档店铺";
+"stores.archived.empty.title" = "暂无已归档店铺";
+"stores.archived.empty.message" = "你归档的店铺将显示在这里。";
+"stores.trash.title" = "回收站";
+"stores.trash.empty.title" = "回收站为空";
+"stores.trash.empty.message" = "移至回收站的店铺将在此保留 30 天。";
+"stores.trash.footer" = "回收站中的店铺将在 30 天后被永久删除。";
+"stores.trash.expires" = "将于 %@ 删除";
+"stores.archive" = "归档";
+"stores.restore" = "恢复";
+"stores.moveToTrash" = "移至回收站";
+"stores.deletePermanently" = "永久删除";
+"stores.current" = "当前店铺";
+"stores.actions.accessibility" = "%@ 的操作";
+"stores.select.hint" = "选择此店铺。";
+"stores.error.title" = "无法完成店铺操作";
+"stores.trash.confirm.title" = "将店铺移至回收站？";
+"stores.trash.confirm.message" = "“%@”及其所有数据将在回收站中保留 30 天，之后将被永久删除。";
+"stores.delete.confirm.title" = "永久删除店铺？";
+"stores.delete.confirm.message" = "“%@”及其所有数据将被永久删除：\n\n商品：%@\n规格：%@\n库存变动：%@\n订单：%@\n\n已保存在 iPhone 日历中的日程不会受到影响。此操作无法撤销。";
+"settings.store.manage" = "管理店铺";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "无法打开数据库";
+"app.error.dataStore.message" = "请强制关闭后重新打开应用。如果问题仍然存在，请重启设备。";
+"product.form.error.title" = "无法保存商品";
+"product.form.error.missingVariation" = "请至少为商品添加一个规格。";
+"product.form.error.multipleVariations" = "包含多个规格的商品无法隐藏规格。";
+"product.form.variant.title" = "规格";
+"product.form.variant.enabled" = "包含规格";
+"product.form.variant.name" = "规格或颜色";
+"product.form.variant.initialStock" = "初始库存";
+"product.form.variant.available" = "当前库存";
+"product.form.variant.disabled.footer" = "不启用规格时，库存将直接记录在商品本身。";
+"product.form.variant.multiple.footer" = "已存在多个规格时必须保持开启，以保留各自的库存与历史记录。";
+"product.form.photo.camera" = "拍照";
+"product.form.photo.error" = "无法读取此照片，请选择其他图片。";
+"product.form.photo.permission" = "相机权限已关闭。请在 iPhone 设置中允许访问相机以拍摄商品照片。";
+"products.catalog.search" = "搜索商品或规格";
+"products.catalog.quantity" = "库存 %@";
+"products.edit.hint" = "打开商品编辑页面。";
+"product.form.variant.edit.hint" = "打开规格编辑页面。";
+"products.delete.stock.message" = "此商品及其规格和库存变动将被删除。已记录的销售数据会保留。此操作无法撤销。";
+"products.error.title" = "无法删除商品";
+"stock.entry.navigationTitle" = "入库";
+"stock.entry.newVariant" = "添加规格";
+"stock.entry.new" = "添加库存";
+"product.variant.edit.title" = "编辑规格";
+"product.variant.edit.name" = "名称";
+"product.variant.edit.stock" = "库存";
+"product.variant.new.defaultFooter" = "此商品还没有规格。请先编辑商品并开启“包含规格”，再添加其他规格。";
+"stock.entry.quantity" = "入库数量";
+"stock.entry.note" = "备注";
+"stock.entry.error" = "无法记录库存入库";
+"order.channel.direct" = "直接销售";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "其他";
+"order.channel.unknown" = "未知渠道";
+"order.fulfillment.readyStock" = "现货";
+"order.fulfillment.production" = "制作";
+"order.status.new" = "新订单";
+"order.status.awaitingProduction" = "待制作";
+"order.status.inProduction" = "制作中";
+"order.status.readyToShip" = "待发货";
+"order.status.shipped" = "已发货";
+"order.status.completed" = "已完成";
+"order.status.cancelled" = "已取消";
+"order.item.error.quantity" = "请输入大于零的数量。";
+"order.item.error.variant" = "此规格不属于所选商品和店铺。";
+"order.item.error.prices" = "商品售价和成本必须为有效的非负数。";
+"order.error.empty" = "请至少向订单中添加一项商品。";
+"order.error.store" = "请选择一家可用且未归档的店铺。";
+"order.error.product" = "所选店铺中无此商品。";
+"order.error.variant" = "所选商品无此规格。";
+"order.error.quantity" = "请输入大于零的数量。";
+"order.error.quantityOverflow" = "合计数量超过了支持的上限。";
+"order.error.stock" = "你请求了 %1$@ 件 %2$@（%3$@），但当前仅剩 %4$@ 件可用。";
+"order.error.money" = "商品价格或订单总额无效，或超过了支持的上限。";
+"order.error.fee" = "请输入 0 到 100 之间的渠道费率百分比。";
+"order.error.dates" = "请输入有效的下单和截止日期。";
+"order.error.futureDate" = "销售日期不能晚于今天。";
+"order.error.shippingDate" = "发货日期不能早于销售日期。";
+"order.error.productionRequired" = "请为此订单选择制作日期。";
+"order.error.productionDate" = "制作日期必须在销售日期和发货日期之间。";
+"order.error.duplicate" = "此订单已被记录。";
+"stock.error.orderManaged" = "此变动关联到一笔订单。请取消该订单以撤销其对库存的影响。";
+"product.error.activeOrders" = "此商品仍有未完成订单。请先完成或取消这些订单再删除。";
+"order.form.title" = "新增销售";
+"order.form.save" = "添加";
+"order.form.error.title" = "无法记录销售";
+"order.form.section.product" = "商品";
+"order.form.noVariants" = "请先为此商品添加一个规格，再记录销售。";
+"order.form.variant.option" = "%1$@（剩余 %2$@）";
+"order.form.quantity" = "数量";
+"order.form.fulfillment" = "出货方式";
+"order.form.fulfillment.ready.footer" = "扣减现有库存，并将订单标记为待发货。";
+"order.form.fulfillment.production.footer" = "保持当前库存不变，并将订单加入制作队列。";
+"order.form.section.customer" = "客户";
+"order.form.buyer" = "客户姓名";
+"order.form.reference" = "订单编号（选填）";
+"order.form.section.dates" = "日期";
+"order.form.orderedAt" = "销售";
+"order.form.productionDueAt" = "制作";
+"order.form.shippingDueAt" = "发货";
+"order.form.section.channel" = "销售渠道";
+"order.form.channel" = "渠道";
+"order.form.customChannel" = "渠道名称";
+"order.form.channelFee" = "渠道费率";
+"order.form.section.summary" = "汇总";
+"order.form.total" = "总计";
+"order.form.fee" = "费用";
+"order.form.netProfit" = "净利润";
+"order.form.section.notes" = "备注";
+"order.form.note" = "备注（选填）";
+"order.management.error.unavailable" = "此订单已不可用。";
+"order.management.error.editing" = "已发货、已完成或已取消的订单无法编辑。";
+"order.management.error.cancellation" = "此订单已无法自动取消。";
+"order.management.error.data" = "此订单包含当前版本 TinyStock 无法安全修改的数据。";
+"order.management.error.stockHistory" = "库存记录与此订单不匹配，未进行任何更改。";
+"order.management.error.quantityOverflow" = "退回此订单将超出支持的库存上限。";
+"order.management.error.transition" = "此订单无法切换至所选状态。";
+"order.management.error.transitionDate" = "状态日期不能早于销售日期或上一步操作。";
+"order.queue.empty.title" = "暂无订单";
+"order.queue.empty.message" = "从商品中记录一笔销售，即可将其加入此队列。";
+"order.queue.unknown" = "未知状态";
+"order.queue.untitled" = "无商品订单";
+"order.queue.moreItems" = "%1$@ 及另外 %2$@ 项";
+"order.queue.productionDate" = "%@ 前制作";
+"order.queue.shippingDate" = "%@ 前发货";
+"order.queue.shippedDate" = "发货于 %@";
+"order.queue.completedDate" = "完成于 %@";
+"order.queue.cancelledDate" = "取消于 %@";
+"order.queue.orderDate" = "售出于 %@";
+"order.action.produced" = "已制作";
+"order.action.shipped" = "已发货";
+"order.action.completed" = "完成";
+"order.action.cancel" = "取消订单";
+"order.cancel.title" = "取消此订单？";
+"order.cancel.message" = "现货商品的数量将退回对应规格。此操作无法撤销。";
+"order.cancel.reason" = "原因（选填）";
+"order.operation.error.title" = "无法更新订单";
+"order.detail.title" = "订单";
+"order.detail.open.hint" = "打开订单详情。";
+"order.detail.status" = "状态";
+"order.detail.items" = "商品明细";
+"order.detail.buyer" = "买家";
+"order.detail.reference" = "订单编号";
+"order.detail.productionStartedAt" = "开始制作";
+"order.detail.producedAt" = "制作完成";
+"order.detail.shippedAt" = "已发货";
+"order.detail.completedAt" = "已完成";
+"order.detail.cancelledAt" = "已取消";
+"order.detail.grossProfit" = "毛利润";
+"order.detail.additional" = "其他信息";
+"order.detail.cancellationReason" = "取消原因";
+"order.edit.title" = "编辑订单";
+"order.edit.items.footer" = "商品、规格、数量和出货方式沿用原销售记录。";
+"order.edit.tracking" = "物流单号";
+
+// Calendario operacional
+"order.calendar.mode" = "视图";
+"order.calendar.day" = "按日";
+"order.calendar.list" = "列表";
+"order.calendar.today" = "今天";
+"order.calendar.previousMonth" = "上个月";
+"order.calendar.nextMonth" = "下个月";
+"order.calendar.dayCount" = "订单：%@";
+"order.calendar.filter" = "筛选订单";
+"order.calendar.filter.label" = "显示";
+"order.calendar.allStatuses" = "全部订单";
+"order.calendar.overdue" = "已逾期";
+"order.calendar.overdueBadge" = "逾期";
+"order.calendar.empty" = "当前筛选下暂无订单";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "制作明天到期";
+"reminder.production.today" = "制作今天到期";
+"reminder.production.overdue" = "制作已逾期";
+"reminder.shipping.tomorrow" = "发货明天到期";
+"reminder.shipping.today" = "发货今天到期";
+"reminder.shipping.overdue" = "发货已逾期";
+"reminder.body" = "%1$@：%2$@";
+"reminder.product.fallback" = "订单";
+
+/* Notification settings */
+"notifications.title" = "通知";
+"notifications.enabled" = "订单提醒";
+"notifications.scope" = "此设备上所有启用中的店铺。";
+"notifications.permission" = "iOS 权限";
+"notifications.permission.status" = "状态";
+"notifications.permission.request" = "允许通知";
+"notifications.permission.settings" = "打开通知设置";
+"notifications.authorization.notDetermined" = "未请求";
+"notifications.authorization.denied" = "已在 iOS 中禁止";
+"notifications.authorization.authorized" = "已允许";
+"notifications.authorization.provisional" = "静默推送";
+"notifications.authorization.unknown" = "不可用";
+"notifications.stages" = "环节";
+"notifications.production" = "制作";
+"notifications.shipping" = "发货";
+"notifications.when" = "提醒时机";
+"notifications.dayBefore" = "截止日前一天";
+"notifications.dueDay" = "截止日当天";
+"notifications.overdue" = "逾期第一天";
+"notifications.time" = "提醒时间";
+"notifications.time.footer" = "提醒按此本地时间触发，而非下单时间。逾期提醒仅在截止日次日发送一次。";
+"notifications.sound" = "提示音";
+"notifications.scheduled" = "已安排提醒";
+"notifications.deferred" = "等待名额";
+"notifications.capacity.footer" = "近期提醒优先安排。请定期打开 TinyStock，以便在有空位时继续安排其余提醒。";
+"notifications.retry" = "重试";
+"notifications.error.preferences" = "无法加载或保存通知偏好设置，请重新设置。";
+"notifications.error.permission" = "iOS 未能完成权限请求，请重试。";
+"notifications.error.data" = "无法读取订单，已保留此前安排的提醒。";
+"notifications.error.scheduling" = "部分提醒未能更新，请重试。";
+"notifications.order.unavailable" = "订单不可用或店铺已归档。";
+"notifications.order.error" = "无法打开订单，请从日历中重试。";
+
+/* Settings */
+"settings.section.system" = "系统";
+"settings.section.about" = "关于";
+"settings.section.visual" = "显示";
+"settings.language" = "语言";
+"settings.language.hint" = "在此设备上打开应用设置。";
+"settings.backup.title" = "备份";
+"settings.appearance.title" = "外观";
+"settings.appearance.mode.header" = "模式";
+"settings.appearance.mode.system" = "跟随系统";
+"settings.appearance.mode.light" = "浅色";
+"settings.appearance.mode.dark" = "深色";
+"settings.appearance.mode.hint" = "轻点以使用此模式。";
+"settings.color.subtitle" = "全局使用的强调色";
+"settings.color.preview" = "预览";
+"settings.color.preview.product" = "T 恤";
+"settings.color.hint" = "轻点以使用此颜色。";
+"accessibility.selected" = "已选择";
+"accessibility.notSelected" = "未选择";
+"color.green" = "绿色";
+"color.blue" = "蓝色";
+"color.purple" = "紫色";
+"color.red" = "红色";
+"color.orange" = "橙色";
+"color.yellow" = "黄色";
+"color.cyan" = "青色";
+"color.pink" = "粉色";
+"settings.about.title" = "关于 TinyStock";
+"settings.about.description" = "TinyStock 帮助小微卖家整理商品、规格、库存、订单、制作和发货期限。";
+"settings.about.developer" = "开发者";
+"settings.about.feedback" = "发送反馈";
+"settings.about.website" = "开发者网站";
+"settings.about.versionBuild" = "版本 %1$@ (%2$@)";
+"settings.privacy.title" = "隐私";
+"settings.privacy.local.title" = "本机数据";
+"settings.privacy.local.message" = "商品、库存、店铺和订单均由 TinyStock 保存在你的设备上。TinyStock 无需账号，也不会将这些数据发送给开发者。";
+"settings.privacy.icloud.title" = "Apple 服务";
+"settings.privacy.icloud.message" = "使用备份或同步功能时，数据可能会保存在你的个人 iCloud 账户中，并按照你的 Apple 账户设置进行处理。";
+"settings.privacy.notifications.title" = "通知";
+"settings.privacy.notifications.message" = "订单提醒由 iOS 在本地安排。通知权限和推送方式在 iOS 设置中管理。";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone 日历";
+"settings.calendar.export.section" = "日程导出";
+"settings.calendar.showExport" = "显示导出选项";
+"settings.calendar.showExport.footer" = "开启后，符合条件的订单将提供制作和发货日程导出选项。";
+"settings.calendar.privacy" = "隐私";
+"settings.calendar.privacy.message" = "每个日程都会先在 Apple 日历编辑页面中供你确认，然后再保存。TinyStock 不会读取你的日历。";
+"calendar.export.section" = "iPhone 日历";
+"calendar.export.production.action" = "添加制作日程";
+"calendar.export.shipping.action" = "添加发货日程";
+"calendar.export.production.title" = "制作：%@";
+"calendar.export.shipping.title" = "发货：%@";
+"calendar.export.subject.fallback" = "订单";
+"calendar.export.subject.multiple" = "%1$@ 及另外 %2$d 项";
+"calendar.export.notes.store" = "店铺：%@";
+"calendar.export.notes.buyer" = "买家：%@";
+"calendar.export.notes.reference" = "订单编号：%@";
+"calendar.export.notes.channel" = "销售渠道：%@";
+"calendar.export.open.hint" = "打开日历编辑页面。";
+"stock.entry.notePlaceholder" = "选填";
+"stock.entry.currentSummary" = "当前库存：%@";
+"stock.entry.resultSummary" = "入库后库存：%@";
+"product.form.unitProfitSummary" = "单件利润：%@";
+"product.form.variants" = "规格";
+"order.form.section.reference" = "订单编号";
+"order.form.optional" = "选填";
+"order.form.orderedAtTitle" = "销售日期";
+"order.form.productionDueAtTitle" = "制作截止日期";
+"order.form.shippingDueAtTitle" = "发货截止日期";
+"product.details.potential" = "若全部库存售出";
+"products.mode" = "视图";
+"products.mode.products" = "商品";
+"products.mode.variants" = "规格";
+"products.variants.noVariation" = "无规格";
+"products.actions" = "商品操作";
+"products.viewMode.showGrid" = "以网格显示";
+"products.viewMode.showList" = "以列表显示";
+"products.grid.hint" = "轻点以查看操作。";
+"store.switcher.current" = "当前店铺";
+"store.switcher.others" = "切换店铺";
+
+/* MARK: - Home */
+"home.add" = "添加";
+"home.box.products" = "件商品";
+"home.box.units" = "件库存";
+"home.box.hint" = "查看各项数字说明。";
+"home.box.a11y" = "店铺概览：%d 件商品，%d 件库存，%d 笔制作中订单，%d 笔待发货，%d 笔已发货";
+"home.box.info.title" = "店铺概览";
+"home.box.info.products" = "商品";
+"home.box.info.units" = "库存";
+"home.box.info.production" = "制作中";
+"home.box.info.ready" = "待发货";
+"home.box.info.shipped" = "已发货";
+"home.box.info.orders" = "进行中订单";
+"home.box.info.catalog" = "目录";
+"home.status.empty" = "添加一件商品开始使用";
+"home.status.overdue" = "逾期订单：%d";
+"home.status.outOfStock" = "缺货商品：%d";
+"home.status.open" = "进行中订单：%d";
+"home.status.allGood" = "一切就绪";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "开始";
+"welcome.button.continue" = "继续";
+"welcome.button.skip" = "跳过";
+"welcome.button.back" = "返回";
+"welcome.button.finish" = "开始使用 TinyStock";
+"welcome.start.restore" = "恢复备份";
+"welcome.restore.icloud" = "从 iCloud Drive";
+"welcome.restore.file" = "从 JSON 文件";
+"welcome.step.start.title" = "你好！";
+"welcome.step.start.subtitle" = "TinyStock 让小生意的商品、库存和订单井井有条。";
+"welcome.step.store.title" = "你的店铺";
+"welcome.step.store.subtitle" = "你的店铺叫什么名字？也可以先跳过，稍后在设置中修改。";
+"welcome.store.field" = "店铺名称";
+"welcome.button.addNow" = "立即添加";
+"welcome.button.addProduct" = "添加商品";
+"welcome.step.product.title" = "第一件商品";
+"welcome.step.product.subtitle" = "添加一件你在卖的商品，不到一分钟就能完成。";
+"welcome.product.photo.title" = "照片";
+"welcome.product.photo.desc" = "现场拍一张，或从相册中选择。";
+"welcome.product.price.title" = "售价与成本";
+"welcome.product.price.desc" = "两者都填后，应用会自动显示每笔销售的利润。";
+"welcome.product.stock.title" = "库存";
+"welcome.product.stock.desc" = "当前有多少件存货。销售和入库会自动更新库存。";
+"welcome.step.variants.title" = "规格";
+"welcome.step.variants.subtitle" = "同一商品的不同款式，如颜色或尺码。每个规格各有独立库存。";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "包含规格";
+"welcome.variants.with.desc" = "例如 S、M、L 码的 T 恤，每个尺码各有独立数量。";
+"welcome.variants.without.title" = "不包含规格";
+"welcome.variants.without.desc" = "只有单一形态的商品。在表单中关闭“包含规格”即可。";
+"welcome.step.ready.title" = "准备就绪";
+"welcome.step.ready.subtitle" = "开始之前，先看看在哪里查看销售和截止日期。";
+"welcome.ready.reports.title" = "报表";
+"welcome.ready.reports.desc" = "销售、利润和热销商品。";
+"welcome.ready.calendar.title" = "日历";
+"welcome.ready.calendar.desc" = "制作和发货日期。";
+"welcome.ready.notifications.title" = "订单提醒";
+"welcome.ready.notifications.desc" = "截止日前一天、当天及订单逾期时提醒你。";
+"welcome.ready.allow" = "允许";
+"welcome.ready.allowed" = "已允许";
+"welcome.ready.denied" = "已拒绝";
+"a11y.welcome.progress" = "第 %d 步，共 %d 步";

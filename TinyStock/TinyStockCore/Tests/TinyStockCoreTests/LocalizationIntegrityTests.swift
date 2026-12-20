@@ -1,4 +1,4 @@
-// Proposito: Impedir divergencias entre as traducoes English e pt-BR.
+// Proposito: Impedir divergencias entre as traducoes do app (todas comparadas com o ingles, a base).
 // Created by Jonathas Motta (@jonathaxs) on 2026-09-09.
 
 import Foundation
@@ -6,23 +6,33 @@ import Testing
 @testable import TinyStockCore
 
 struct LocalizationIntegrityTests {
-    @Test func idiomasPossuemAsMesmasChavesETextosPreenchidos() throws {
-        let english = try localization(named: "en")
-        let portuguese = try localization(named: "pt-BR")
+    /// Todos os idiomas do app. O ingles e a base; os demais precisam ter as mesmas chaves.
+    static let languages = [
+        "en", "pt-BR", "da", "de", "en-GB", "es", "fr", "it", "ja",
+        "ko", "nb", "nl", "pl", "pt-PT", "ro", "sv", "tr", "zh-Hans",
+    ]
 
-        #expect(Set(english.keys) == Set(portuguese.keys))
-        #expect(english.values.allSatisfy { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty })
-        #expect(portuguese.values.allSatisfy { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty })
+    @Test(arguments: languages)
+    func idiomaTemAsMesmasChavesDoInglesETextosPreenchidos(language: String) throws {
+        let english = try localization(named: "en")
+        let translated = try localization(named: language)
+
+        #expect(Set(english.keys).subtracting(translated.keys).isEmpty, "Faltam chaves em \(language)")
+        #expect(Set(translated.keys).subtracting(english.keys).isEmpty, "Chaves sobrando em \(language)")
+        for (key, value) in translated where value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            Issue.record("Texto vazio em \(language): \(key)")
+        }
     }
 
-    @Test func parametrosDeFormatacaoSaoEquivalentesNosDoisIdiomas() throws {
+    @Test(arguments: languages)
+    func parametrosDeFormatacaoSaoOsMesmosDoIngles(language: String) throws {
         let english = try localization(named: "en")
-        let portuguese = try localization(named: "pt-BR")
+        let translated = try localization(named: language)
 
         for key in english.keys {
-            let englishParameters = formatParameters(in: english[key, default: ""])
-            let portugueseParameters = formatParameters(in: portuguese[key, default: ""])
-            #expect(englishParameters == portugueseParameters, "Parametros divergentes em \(key)")
+            let expected = formatParameters(in: english[key, default: ""])
+            let found = formatParameters(in: translated[key, default: ""])
+            #expect(expected == found, "Parametros divergentes em \(language): \(key)")
         }
     }
 
@@ -39,13 +49,14 @@ struct LocalizationIntegrityTests {
         )
     }
 
+    /// Tipos dos parametros (%@, %d, %lld, %1$@...), em ordem. A traducao pode mudar a posicao, nao o tipo.
     private func formatParameters(in text: String) -> [String] {
-        let expression = try? NSRegularExpression(pattern: "%[0-9]+\\$[@d]|%[@d]")
+        let expression = try? NSRegularExpression(pattern: "%(?:[0-9]+\\$)?(?:ll|l)?[@dfs]")
         let range = NSRange(text.startIndex..., in: text)
         return (expression?.matches(in: text, range: range) ?? []).compactMap { match in
             guard let range = Range(match.range, in: text) else { return nil }
             let parameter = String(text[range])
-            return parameter.hasSuffix("@") ? "%@" : "%d"
+            return parameter.hasSuffix("@") || parameter.hasSuffix("s") ? "%@" : "%d"
         }.sorted()
     }
 }

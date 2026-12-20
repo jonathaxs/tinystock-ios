@@ -1,0 +1,3 @@
+/* O bundle principal precisa anunciar cada idioma para o iOS oferecer a escolha por app. */
+"CFBundleDisplayName" = "TinyStock";
+"NSCameraUsageDescription" = "Toma una foto para identificar tu producto.";

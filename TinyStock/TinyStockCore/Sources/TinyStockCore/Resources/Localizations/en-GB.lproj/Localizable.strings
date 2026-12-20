@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/en-GB.lproj/Localizable.strings
+
+  Propósito: British English UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Packages";
+"tab.sales" = "Calendar";
+"tab.reports" = "Reports";
+"tab.settings" = "Settings";
+
+
+/* MARK: - Common actions */
+"common.save" = "Save";
+"common.apply" = "Apply";
+"common.cancel" = "Cancel";
+"common.done" = "Done";
+"common.edit" = "Edit";
+"common.delete" = "Delete";
+"common.ok" = "OK";
+"keyboard.previous" = "Previous field";
+"keyboard.next" = "Next field";
+"common.close" = "Close";
+"common.decrease" = "Decrease";
+"common.increase" = "Increase";
+"common.clear" = "Clear";
+
+
+/* MARK: - Products */
+"products.empty.title" = "No products yet";
+"products.empty.message" = "Add your first product to start tracking your stock.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Add Product";
+"product.form.section.prices" = "Prices";
+"product.form.name" = "Name or category";
+"product.form.costPrice" = "Cost";
+"product.form.salePrice" = "Sale price";
+"product.form.unitProfit" = "Profit per unit";
+"product.form.title.edit" = "Edit Product";
+"products.details" = "View details";
+"product.details.title" = "Details";
+"product.details.stock" = "Stock";
+"product.details.totalStock" = "Total stock";
+"product.details.potentialRevenue" = "Revenue";
+"product.details.potentialProfit" = "Profit";
+"product.details.potentialFooter" = "Based on current stock and registered prices, without sales channel fees.";
+"product.form.photo.choose" = "Choose photo";
+"product.form.photo.change" = "Change photo";
+"product.form.photo.remove" = "Remove photo";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "Delete this product?";
+"product.error.emptyName" = "Enter a name for the product.";
+"product.error.duplicateName" = "A product with this name already exists in this store.";
+"product.error.negativeCostPrice" = "The production cost cannot be negative.";
+"product.error.negativeSalePrice" = "The sale price cannot be negative.";
+"variant.error.emptyName" = "Enter a name for the variation.";
+"variant.error.duplicateName" = "A variation with this name already exists for this product.";
+"variant.error.negativeQuantity" = "The variation quantity cannot be negative.";
+"variant.error.productMismatch" = "This variation belongs to another product.";
+"stock.error.invalidQuantity" = "Enter a quantity greater than zero.";
+"stock.error.negativeBalance" = "Stock cannot become negative.";
+"stock.error.noChange" = "The new quantity is the same as the current stock.";
+"stock.error.quantityOverflow" = "This quantity exceeds the supported stock limit.";
+"stock.error.productMismatch" = "This variation belongs to another product.";
+"stock.error.movementMismatch" = "This stock movement belongs to another variation.";
+"stock.error.alreadyReversed" = "This stock movement has already been reversed.";
+"stock.error.reversalNotAllowed" = "A reversal cannot be reversed directly.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "Today";
+"sales.day.yesterday" = "Yesterday";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "New Sale";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Choose a product before confirming.";
+"sale.error.invalidQuantity" = "The quantity must be at least one unit.";
+"sale.error.insufficientStock" = "Only %1$d units of %2$@ left in stock.";
+"sale.error.invalidChannelFeePercentage" = "The channel fee must be between 0% and 100%.";
+"sale.error.mixedStores" = "Add products from the same store.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Cash";
+"payment.card" = "Card";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "No data yet";
+"reports.placeholder.message" = "Reports will appear here once you register orders.";
+"reports.period.today" = "Today";
+"reports.period.sevenDays" = "7 days";
+"reports.period.month" = "Month";
+"reports.period.all" = "All";
+"reports.period.custom" = "Custom";
+"reports.period.label" = "Period";
+"reports.custom.title" = "Custom period";
+"reports.custom.start" = "Start date";
+"reports.custom.end" = "End date";
+"reports.custom.invalid" = "The end date cannot be before the start date.";
+"reports.received.title" = "Orders received in the period";
+"reports.metric.revenue" = "Order value";
+"reports.metric.netProfit" = "Estimated net profit";
+"reports.metric.orders" = "Orders received";
+"reports.metric.units" = "Units";
+"reports.metric.cost" = "Production cost";
+"reports.metric.fees" = "Channel fees";
+"reports.activity.title" = "Activity in the period";
+"reports.activity.dispatched" = "Dispatched";
+"reports.activity.completed" = "Completed";
+"reports.activity.cancelled" = "Cancelled";
+"reports.operation.title" = "Current operation";
+"reports.operation.toProduce" = "To produce";
+"reports.operation.readyToShip" = "Ready to dispatch";
+"reports.operation.overdue" = "Overdue";
+"reports.operation.shipped" = "Dispatched";
+"reports.operation.openCalendar" = "Opens the Calendar with this filter.";
+"reports.count.orders.one" = "%d order";
+"reports.count.orders.other" = "%d orders";
+"reports.count.units.one" = "%@ unit";
+"reports.count.units" = "%@ units";
+"reports.daily.title" = "By day";
+"reports.daily.profit" = "Net profit: %@";
+"reports.empty.period.title" = "No sales in this period";
+"reports.empty.period.message" = "Choose another period or register a new sale.";
+"reports.bestSellers.title" = "Best sellers";
+"reports.bestSellers.units.one" = "%@ unit sold";
+"reports.bestSellers.units.other" = "%@ units sold";
+"reports.channels.title" = "By sales channel";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "This file is not a valid TinyStock backup.";
+"backup.error.unsupportedVersion" = "This backup was created by an incompatible TinyStock version.";
+"settings.backup.file.section" = "Local";
+"settings.backup.export" = "Export Backup";
+"settings.backup.import" = "Import Backup";
+"settings.backup.section.footer" = "The JSON file includes all stores, photos, products, variations, stock history and orders.";
+"settings.backup.import.confirm.title" = "Replace current data?";
+"settings.backup.import.confirm.message.v2" = "This backup contains %1$d stores, %2$d products, %3$d variations and %4$d orders. All current TinyStock data will be replaced.";
+"settings.backup.import.confirm.legacy" = "This older backup contains %1$d products and %2$d sales. It will replace the selected store and migrate its data to the current format.";
+"settings.backup.import.confirm.action" = "Restore backup";
+"settings.backup.success.title" = "Backup complete";
+"settings.backup.export.success" = "The TinyStock backup was exported.";
+"settings.backup.import.success" = "The TinyStock backup was restored.";
+"settings.backup.restore.legacy.success" = "The older backup was restored and migrated to the current format.";
+"settings.backup.error.title" = "Backup failed";
+"icloud.error.unavailable" = "iCloud Drive is unavailable. Check your Apple Account and iCloud Drive settings.";
+"icloud.error.downloadTimeout" = "The iCloud backup could not be downloaded in time. Please try again.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Back Up Now";
+"settings.backup.icloud.restore" = "Restore Backup";
+"settings.backup.icloud.unavailable" = "iCloud Drive unavailable";
+"settings.backup.icloud.unavailable.footer" = "Sign in to your Apple Account and turn on iCloud Drive to use cloud backup.";
+"settings.backup.icloud.noBackup" = "No manual backup has been saved to iCloud Drive yet.";
+"settings.backup.icloud.lastBackup" = "Last backup: %@";
+"settings.backup.icloud.restore.confirm.title" = "Restore iCloud backup?";
+"settings.backup.icloud.restore.confirm.message" = "The iCloud backup will be validated before replacing the current TinyStock data.";
+"settings.backup.icloud.save.success" = "The TinyStock backup was saved to iCloud Drive.";
+"settings.backup.icloud.restore.success" = "The iCloud backup was restored.";
+"backup.legacy.variant.default" = "Default";
+
+
+/* MARK: - Stores */
+"store.default.name" = "My store";
+"store.error.emptyName" = "Enter a name for the store.";
+"store.error.duplicateName" = "A store with this name already exists.";
+"store.error.lastActiveStore" = "Keep at least one active store.";
+"store.error.archivedStore" = "Choose an active store.";
+"store.error.trashedStore" = "Restore this store before editing it.";
+"store.error.storeNotInTrash" = "Move this store to the Bin before deleting it permanently.";
+"store.error.title" = "Store could not be saved";
+"store.switcher.accessibility" = "Choose store";
+"store.form.title.new" = "Add Store";
+"store.form.title.edit" = "Edit Store";
+"store.form.section.identification" = "Identification";
+"store.form.name" = "Store name";
+"store.form.photo.choose" = "Choose store image";
+"store.form.photo.remove" = "Remove image";
+"stores.title" = "Stores";
+"stores.add" = "Add store";
+"stores.section.active" = "Active";
+"stores.section.organization" = "Organisation";
+"stores.section.footer" = "Each store keeps its products, orders and reports separate.";
+"stores.archived.title" = "Archived Stores";
+"stores.archived.empty.title" = "No Archived Stores";
+"stores.archived.empty.message" = "Stores you archive will appear here.";
+"stores.trash.title" = "Bin";
+"stores.trash.empty.title" = "Bin Is Empty";
+"stores.trash.empty.message" = "Stores moved to the Bin will appear here for 30 days.";
+"stores.trash.footer" = "Stores in the Bin are permanently deleted after 30 days.";
+"stores.trash.expires" = "Deletes on %@";
+"stores.archive" = "Archive";
+"stores.restore" = "Restore";
+"stores.moveToTrash" = "Move to Bin";
+"stores.deletePermanently" = "Delete Permanently";
+"stores.current" = "Current store";
+"stores.actions.accessibility" = "Actions for %@";
+"stores.select.hint" = "Selects this store.";
+"stores.error.title" = "Unable to complete the store operation";
+"stores.trash.confirm.title" = "Move store to Bin?";
+"stores.trash.confirm.message" = "\"%@\" and all its data will remain in the Bin for 30 days before being permanently deleted.";
+"stores.delete.confirm.title" = "Permanently delete store?";
+"stores.delete.confirm.message" = "\"%@\" and all its data will be permanently deleted:\n\nProducts: %@\nVariations: %@\nStock movements: %@\nOrders: %@\n\nEvents already saved in the iPhone Calendar will not be changed. This action cannot be undone.";
+"settings.store.manage" = "Manage stores";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "Could not open the database";
+"app.error.dataStore.message" = "Please force quit and reopen the app. If it keeps happening, restart your device.";
+"product.form.error.title" = "Unable to save product";
+"product.form.error.missingVariation" = "Add at least one variation to the product.";
+"product.form.error.multipleVariations" = "A product with multiple variations cannot hide them.";
+"product.form.variant.title" = "Variation";
+"product.form.variant.enabled" = "Has variations";
+"product.form.variant.name" = "Variation or colour";
+"product.form.variant.initialStock" = "Initial stock";
+"product.form.variant.available" = "Current stock";
+"product.form.variant.disabled.footer" = "Without variations, the stock stays on the product itself.";
+"product.form.variant.multiple.footer" = "Multiple existing variations must remain enabled to preserve their stock and history.";
+"product.form.photo.camera" = "Take photo";
+"product.form.photo.error" = "Unable to read this photo. Please choose another image.";
+"product.form.photo.permission" = "Camera access is disabled. Allow access in iPhone Settings to take a product photo.";
+"products.catalog.search" = "Search by product or variation";
+"products.catalog.quantity" = "%@ in stock";
+"products.edit.hint" = "Opens the product editor.";
+"product.form.variant.edit.hint" = "Opens the variation editor.";
+"products.delete.stock.message" = "The product, its variations and stock movements will be deleted. Recorded sales will be kept. This cannot be undone.";
+"products.error.title" = "Unable to delete product";
+"stock.entry.navigationTitle" = "Entry";
+"stock.entry.newVariant" = "Add variation";
+"stock.entry.new" = "Add stock";
+"product.variant.edit.title" = "Edit variation";
+"product.variant.edit.name" = "Name";
+"product.variant.edit.stock" = "Stock";
+"product.variant.new.defaultFooter" = "This product has no variations yet. Edit the product and turn on Has variations before adding another.";
+"stock.entry.quantity" = "Stock entry";
+"stock.entry.note" = "Note";
+"stock.entry.error" = "Unable to register stock entry";
+"order.channel.direct" = "Direct sale";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "Other";
+"order.channel.unknown" = "Unknown channel";
+"order.fulfillment.readyStock" = "Ready stock";
+"order.fulfillment.production" = "Produce";
+"order.status.new" = "New";
+"order.status.awaitingProduction" = "Awaiting production";
+"order.status.inProduction" = "In production";
+"order.status.readyToShip" = "Ready to ship";
+"order.status.shipped" = "Shipped";
+"order.status.completed" = "Completed";
+"order.status.cancelled" = "Cancelled";
+"order.item.error.quantity" = "Enter a quantity greater than zero.";
+"order.item.error.variant" = "This variation does not belong to the selected product and store.";
+"order.item.error.prices" = "The product price and cost must be valid non-negative amounts.";
+"order.error.empty" = "Add at least one item to the order.";
+"order.error.store" = "Select an available, unarchived store.";
+"order.error.product" = "This product is unavailable in the selected store.";
+"order.error.variant" = "This variation is unavailable for the selected product.";
+"order.error.quantity" = "Enter a quantity greater than zero.";
+"order.error.quantityOverflow" = "The combined quantity exceeds the supported limit.";
+"order.error.stock" = "You requested %1$@ units of %2$@ (%3$@), but only %4$@ are available.";
+"order.error.money" = "The product prices or order totals are invalid or exceed the supported limit.";
+"order.error.fee" = "Enter a channel fee between zero and 100 per cent.";
+"order.error.dates" = "Enter valid order and deadline dates.";
+"order.error.futureDate" = "The sale date cannot be in the future.";
+"order.error.shippingDate" = "The shipping date cannot be before the sale date.";
+"order.error.productionRequired" = "Select a production date for this order.";
+"order.error.productionDate" = "The production date must be between the sale and shipping dates.";
+"order.error.duplicate" = "This order has already been registered.";
+"stock.error.orderManaged" = "This movement belongs to an order. Cancel the order to reverse its stock effect.";
+"product.error.activeOrders" = "This product has open orders. Complete or cancel them before deleting it.";
+"order.form.title" = "New sale";
+"order.form.save" = "Add";
+"order.form.error.title" = "Unable to register sale";
+"order.form.section.product" = "Product";
+"order.form.noVariants" = "Add a variation to this product before registering a sale.";
+"order.form.variant.option" = "%1$@ (%2$@ available)";
+"order.form.quantity" = "Quantity";
+"order.form.fulfillment" = "Fulfilment";
+"order.form.fulfillment.ready.footer" = "Uses available stock and leaves the order ready to ship.";
+"order.form.fulfillment.production.footer" = "Keeps current stock unchanged and adds the order to the production queue.";
+"order.form.section.customer" = "Customer";
+"order.form.buyer" = "Customer name";
+"order.form.reference" = "Order reference (optional)";
+"order.form.section.dates" = "Dates";
+"order.form.orderedAt" = "Sale";
+"order.form.productionDueAt" = "Production";
+"order.form.shippingDueAt" = "Shipping";
+"order.form.section.channel" = "Sales channel";
+"order.form.channel" = "Channel";
+"order.form.customChannel" = "Channel name";
+"order.form.channelFee" = "Channel fee";
+"order.form.section.summary" = "Summary";
+"order.form.total" = "Total";
+"order.form.fee" = "Fee";
+"order.form.netProfit" = "Net profit";
+"order.form.section.notes" = "Notes";
+"order.form.note" = "Note (optional)";
+"order.management.error.unavailable" = "This order is no longer available.";
+"order.management.error.editing" = "Shipped, completed or cancelled orders cannot be edited.";
+"order.management.error.cancellation" = "This order can no longer be cancelled automatically.";
+"order.management.error.data" = "The order contains data that this version of TinyStock cannot safely change.";
+"order.management.error.stockHistory" = "The stock history does not match this order. No changes were made.";
+"order.management.error.quantityOverflow" = "Returning this order would exceed the supported stock limit.";
+"order.management.error.transition" = "This order cannot move to the selected status.";
+"order.management.error.transitionDate" = "The status date cannot be before the sale or the previous operation.";
+"order.queue.empty.title" = "No orders yet";
+"order.queue.empty.message" = "Register a sale from a product to add it to this queue.";
+"order.queue.unknown" = "Unknown status";
+"order.queue.untitled" = "Order without items";
+"order.queue.moreItems" = "%1$@ and %2$@ more";
+"order.queue.productionDate" = "Produce by %@";
+"order.queue.shippingDate" = "Ship by %@";
+"order.queue.shippedDate" = "Shipped %@";
+"order.queue.completedDate" = "Completed %@";
+"order.queue.cancelledDate" = "Cancelled %@";
+"order.queue.orderDate" = "Sold %@";
+"order.action.produced" = "Produced";
+"order.action.shipped" = "Shipped";
+"order.action.completed" = "Complete";
+"order.action.cancel" = "Cancel order";
+"order.cancel.title" = "Cancel this order?";
+"order.cancel.message" = "Ready-stock units will be returned to their variations. This action cannot be undone.";
+"order.cancel.reason" = "Reason (optional)";
+"order.operation.error.title" = "Unable to update order";
+"order.detail.title" = "Order";
+"order.detail.open.hint" = "Opens order details.";
+"order.detail.status" = "Status";
+"order.detail.items" = "Items";
+"order.detail.buyer" = "Buyer";
+"order.detail.reference" = "Reference";
+"order.detail.productionStartedAt" = "Production started";
+"order.detail.producedAt" = "Produced";
+"order.detail.shippedAt" = "Shipped";
+"order.detail.completedAt" = "Completed";
+"order.detail.cancelledAt" = "Cancelled";
+"order.detail.grossProfit" = "Gross profit";
+"order.detail.additional" = "Additional information";
+"order.detail.cancellationReason" = "Cancellation reason";
+"order.edit.title" = "Edit order";
+"order.edit.items.footer" = "Product, variation, quantity and fulfilment are preserved from the original sale.";
+"order.edit.tracking" = "Tracking code";
+
+// Calendario operacional
+"order.calendar.mode" = "View";
+"order.calendar.day" = "Day";
+"order.calendar.list" = "List";
+"order.calendar.today" = "Today";
+"order.calendar.previousMonth" = "Previous month";
+"order.calendar.nextMonth" = "Next month";
+"order.calendar.dayCount" = "Orders: %@";
+"order.calendar.filter" = "Filter orders";
+"order.calendar.filter.label" = "Show";
+"order.calendar.allStatuses" = "All orders";
+"order.calendar.overdue" = "Overdue";
+"order.calendar.overdueBadge" = "Overdue";
+"order.calendar.empty" = "No orders for this selection";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Production due tomorrow";
+"reminder.production.today" = "Production due today";
+"reminder.production.overdue" = "Production overdue";
+"reminder.shipping.tomorrow" = "Dispatch due tomorrow";
+"reminder.shipping.today" = "Dispatch due today";
+"reminder.shipping.overdue" = "Dispatch overdue";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Order";
+
+/* Notification settings */
+"notifications.title" = "Notifications";
+"notifications.enabled" = "Order reminders";
+"notifications.scope" = "All active stores on this device.";
+"notifications.permission" = "iOS permission";
+"notifications.permission.status" = "Status";
+"notifications.permission.request" = "Allow notifications";
+"notifications.permission.settings" = "Open notification settings";
+"notifications.authorization.notDetermined" = "Not requested";
+"notifications.authorization.denied" = "Blocked in iOS";
+"notifications.authorization.authorized" = "Allowed";
+"notifications.authorization.provisional" = "Quiet delivery";
+"notifications.authorization.unknown" = "Unavailable";
+"notifications.stages" = "Stages";
+"notifications.production" = "Production";
+"notifications.shipping" = "Dispatch";
+"notifications.when" = "When to remind";
+"notifications.dayBefore" = "Day before the deadline";
+"notifications.dueDay" = "On the deadline";
+"notifications.overdue" = "First day overdue";
+"notifications.time" = "Reminder time";
+"notifications.time.footer" = "Reminders use this local time, not the order time. The overdue reminder occurs only once, on the day after the deadline.";
+"notifications.sound" = "Sound";
+"notifications.scheduled" = "Scheduled reminders";
+"notifications.deferred" = "Waiting for space";
+"notifications.capacity.footer" = "The nearest reminders take priority. Open TinyStock regularly to schedule the remaining reminders as space becomes available.";
+"notifications.retry" = "Try again";
+"notifications.error.preferences" = "Notification preferences could not be loaded or saved. Set your preferences again.";
+"notifications.error.permission" = "iOS could not complete the permission request. Try again.";
+"notifications.error.data" = "Orders could not be read. Previously scheduled reminders have been kept.";
+"notifications.error.scheduling" = "Some reminders could not be updated. Try again.";
+"notifications.order.unavailable" = "Order unavailable or store archived.";
+"notifications.order.error" = "The order could not be opened. Try again from Calendar.";
+
+/* Settings */
+"settings.section.system" = "System";
+"settings.section.about" = "About";
+"settings.section.visual" = "Display";
+"settings.language" = "Language";
+"settings.language.hint" = "Opens the app settings on this device.";
+"settings.backup.title" = "Backups";
+"settings.appearance.title" = "Appearance";
+"settings.appearance.mode.header" = "Mode";
+"settings.appearance.mode.system" = "Device";
+"settings.appearance.mode.light" = "Light";
+"settings.appearance.mode.dark" = "Dark";
+"settings.appearance.mode.hint" = "Tap to use this mode.";
+"settings.color.subtitle" = "Accent colour used throughout the app";
+"settings.color.preview" = "Preview";
+"settings.color.preview.product" = "T-shirt";
+"settings.color.hint" = "Tap to use this colour.";
+"accessibility.selected" = "Selected";
+"accessibility.notSelected" = "Not selected";
+"color.green" = "Green";
+"color.blue" = "Blue";
+"color.purple" = "Purple";
+"color.red" = "Red";
+"color.orange" = "Orange";
+"color.yellow" = "Yellow";
+"color.cyan" = "Cyan";
+"color.pink" = "Pink";
+"settings.about.title" = "About TinyStock";
+"settings.about.description" = "TinyStock helps small sellers organise products, variations, stock, orders, production and dispatch deadlines.";
+"settings.about.developer" = "Developer";
+"settings.about.feedback" = "Send feedback";
+"settings.about.website" = "Developer website";
+"settings.about.versionBuild" = "Version %1$@ (%2$@)";
+"settings.privacy.title" = "Privacy";
+"settings.privacy.local.title" = "Data on this device";
+"settings.privacy.local.message" = "Products, stock, stores and orders are stored by TinyStock on your device. TinyStock does not require an account and does not send this data to the developer.";
+"settings.privacy.icloud.title" = "Apple services";
+"settings.privacy.icloud.message" = "When you use backup or synchronisation features, data may be stored in your private iCloud account and handled according to your Apple Account settings.";
+"settings.privacy.notifications.title" = "Notifications";
+"settings.privacy.notifications.message" = "Order reminders are scheduled locally by iOS. Notification permission and delivery are controlled in iOS Settings.";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone Calendar";
+"settings.calendar.export.section" = "Event Export";
+"settings.calendar.showExport" = "Show export options";
+"settings.calendar.showExport.footer" = "When enabled, eligible orders offer production and dispatch events for export.";
+"settings.calendar.privacy" = "Privacy";
+"settings.calendar.privacy.message" = "Each event is reviewed in the Apple Calendar editor before it is saved. TinyStock does not read your calendars.";
+"calendar.export.section" = "iPhone Calendar";
+"calendar.export.production.action" = "Add production";
+"calendar.export.shipping.action" = "Add dispatch";
+"calendar.export.production.title" = "Produce: %@";
+"calendar.export.shipping.title" = "Dispatch: %@";
+"calendar.export.subject.fallback" = "Order";
+"calendar.export.subject.multiple" = "%1$@ + %2$d more";
+"calendar.export.notes.store" = "Store: %@";
+"calendar.export.notes.buyer" = "Buyer: %@";
+"calendar.export.notes.reference" = "Reference: %@";
+"calendar.export.notes.channel" = "Sales channel: %@";
+"calendar.export.open.hint" = "Opens the Calendar editor.";
+"stock.entry.notePlaceholder" = "Optional";
+"stock.entry.currentSummary" = "Current stock: %@";
+"stock.entry.resultSummary" = "Stock after entry: %@";
+"product.form.unitProfitSummary" = "Profit per unit: %@";
+"product.form.variants" = "Variations";
+"order.form.section.reference" = "Order reference";
+"order.form.optional" = "Optional";
+"order.form.orderedAtTitle" = "Sale date";
+"order.form.productionDueAtTitle" = "Produce by";
+"order.form.shippingDueAtTitle" = "Ship by";
+"product.details.potential" = "If all stock sells";
+"products.mode" = "View";
+"products.mode.products" = "Products";
+"products.mode.variants" = "Variations";
+"products.variants.noVariation" = "No variation";
+"products.actions" = "Product actions";
+"products.viewMode.showGrid" = "Show as grid";
+"products.viewMode.showList" = "Show as list";
+"products.grid.hint" = "Tap to see actions.";
+"store.switcher.current" = "Current store";
+"store.switcher.others" = "Switch store";
+
+/* MARK: - Home */
+"home.add" = "Add";
+"home.box.products" = "products";
+"home.box.units" = "in stock";
+"home.box.hint" = "Shows what each number means.";
+"home.box.a11y" = "Store summary: %d products, %d units in stock, %d orders in production, %d ready to ship, %d shipped";
+"home.box.info.title" = "Store summary";
+"home.box.info.products" = "Products";
+"home.box.info.units" = "In stock";
+"home.box.info.production" = "In production";
+"home.box.info.ready" = "To ship";
+"home.box.info.shipped" = "Shipped";
+"home.box.info.orders" = "Open orders";
+"home.box.info.catalog" = "Catalogue";
+"home.status.empty" = "Add a product to get started";
+"home.status.overdue" = "Overdue orders: %d";
+"home.status.outOfStock" = "Products out of stock: %d";
+"home.status.open" = "Open orders: %d";
+"home.status.allGood" = "All caught up";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Get Started";
+"welcome.button.continue" = "Continue";
+"welcome.button.skip" = "Skip";
+"welcome.button.back" = "Back";
+"welcome.button.finish" = "Start Using TinyStock";
+"welcome.start.restore" = "Restore Backup";
+"welcome.restore.icloud" = "From iCloud Drive";
+"welcome.restore.file" = "From a JSON File";
+"welcome.step.start.title" = "Hello!";
+"welcome.step.start.subtitle" = "TinyStock keeps the products, stock and orders of your small business organised.";
+"welcome.step.store.title" = "Your Store";
+"welcome.step.store.subtitle" = "What is your store called? You can skip this and change it later in Settings.";
+"welcome.store.field" = "Store name";
+"welcome.button.addNow" = "Add Now";
+"welcome.button.addProduct" = "Add Product";
+"welcome.step.product.title" = "Your First Product";
+"welcome.step.product.subtitle" = "Add something you sell. It takes less than a minute.";
+"welcome.product.photo.title" = "Photo";
+"welcome.product.photo.desc" = "Take one now or pick one from your library.";
+"welcome.product.price.title" = "Price and cost";
+"welcome.product.price.desc" = "With both, the app shows the profit of each sale.";
+"welcome.product.stock.title" = "Stock";
+"welcome.product.stock.desc" = "How many units you have now. Sales and restocks update it for you.";
+"welcome.step.variants.title" = "Variations";
+"welcome.step.variants.subtitle" = "Versions of the same product, like colour or size. Each one has its own stock.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "With variations";
+"welcome.variants.with.desc" = "A T-shirt in S, M and L, each size with its own quantity.";
+"welcome.variants.without.title" = "Without variations";
+"welcome.variants.without.desc" = "A product that comes one way only. In the form, turn off Has variations.";
+"welcome.step.ready.title" = "All Set";
+"welcome.step.ready.subtitle" = "Before you start, here's where to follow your sales and deadlines.";
+"welcome.ready.reports.title" = "Reports";
+"welcome.ready.reports.desc" = "Sales, profit and best sellers.";
+"welcome.ready.calendar.title" = "Calendar";
+"welcome.ready.calendar.desc" = "Production and shipping dates.";
+"welcome.ready.notifications.title" = "Order reminders";
+"welcome.ready.notifications.desc" = "Alerts the day before, on the day and when an order is late.";
+"welcome.ready.allow" = "Allow";
+"welcome.ready.allowed" = "Allowed";
+"welcome.ready.denied" = "Denied";
+"a11y.welcome.progress" = "Step %d of %d";

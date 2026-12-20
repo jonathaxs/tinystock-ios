@@ -231,6 +231,22 @@
 				en,
 				Base,
 				"pt-BR",
+				da,
+				de,
+				"en-GB",
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				nb,
+				nl,
+				pl,
+				"pt-PT",
+				ro,
+				sv,
+				tr,
+				"zh-Hans",
 			);
 			mainGroup = 69730D29300EEEDD001A58BC;
 			minimizedProjectReferenceProxies = 1;

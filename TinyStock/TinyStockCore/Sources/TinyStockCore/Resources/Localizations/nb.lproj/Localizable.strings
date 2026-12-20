@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/nb.lproj/Localizable.strings
+
+  Propósito: Norwegian Bokmål UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Pakker";
+"tab.sales" = "Kalender";
+"tab.reports" = "Rapporter";
+"tab.settings" = "Innstillinger";
+
+
+/* MARK: - Common actions */
+"common.save" = "Lagre";
+"common.apply" = "Bruk";
+"common.cancel" = "Avbryt";
+"common.done" = "Ferdig";
+"common.edit" = "Rediger";
+"common.delete" = "Slett";
+"common.ok" = "OK";
+"keyboard.previous" = "Forrige felt";
+"keyboard.next" = "Neste felt";
+"common.close" = "Lukk";
+"common.decrease" = "Reduser";
+"common.increase" = "Øk";
+"common.clear" = "Tøm";
+
+
+/* MARK: - Products */
+"products.empty.title" = "Ingen produkter ennå";
+"products.empty.message" = "Legg til ditt første produkt for å begynne å holde oversikt over lageret.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Legg til produkt";
+"product.form.section.prices" = "Priser";
+"product.form.name" = "Navn eller kategori";
+"product.form.costPrice" = "Kostnad";
+"product.form.salePrice" = "Salgspris";
+"product.form.unitProfit" = "Fortjeneste per enhet";
+"product.form.title.edit" = "Rediger produkt";
+"products.details" = "Vis detaljer";
+"product.details.title" = "Detaljer";
+"product.details.stock" = "Lager";
+"product.details.totalStock" = "Totalt lager";
+"product.details.potentialRevenue" = "Inntekt";
+"product.details.potentialProfit" = "Fortjeneste";
+"product.details.potentialFooter" = "Basert på nåværende lager og registrerte priser, uten gebyrer fra salgskanaler.";
+"product.form.photo.choose" = "Velg bilde";
+"product.form.photo.change" = "Bytt bilde";
+"product.form.photo.remove" = "Fjern bilde";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "Slette dette produktet?";
+"product.error.emptyName" = "Skriv inn et navn på produktet.";
+"product.error.duplicateName" = "Det finnes allerede et produkt med dette navnet i denne butikken.";
+"product.error.negativeCostPrice" = "Produksjonskostnaden kan ikke være negativ.";
+"product.error.negativeSalePrice" = "Salgsprisen kan ikke være negativ.";
+"variant.error.emptyName" = "Skriv inn et navn på varianten.";
+"variant.error.duplicateName" = "Det finnes allerede en variant med dette navnet for dette produktet.";
+"variant.error.negativeQuantity" = "Antallet for varianten kan ikke være negativt.";
+"variant.error.productMismatch" = "Denne varianten tilhører et annet produkt.";
+"stock.error.invalidQuantity" = "Oppgi et antall som er større enn null.";
+"stock.error.negativeBalance" = "Lageret kan ikke bli negativt.";
+"stock.error.noChange" = "Det nye antallet er det samme som nåværende lager.";
+"stock.error.quantityOverflow" = "Dette antallet overstiger den støttede lagergrensen.";
+"stock.error.productMismatch" = "Denne varianten tilhører et annet produkt.";
+"stock.error.movementMismatch" = "Denne lagerbevegelsen tilhører en annen variant.";
+"stock.error.alreadyReversed" = "Denne lagerbevegelsen er allerede reversert.";
+"stock.error.reversalNotAllowed" = "En reversering kan ikke reverseres direkte.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "I dag";
+"sales.day.yesterday" = "I går";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "Nytt salg";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Velg et produkt før du bekrefter.";
+"sale.error.invalidQuantity" = "Antallet må være minst én enhet.";
+"sale.error.insufficientStock" = "Kun %1$d enheter av %2$@ igjen på lager.";
+"sale.error.invalidChannelFeePercentage" = "Kanalgebyret må være mellom 0 % og 100 %.";
+"sale.error.mixedStores" = "Legg til produkter fra samme butikk.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Kontant";
+"payment.card" = "Kort";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "Ingen data ennå";
+"reports.placeholder.message" = "Rapporter vises her så snart du registrerer bestillinger.";
+"reports.period.today" = "I dag";
+"reports.period.sevenDays" = "7 dager";
+"reports.period.month" = "Måned";
+"reports.period.all" = "Alle";
+"reports.period.custom" = "Tilpasset";
+"reports.period.label" = "Periode";
+"reports.custom.title" = "Tilpasset periode";
+"reports.custom.start" = "Startdato";
+"reports.custom.end" = "Sluttdato";
+"reports.custom.invalid" = "Sluttdatoen kan ikke være før startdatoen.";
+"reports.received.title" = "Bestillinger mottatt i perioden";
+"reports.metric.revenue" = "Bestillingsverdi";
+"reports.metric.netProfit" = "Estimert nettofortjeneste";
+"reports.metric.orders" = "Mottatte bestillinger";
+"reports.metric.units" = "Enheter";
+"reports.metric.cost" = "Produksjonskostnad";
+"reports.metric.fees" = "Kanalgebyrer";
+"reports.activity.title" = "Aktivitet i perioden";
+"reports.activity.dispatched" = "Sendt";
+"reports.activity.completed" = "Fullført";
+"reports.activity.cancelled" = "Kansellert";
+"reports.operation.title" = "Nåværende drift";
+"reports.operation.toProduce" = "Skal produseres";
+"reports.operation.readyToShip" = "Klare for sending";
+"reports.operation.overdue" = "Forsinkede";
+"reports.operation.shipped" = "Sendt";
+"reports.operation.openCalendar" = "Åpner Kalender med dette filteret.";
+"reports.count.orders.one" = "%d bestilling";
+"reports.count.orders.other" = "%d bestillinger";
+"reports.count.units.one" = "%@ enhet";
+"reports.count.units" = "%@ enheter";
+"reports.daily.title" = "Per dag";
+"reports.daily.profit" = "Nettofortjeneste: %@";
+"reports.empty.period.title" = "Ingen salg i denne perioden";
+"reports.empty.period.message" = "Velg en annen periode eller registrer et nytt salg.";
+"reports.bestSellers.title" = "Bestselgere";
+"reports.bestSellers.units.one" = "%@ enhet solgt";
+"reports.bestSellers.units.other" = "%@ enheter solgt";
+"reports.channels.title" = "Per salgskanal";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "Denne filen er ikke en gyldig TinyStock-sikkerhetskopi.";
+"backup.error.unsupportedVersion" = "Denne sikkerhetskopien ble laget med en inkompatibel versjon av TinyStock.";
+"settings.backup.file.section" = "Lokal";
+"settings.backup.export" = "Eksporter sikkerhetskopi";
+"settings.backup.import" = "Importer sikkerhetskopi";
+"settings.backup.section.footer" = "JSON-filen inkluderer alle butikker, bilder, produkter, varianter, lagerhistorikk og bestillinger.";
+"settings.backup.import.confirm.title" = "Erstatte nåværende data?";
+"settings.backup.import.confirm.message.v2" = "Denne sikkerhetskopien inneholder %1$d butikker, %2$d produkter, %3$d varianter og %4$d bestillinger. Alle nåværende TinyStock-data vil bli erstattet.";
+"settings.backup.import.confirm.legacy" = "Denne eldre sikkerhetskopien inneholder %1$d produkter og %2$d salg. Den vil erstatte den valgte butikken og overføre dataene til dagens format.";
+"settings.backup.import.confirm.action" = "Gjenopprett sikkerhetskopi";
+"settings.backup.success.title" = "Sikkerhetskopi fullført";
+"settings.backup.export.success" = "Sikkerhetskopien fra TinyStock ble eksportert.";
+"settings.backup.import.success" = "Sikkerhetskopien fra TinyStock ble gjenopprettet.";
+"settings.backup.restore.legacy.success" = "Den eldre sikkerhetskopien ble gjenopprettet og overført til dagens format.";
+"settings.backup.error.title" = "Sikkerhetskopiering mislyktes";
+"icloud.error.unavailable" = "iCloud Drive er utilgjengelig. Sjekk Apple-kontoen din og innstillingene for iCloud Drive.";
+"icloud.error.downloadTimeout" = "Sikkerhetskopien fra iCloud ble ikke lastet ned i tide. Prøv igjen.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Sikkerhetskopier nå";
+"settings.backup.icloud.restore" = "Gjenopprett sikkerhetskopi";
+"settings.backup.icloud.unavailable" = "iCloud Drive utilgjengelig";
+"settings.backup.icloud.unavailable.footer" = "Logg på Apple-kontoen din og slå på iCloud Drive for å bruke sikkerhetskopiering i skyen.";
+"settings.backup.icloud.noBackup" = "Ingen manuell sikkerhetskopi er lagret i iCloud Drive ennå.";
+"settings.backup.icloud.lastBackup" = "Siste sikkerhetskopi: %@";
+"settings.backup.icloud.restore.confirm.title" = "Gjenopprette sikkerhetskopi fra iCloud?";
+"settings.backup.icloud.restore.confirm.message" = "Sikkerhetskopien fra iCloud blir kontrollert før den erstatter de nåværende TinyStock-dataene.";
+"settings.backup.icloud.save.success" = "TinyStock-sikkerhetskopien ble lagret i iCloud Drive.";
+"settings.backup.icloud.restore.success" = "Sikkerhetskopien fra iCloud ble gjenopprettet.";
+"backup.legacy.variant.default" = "Standard";
+
+
+/* MARK: - Stores */
+"store.default.name" = "Min butikk";
+"store.error.emptyName" = "Skriv inn et navn på butikken.";
+"store.error.duplicateName" = "Det finnes allerede en butikk med dette navnet.";
+"store.error.lastActiveStore" = "Behold minst én aktiv butikk.";
+"store.error.archivedStore" = "Velg en aktiv butikk.";
+"store.error.trashedStore" = "Gjenopprett denne butikken før du redigerer den.";
+"store.error.storeNotInTrash" = "Flytt denne butikken til papirkurven før du sletter den permanent.";
+"store.error.title" = "Kunne ikke lagre butikken";
+"store.switcher.accessibility" = "Velg butikk";
+"store.form.title.new" = "Legg til butikk";
+"store.form.title.edit" = "Rediger butikk";
+"store.form.section.identification" = "Identifikasjon";
+"store.form.name" = "Butikknavn";
+"store.form.photo.choose" = "Velg butikkbilde";
+"store.form.photo.remove" = "Fjern bilde";
+"stores.title" = "Butikker";
+"stores.add" = "Legg til butikk";
+"stores.section.active" = "Aktive";
+"stores.section.organization" = "Organisering";
+"stores.section.footer" = "Hver butikk holder produkter, bestillinger og rapporter atskilt.";
+"stores.archived.title" = "Arkiverte butikker";
+"stores.archived.empty.title" = "Ingen arkiverte butikker";
+"stores.archived.empty.message" = "Butikker du arkiverer, vises her.";
+"stores.trash.title" = "Papirkurv";
+"stores.trash.empty.title" = "Papirkurven er tom";
+"stores.trash.empty.message" = "Butikker som flyttes til papirkurven, vises her i 30 dager.";
+"stores.trash.footer" = "Butikker i papirkurven slettes permanent etter 30 dager.";
+"stores.trash.expires" = "Slettes %@";
+"stores.archive" = "Arkiver";
+"stores.restore" = "Gjenopprett";
+"stores.moveToTrash" = "Flytt til papirkurven";
+"stores.deletePermanently" = "Slett permanent";
+"stores.current" = "Gjeldende butikk";
+"stores.actions.accessibility" = "Handlinger for %@";
+"stores.select.hint" = "Velger denne butikken.";
+"stores.error.title" = "Kunne ikke fullføre operasjonen for butikken";
+"stores.trash.confirm.title" = "Flytte butikken til papirkurven?";
+"stores.trash.confirm.message" = "\"%@\" og alle tilhørende data blir liggende i papirkurven i 30 dager før de slettes permanent.";
+"stores.delete.confirm.title" = "Slette butikken permanent?";
+"stores.delete.confirm.message" = "\"%@\" og alle tilhørende data blir slettet permanent:\n\nProdukter: %@\nVarianter: %@\nLagerbevegelser: %@\nBestillinger: %@\n\nHendelser som allerede er lagret i iPhone-kalenderen, blir ikke endret. Denne handlingen kan ikke angres.";
+"settings.store.manage" = "Administrer butikker";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "Kunne ikke åpne databasen";
+"app.error.dataStore.message" = "Tving avslutning og åpne appen på nytt. Hvis problemet fortsetter, start enheten på nytt.";
+"product.form.error.title" = "Kunne ikke lagre produktet";
+"product.form.error.missingVariation" = "Legg til minst én variant for produktet.";
+"product.form.error.multipleVariations" = "Et produkt med flere varianter kan ikke skjule dem.";
+"product.form.variant.title" = "Variant";
+"product.form.variant.enabled" = "Har varianter";
+"product.form.variant.name" = "Variant eller farge";
+"product.form.variant.initialStock" = "Startlager";
+"product.form.variant.available" = "Nåværende lager";
+"product.form.variant.disabled.footer" = "Uten varianter ligger lageret direkte på selve produktet.";
+"product.form.variant.multiple.footer" = "Flere eksisterende varianter må forbli aktivert for å bevare lager og historikk.";
+"product.form.photo.camera" = "Ta bilde";
+"product.form.photo.error" = "Kunne ikke lese dette bildet. Velg et annet bilde.";
+"product.form.photo.permission" = "Kameratilgang er slått av. Tillat tilgang i iPhone-innstillingene for å ta bilde av produktet.";
+"products.catalog.search" = "Søk etter produkt eller variant";
+"products.catalog.quantity" = "%@ på lager";
+"products.edit.hint" = "Åpner produktredigeringen.";
+"product.form.variant.edit.hint" = "Åpner variantredigeringen.";
+"products.delete.stock.message" = "Produktet, variantene og lagerbevegelsene blir slettet. Registrerte salg beholdes. Dette kan ikke angres.";
+"products.error.title" = "Kunne ikke slette produktet";
+"stock.entry.navigationTitle" = "Påfyll";
+"stock.entry.newVariant" = "Legg til variant";
+"stock.entry.new" = "Legg til lager";
+"product.variant.edit.title" = "Rediger variant";
+"product.variant.edit.name" = "Navn";
+"product.variant.edit.stock" = "Lager";
+"product.variant.new.defaultFooter" = "Dette produktet har ingen varianter ennå. Rediger produktet og slå på Har varianter før du legger til en ny.";
+"stock.entry.quantity" = "Lagerpåfyll";
+"stock.entry.note" = "Notat";
+"stock.entry.error" = "Kunne ikke registrere lagerpåfyll";
+"order.channel.direct" = "Direktesalg";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "Annet";
+"order.channel.unknown" = "Ukjent kanal";
+"order.fulfillment.readyStock" = "Fra lager";
+"order.fulfillment.production" = "Produser";
+"order.status.new" = "Ny";
+"order.status.awaitingProduction" = "Venter på produksjon";
+"order.status.inProduction" = "I produksjon";
+"order.status.readyToShip" = "Klar for sending";
+"order.status.shipped" = "Sendt";
+"order.status.completed" = "Fullført";
+"order.status.cancelled" = "Kansellert";
+"order.item.error.quantity" = "Oppgi et antall som er større enn null.";
+"order.item.error.variant" = "Denne varianten tilhører ikke det valgte produktet og den valgte butikken.";
+"order.item.error.prices" = "Produktprisen og kostnaden må være gyldige, ikke-negative beløp.";
+"order.error.empty" = "Legg til minst én vare i bestillingen.";
+"order.error.store" = "Velg en tilgjengelig butikk som ikke er arkivert.";
+"order.error.product" = "Dette produktet er ikke tilgjengelig i den valgte butikken.";
+"order.error.variant" = "Denne varianten er ikke tilgjengelig for det valgte produktet.";
+"order.error.quantity" = "Oppgi et antall som er større enn null.";
+"order.error.quantityOverflow" = "Det samlede antallet overstiger den støttede grensen.";
+"order.error.stock" = "Du ba om %1$@ enheter av %2$@ (%3$@), men bare %4$@ er tilgjengelig.";
+"order.error.money" = "Produktprisene eller totalsummen for bestillingen er ugyldige eller overstiger den støttede grensen.";
+"order.error.fee" = "Oppgi et kanalgebyr mellom 0 og 100 prosent.";
+"order.error.dates" = "Oppgi gyldige datoer for salg og frister.";
+"order.error.futureDate" = "Salgsdatoen kan ikke være i fremtiden.";
+"order.error.shippingDate" = "Sendingsdatoen kan ikke være før salgsdatoen.";
+"order.error.productionRequired" = "Velg en produksjonsdato for denne bestillingen.";
+"order.error.productionDate" = "Produksjonsdatoen må være mellom salgsdatoen og sendingsdatoen.";
+"order.error.duplicate" = "Denne bestillingen er allerede registrert.";
+"stock.error.orderManaged" = "Denne bevegelsen tilhører en bestilling. Kanseller bestillingen for å reversere lagereffekten.";
+"product.error.activeOrders" = "Dette produktet har åpne bestillinger. Fullfør eller kanseller dem før du sletter det.";
+"order.form.title" = "Nytt salg";
+"order.form.save" = "Legg til";
+"order.form.error.title" = "Kunne ikke registrere salget";
+"order.form.section.product" = "Produkt";
+"order.form.noVariants" = "Legg til en variant på dette produktet før du registrerer et salg.";
+"order.form.variant.option" = "%1$@ (%2$@ tilgjengelig)";
+"order.form.quantity" = "Antall";
+"order.form.fulfillment" = "Håndtering";
+"order.form.fulfillment.ready.footer" = "Bruker tilgjengelig lager og gjør bestillingen klar for sending.";
+"order.form.fulfillment.production.footer" = "Holder nåværende lager uendret og legger bestillingen i produksjonskøen.";
+"order.form.section.customer" = "Kunde";
+"order.form.buyer" = "Kundenavn";
+"order.form.reference" = "Bestillingsreferanse (valgfritt)";
+"order.form.section.dates" = "Datoer";
+"order.form.orderedAt" = "Salg";
+"order.form.productionDueAt" = "Produksjon";
+"order.form.shippingDueAt" = "Sending";
+"order.form.section.channel" = "Salgskanal";
+"order.form.channel" = "Kanal";
+"order.form.customChannel" = "Kanalnavn";
+"order.form.channelFee" = "Kanalgebyr";
+"order.form.section.summary" = "Sammendrag";
+"order.form.total" = "Totalt";
+"order.form.fee" = "Gebyr";
+"order.form.netProfit" = "Nettofortjeneste";
+"order.form.section.notes" = "Notater";
+"order.form.note" = "Notat (valgfritt)";
+"order.management.error.unavailable" = "Denne bestillingen er ikke lenger tilgjengelig.";
+"order.management.error.editing" = "Sendte, fullførte eller kansellerte bestillinger kan ikke redigeres.";
+"order.management.error.cancellation" = "Denne bestillingen kan ikke lenger kanselleres automatisk.";
+"order.management.error.data" = "Bestillingen inneholder data som denne versjonen av TinyStock ikke kan endre trygt.";
+"order.management.error.stockHistory" = "Lagerhistorikken stemmer ikke overens med denne bestillingen. Ingen endringer ble gjort.";
+"order.management.error.quantityOverflow" = "Å returnere denne bestillingen ville overstige den støttede lagergrensen.";
+"order.management.error.transition" = "Denne bestillingen kan ikke flyttes til valgt status.";
+"order.management.error.transitionDate" = "Statusdatoen kan ikke være før salget eller forrige operasjon.";
+"order.queue.empty.title" = "Ingen bestillinger ennå";
+"order.queue.empty.message" = "Registrer et salg fra et produkt for å legge det til i denne køen.";
+"order.queue.unknown" = "Ukjent status";
+"order.queue.untitled" = "Bestilling uten varer";
+"order.queue.moreItems" = "%1$@ og %2$@ til";
+"order.queue.productionDate" = "Produser innen %@";
+"order.queue.shippingDate" = "Send innen %@";
+"order.queue.shippedDate" = "Sendt %@";
+"order.queue.completedDate" = "Fullført %@";
+"order.queue.cancelledDate" = "Kansellert %@";
+"order.queue.orderDate" = "Solgt %@";
+"order.action.produced" = "Produsert";
+"order.action.shipped" = "Sendt";
+"order.action.completed" = "Fullfør";
+"order.action.cancel" = "Kanseller bestilling";
+"order.cancel.title" = "Kansellere denne bestillingen?";
+"order.cancel.message" = "Enheter fra lager blir lagt tilbake i variantene sine. Denne handlingen kan ikke angres.";
+"order.cancel.reason" = "Årsak (valgfritt)";
+"order.operation.error.title" = "Kunne ikke oppdatere bestillingen";
+"order.detail.title" = "Bestilling";
+"order.detail.open.hint" = "Åpner bestillingsdetaljene.";
+"order.detail.status" = "Status";
+"order.detail.items" = "Varer";
+"order.detail.buyer" = "Kjøper";
+"order.detail.reference" = "Referanse";
+"order.detail.productionStartedAt" = "Produksjon startet";
+"order.detail.producedAt" = "Produsert";
+"order.detail.shippedAt" = "Sendt";
+"order.detail.completedAt" = "Fullført";
+"order.detail.cancelledAt" = "Kansellert";
+"order.detail.grossProfit" = "Bruttofortjeneste";
+"order.detail.additional" = "Tilleggsinformasjon";
+"order.detail.cancellationReason" = "Årsak til kansellering";
+"order.edit.title" = "Rediger bestilling";
+"order.edit.items.footer" = "Produkt, variant, antall og håndtering beholdes fra det opprinnelige salget.";
+"order.edit.tracking" = "Sporingsnummer";
+
+// Calendario operacional
+"order.calendar.mode" = "Visning";
+"order.calendar.day" = "Dag";
+"order.calendar.list" = "Liste";
+"order.calendar.today" = "I dag";
+"order.calendar.previousMonth" = "Forrige måned";
+"order.calendar.nextMonth" = "Neste måned";
+"order.calendar.dayCount" = "Bestillinger: %@";
+"order.calendar.filter" = "Filtrer bestillinger";
+"order.calendar.filter.label" = "Vis";
+"order.calendar.allStatuses" = "Alle bestillinger";
+"order.calendar.overdue" = "Forsinkede";
+"order.calendar.overdueBadge" = "Forsinket";
+"order.calendar.empty" = "Ingen bestillinger for dette utvalget";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Produksjonsfrist i morgen";
+"reminder.production.today" = "Produksjonsfrist i dag";
+"reminder.production.overdue" = "Forsinket produksjon";
+"reminder.shipping.tomorrow" = "Sendingsfrist i morgen";
+"reminder.shipping.today" = "Sendingsfrist i dag";
+"reminder.shipping.overdue" = "Forsinket sending";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Bestilling";
+
+/* Notification settings */
+"notifications.title" = "Varslinger";
+"notifications.enabled" = "Påminnelser om bestillinger";
+"notifications.scope" = "Alle aktive butikker på denne enheten.";
+"notifications.permission" = "iOS-tillatelse";
+"notifications.permission.status" = "Status";
+"notifications.permission.request" = "Tillat varslinger";
+"notifications.permission.settings" = "Åpne varslingsinnstillinger";
+"notifications.authorization.notDetermined" = "Ikke forespurt";
+"notifications.authorization.denied" = "Blokkert i iOS";
+"notifications.authorization.authorized" = "Tillatt";
+"notifications.authorization.provisional" = "Stille levering";
+"notifications.authorization.unknown" = "Utilgjengelig";
+"notifications.stages" = "Trinn";
+"notifications.production" = "Produksjon";
+"notifications.shipping" = "Sending";
+"notifications.when" = "Når det skal påminnes";
+"notifications.dayBefore" = "Dagen før fristen";
+"notifications.dueDay" = "På fristdagen";
+"notifications.overdue" = "Første dag over fristen";
+"notifications.time" = "Tidspunkt for påminnelse";
+"notifications.time.footer" = "Påminnelser bruker dette lokale klokkeslettet, ikke tidspunktet for bestillingen. Forsinkelsesvarselet sendes bare én gang, dagen etter fristen.";
+"notifications.sound" = "Lyd";
+"notifications.scheduled" = "Planlagte påminnelser";
+"notifications.deferred" = "Venter på plass";
+"notifications.capacity.footer" = "De nærmeste påminnelsene prioriteres. Åpne TinyStock jevnlig for å planlegge de gjenværende påminnelsene etter hvert som det blir plass.";
+"notifications.retry" = "Prøv igjen";
+"notifications.error.preferences" = "Varslingsinnstillingene kunne ikke lastes inn eller lagres. Velg innstillingene dine på nytt.";
+"notifications.error.permission" = "iOS kunne ikke fullføre forespørselen om tillatelse. Prøv igjen.";
+"notifications.error.data" = "Bestillingene kunne ikke leses. Tidligere planlagte påminnelser er beholdt.";
+"notifications.error.scheduling" = "Noen påminnelser kunne ikke oppdateres. Prøv igjen.";
+"notifications.order.unavailable" = "Bestillingen er utilgjengelig eller butikken er arkivert.";
+"notifications.order.error" = "Bestillingen kunne ikke åpnes. Prøv igjen fra Kalender.";
+
+/* Settings */
+"settings.section.system" = "System";
+"settings.section.about" = "Om";
+"settings.section.visual" = "Visning";
+"settings.language" = "Språk";
+"settings.language.hint" = "Åpner appinnstillingene på denne enheten.";
+"settings.backup.title" = "Sikkerhetskopier";
+"settings.appearance.title" = "Utseende";
+"settings.appearance.mode.header" = "Modus";
+"settings.appearance.mode.system" = "Enhet";
+"settings.appearance.mode.light" = "Lys";
+"settings.appearance.mode.dark" = "Mørk";
+"settings.appearance.mode.hint" = "Trykk for å bruke denne modusen.";
+"settings.color.subtitle" = "Aksentfarge som brukes i hele appen";
+"settings.color.preview" = "Forhåndsvisning";
+"settings.color.preview.product" = "T-skjorte";
+"settings.color.hint" = "Trykk for å bruke denne fargen.";
+"accessibility.selected" = "Valgt";
+"accessibility.notSelected" = "Ikke valgt";
+"color.green" = "Grønn";
+"color.blue" = "Blå";
+"color.purple" = "Lilla";
+"color.red" = "Rød";
+"color.orange" = "Oransje";
+"color.yellow" = "Gul";
+"color.cyan" = "Cyan";
+"color.pink" = "Rosa";
+"settings.about.title" = "Om TinyStock";
+"settings.about.description" = "TinyStock hjelper små selgere med å organisere produkter, varianter, lager, bestillinger, produksjon og sendingsfrister.";
+"settings.about.developer" = "Utvikler";
+"settings.about.feedback" = "Send tilbakemelding";
+"settings.about.website" = "Utviklerens nettsted";
+"settings.about.versionBuild" = "Versjon %1$@ (%2$@)";
+"settings.privacy.title" = "Personvern";
+"settings.privacy.local.title" = "Data på denne enheten";
+"settings.privacy.local.message" = "Produkter, lager, butikker og bestillinger lagres av TinyStock på enheten din. TinyStock krever ingen konto og sender ikke disse dataene til utvikleren.";
+"settings.privacy.icloud.title" = "Apple-tjenester";
+"settings.privacy.icloud.message" = "Når du bruker funksjoner for sikkerhetskopiering eller synkronisering, kan data lagres i din private iCloud-konto og behandles i tråd med innstillingene for Apple-kontoen din.";
+"settings.privacy.notifications.title" = "Varslinger";
+"settings.privacy.notifications.message" = "Påminnelser om bestillinger planlegges lokalt av iOS. Tillatelse og levering av varslinger styres i iOS-innstillingene.";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone-kalenderen";
+"settings.calendar.export.section" = "Hendelseseksport";
+"settings.calendar.showExport" = "Vis eksportalternativer";
+"settings.calendar.showExport.footer" = "Når dette er aktivert, tilbyr aktuelle bestillinger produksjons- og sendingshendelser for eksport.";
+"settings.calendar.privacy" = "Personvern";
+"settings.calendar.privacy.message" = "Hver hendelse gjennomgås i Apple Kalender-redigeringen før den lagres. TinyStock leser ikke kalenderne dine.";
+"calendar.export.section" = "iPhone-kalenderen";
+"calendar.export.production.action" = "Legg til produksjon";
+"calendar.export.shipping.action" = "Legg til sending";
+"calendar.export.production.title" = "Produser: %@";
+"calendar.export.shipping.title" = "Send: %@";
+"calendar.export.subject.fallback" = "Bestilling";
+"calendar.export.subject.multiple" = "%1$@ + %2$d til";
+"calendar.export.notes.store" = "Butikk: %@";
+"calendar.export.notes.buyer" = "Kjøper: %@";
+"calendar.export.notes.reference" = "Referanse: %@";
+"calendar.export.notes.channel" = "Salgskanal: %@";
+"calendar.export.open.hint" = "Åpner kalenderredigeringen.";
+"stock.entry.notePlaceholder" = "Valgfritt";
+"stock.entry.currentSummary" = "Nåværende lager: %@";
+"stock.entry.resultSummary" = "Lager etter påfyll: %@";
+"product.form.unitProfitSummary" = "Fortjeneste per enhet: %@";
+"product.form.variants" = "Varianter";
+"order.form.section.reference" = "Bestillingsreferanse";
+"order.form.optional" = "Valgfritt";
+"order.form.orderedAtTitle" = "Salgsdato";
+"order.form.productionDueAtTitle" = "Produser innen";
+"order.form.shippingDueAtTitle" = "Send innen";
+"product.details.potential" = "Hvis hele lageret selges";
+"products.mode" = "Visning";
+"products.mode.products" = "Produkter";
+"products.mode.variants" = "Varianter";
+"products.variants.noVariation" = "Ingen variant";
+"products.actions" = "Produkthandlinger";
+"products.viewMode.showGrid" = "Vis som rutenett";
+"products.viewMode.showList" = "Vis som liste";
+"products.grid.hint" = "Trykk for å se handlinger.";
+"store.switcher.current" = "Gjeldende butikk";
+"store.switcher.others" = "Bytt butikk";
+
+/* MARK: - Home */
+"home.add" = "Legg til";
+"home.box.products" = "produkter";
+"home.box.units" = "på lager";
+"home.box.hint" = "Viser hva hvert tall betyr.";
+"home.box.a11y" = "Butikkoversikt: %d produkter, %d enheter på lager, %d bestillinger i produksjon, %d klare for sending, %d sendt";
+"home.box.info.title" = "Butikkoversikt";
+"home.box.info.products" = "Produkter";
+"home.box.info.units" = "På lager";
+"home.box.info.production" = "I produksjon";
+"home.box.info.ready" = "Skal sendes";
+"home.box.info.shipped" = "Sendt";
+"home.box.info.orders" = "Åpne bestillinger";
+"home.box.info.catalog" = "Katalog";
+"home.status.empty" = "Legg til et produkt for å komme i gang";
+"home.status.overdue" = "Forsinkede bestillinger: %d";
+"home.status.outOfStock" = "Utsolgte produkter: %d";
+"home.status.open" = "Åpne bestillinger: %d";
+"home.status.allGood" = "Alt er i rute";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Kom i gang";
+"welcome.button.continue" = "Fortsett";
+"welcome.button.skip" = "Hopp over";
+"welcome.button.back" = "Tilbake";
+"welcome.button.finish" = "Begynn å bruke TinyStock";
+"welcome.start.restore" = "Gjenopprett sikkerhetskopi";
+"welcome.restore.icloud" = "Fra iCloud Drive";
+"welcome.restore.file" = "Fra en JSON-fil";
+"welcome.step.start.title" = "Hei!";
+"welcome.step.start.subtitle" = "TinyStock holder oversikt over produkter, lager og bestillinger i den lille bedriften din.";
+"welcome.step.store.title" = "Butikken din";
+"welcome.step.store.subtitle" = "Hva heter butikken din? Du kan hoppe over dette og endre det senere i Innstillinger.";
+"welcome.store.field" = "Butikknavn";
+"welcome.button.addNow" = "Legg til nå";
+"welcome.button.addProduct" = "Legg til produkt";
+"welcome.step.product.title" = "Ditt første produkt";
+"welcome.step.product.subtitle" = "Legg til noe du selger. Det tar mindre enn ett minutt.";
+"welcome.product.photo.title" = "Bilde";
+"welcome.product.photo.desc" = "Ta et nå eller velg et fra bildebiblioteket.";
+"welcome.product.price.title" = "Pris og kostnad";
+"welcome.product.price.desc" = "Med begge viser appen fortjenesten på hvert salg.";
+"welcome.product.stock.title" = "Lager";
+"welcome.product.stock.desc" = "Hvor mange enheter du har nå. Salg og påfyll oppdaterer det for deg.";
+"welcome.step.variants.title" = "Varianter";
+"welcome.step.variants.subtitle" = "Utgaver av samme produkt, som farge eller størrelse. Hver variant har sitt eget lager.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "Med varianter";
+"welcome.variants.with.desc" = "En T-skjorte i S, M og L, der hver størrelse har sitt eget antall.";
+"welcome.variants.without.title" = "Uten varianter";
+"welcome.variants.without.desc" = "Et produkt som bare finnes i én utgave. I skjemaet slår du av Har varianter.";
+"welcome.step.ready.title" = "Alt er klart";
+"welcome.step.ready.subtitle" = "Før du starter, ser du her hvor du følger salg og frister.";
+"welcome.ready.reports.title" = "Rapporter";
+"welcome.ready.reports.desc" = "Salg, fortjeneste og bestselgere.";
+"welcome.ready.calendar.title" = "Kalender";
+"welcome.ready.calendar.desc" = "Datoer for produksjon og sending.";
+"welcome.ready.notifications.title" = "Påminnelser om bestillinger";
+"welcome.ready.notifications.desc" = "Varsler dagen før, på selve dagen og når en bestilling er forsinket.";
+"welcome.ready.allow" = "Tillat";
+"welcome.ready.allowed" = "Tillatt";
+"welcome.ready.denied" = "Avslått";
+"a11y.welcome.progress" = "Trinn %d av %d";

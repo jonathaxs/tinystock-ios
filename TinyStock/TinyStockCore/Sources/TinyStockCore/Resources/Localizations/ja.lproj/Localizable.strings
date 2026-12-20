@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/ja.lproj/Localizable.strings
+
+  Propósito: Japanese UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "パッケージ";
+"tab.sales" = "カレンダー";
+"tab.reports" = "レポート";
+"tab.settings" = "設定";
+
+
+/* MARK: - Common actions */
+"common.save" = "保存";
+"common.apply" = "適用";
+"common.cancel" = "キャンセル";
+"common.done" = "完了";
+"common.edit" = "編集";
+"common.delete" = "削除";
+"common.ok" = "OK";
+"keyboard.previous" = "前の項目";
+"keyboard.next" = "次の項目";
+"common.close" = "閉じる";
+"common.decrease" = "減らす";
+"common.increase" = "増やす";
+"common.clear" = "クリア";
+
+
+/* MARK: - Products */
+"products.empty.title" = "商品はまだありません";
+"products.empty.message" = "最初の商品を追加して在庫管理を始めましょう。";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "商品を追加";
+"product.form.section.prices" = "価格";
+"product.form.name" = "商品名またはカテゴリ";
+"product.form.costPrice" = "原価";
+"product.form.salePrice" = "販売価格";
+"product.form.unitProfit" = "1点あたりの利益";
+"product.form.title.edit" = "商品を編集";
+"products.details" = "詳細を見る";
+"product.details.title" = "詳細";
+"product.details.stock" = "在庫";
+"product.details.totalStock" = "総在庫";
+"product.details.potentialRevenue" = "売上見込み";
+"product.details.potentialProfit" = "利益見込み";
+"product.details.potentialFooter" = "現在の在庫と登録価格をもとに計算しています（販売チャネル手数料は含みません）。";
+"product.form.photo.choose" = "写真を選択";
+"product.form.photo.change" = "写真を変更";
+"product.form.photo.remove" = "写真を削除";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "この商品を削除しますか？";
+"product.error.emptyName" = "商品名を入力してください。";
+"product.error.duplicateName" = "このショップには同じ名前の商品がすでにあります。";
+"product.error.negativeCostPrice" = "原価はマイナスにできません。";
+"product.error.negativeSalePrice" = "販売価格はマイナスにできません。";
+"variant.error.emptyName" = "バリエーション名を入力してください。";
+"variant.error.duplicateName" = "この商品には同じ名前のバリエーションがすでにあります。";
+"variant.error.negativeQuantity" = "バリエーションの数量はマイナスにできません。";
+"variant.error.productMismatch" = "このバリエーションは別の商品のものです。";
+"stock.error.invalidQuantity" = "0より大きい数量を入力してください。";
+"stock.error.negativeBalance" = "在庫はマイナスにできません。";
+"stock.error.noChange" = "新しい数量が現在の在庫と同じです。";
+"stock.error.quantityOverflow" = "数量が在庫の上限を超えています。";
+"stock.error.productMismatch" = "このバリエーションは別の商品のものです。";
+"stock.error.movementMismatch" = "この在庫変動は別のバリエーションのものです。";
+"stock.error.alreadyReversed" = "この在庫変動はすでに取り消されています。";
+"stock.error.reversalNotAllowed" = "取り消し処理は直接取り消せません。";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "今日";
+"sales.day.yesterday" = "昨日";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "新規販売";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "確定する前に商品を選択してください。";
+"sale.error.invalidQuantity" = "数量は1点以上にしてください。";
+"sale.error.insufficientStock" = "%2$@の在庫は残り%1$d点のみです。";
+"sale.error.invalidChannelFeePercentage" = "チャネル手数料は0%〜100%の間で入力してください。";
+"sale.error.mixedStores" = "同じショップの商品を追加してください。";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "現金";
+"payment.card" = "カード";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "データはまだありません";
+"reports.placeholder.message" = "注文を登録すると、ここにレポートが表示されます。";
+"reports.period.today" = "今日";
+"reports.period.sevenDays" = "7日間";
+"reports.period.month" = "月間";
+"reports.period.all" = "すべて";
+"reports.period.custom" = "カスタム";
+"reports.period.label" = "期間";
+"reports.custom.title" = "カスタム期間";
+"reports.custom.start" = "開始日";
+"reports.custom.end" = "終了日";
+"reports.custom.invalid" = "終了日は開始日より前に設定できません。";
+"reports.received.title" = "期間内の受注";
+"reports.metric.revenue" = "注文金額";
+"reports.metric.netProfit" = "推定純利益";
+"reports.metric.orders" = "受注件数";
+"reports.metric.units" = "販売点数";
+"reports.metric.cost" = "制作コスト";
+"reports.metric.fees" = "チャネル手数料";
+"reports.activity.title" = "期間内の状況";
+"reports.activity.dispatched" = "発送済み";
+"reports.activity.completed" = "完了";
+"reports.activity.cancelled" = "キャンセル済み";
+"reports.operation.title" = "現在の作業状況";
+"reports.operation.toProduce" = "制作待ち";
+"reports.operation.readyToShip" = "発送準備完了";
+"reports.operation.overdue" = "期限超過";
+"reports.operation.shipped" = "発送済み";
+"reports.operation.openCalendar" = "この条件でカレンダーを開きます。";
+"reports.count.orders.one" = "%d件の注文";
+"reports.count.orders.other" = "%d件の注文";
+"reports.count.units.one" = "%@点";
+"reports.count.units" = "%@点";
+"reports.daily.title" = "日別";
+"reports.daily.profit" = "純利益：%@";
+"reports.empty.period.title" = "この期間の売上はありません";
+"reports.empty.period.message" = "別の期間を選ぶか、新しい販売を登録してください。";
+"reports.bestSellers.title" = "人気商品";
+"reports.bestSellers.units.one" = "%@点販売";
+"reports.bestSellers.units.other" = "%@点販売";
+"reports.channels.title" = "販売チャネル別";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "このファイルは有効なTinyStockのバックアップではありません。";
+"backup.error.unsupportedVersion" = "このバックアップは互換性のないバージョンのTinyStockで作成されています。";
+"settings.backup.file.section" = "ローカル";
+"settings.backup.export" = "バックアップを書き出す";
+"settings.backup.import" = "バックアップを読み込む";
+"settings.backup.section.footer" = "JSONファイルには、すべてのショップ、写真、商品、バリエーション、在庫履歴、注文が含まれます。";
+"settings.backup.import.confirm.title" = "現在のデータを置き換えますか？";
+"settings.backup.import.confirm.message.v2" = "このバックアップにはショップ%1$d件、商品%2$d件、バリエーション%3$d件、注文%4$d件が含まれています。現在のTinyStockのデータはすべて置き換えられます。";
+"settings.backup.import.confirm.legacy" = "この旧形式のバックアップには商品%1$d件と売上%2$d件が含まれています。選択中のショップを置き換え、現在の形式へデータを移行します。";
+"settings.backup.import.confirm.action" = "バックアップを復元";
+"settings.backup.success.title" = "バックアップ完了";
+"settings.backup.export.success" = "TinyStockのバックアップを書き出しました。";
+"settings.backup.import.success" = "TinyStockのバックアップを復元しました。";
+"settings.backup.restore.legacy.success" = "旧形式のバックアップを復元し、現在の形式へ移行しました。";
+"settings.backup.error.title" = "バックアップに失敗しました";
+"icloud.error.unavailable" = "iCloud Driveを利用できません。Apple AccountとiCloud Driveの設定を確認してください。";
+"icloud.error.downloadTimeout" = "iCloudバックアップのダウンロードが時間内に完了しませんでした。もう一度お試しください。";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "今すぐバックアップ";
+"settings.backup.icloud.restore" = "バックアップを復元";
+"settings.backup.icloud.unavailable" = "iCloud Driveを利用できません";
+"settings.backup.icloud.unavailable.footer" = "クラウドバックアップを使うには、Apple AccountにサインインしてiCloud Driveをオンにしてください。";
+"settings.backup.icloud.noBackup" = "iCloud Driveに手動バックアップはまだ保存されていません。";
+"settings.backup.icloud.lastBackup" = "最終バックアップ：%@";
+"settings.backup.icloud.restore.confirm.title" = "iCloudバックアップを復元しますか？";
+"settings.backup.icloud.restore.confirm.message" = "現在のTinyStockのデータを置き換える前に、iCloudバックアップを検証します。";
+"settings.backup.icloud.save.success" = "TinyStockのバックアップをiCloud Driveに保存しました。";
+"settings.backup.icloud.restore.success" = "iCloudバックアップを復元しました。";
+"backup.legacy.variant.default" = "標準";
+
+
+/* MARK: - Stores */
+"store.default.name" = "マイショップ";
+"store.error.emptyName" = "ショップ名を入力してください。";
+"store.error.duplicateName" = "同じ名前のショップがすでにあります。";
+"store.error.lastActiveStore" = "有効なショップは1件以上残す必要があります。";
+"store.error.archivedStore" = "有効なショップを選択してください。";
+"store.error.trashedStore" = "編集する前にこのショップを復元してください。";
+"store.error.storeNotInTrash" = "完全に削除する前に、このショップをゴミ箱へ移動してください。";
+"store.error.title" = "ショップを保存できませんでした";
+"store.switcher.accessibility" = "ショップを選択";
+"store.form.title.new" = "ショップを追加";
+"store.form.title.edit" = "ショップを編集";
+"store.form.section.identification" = "基本情報";
+"store.form.name" = "ショップ名";
+"store.form.photo.choose" = "ショップ画像を選択";
+"store.form.photo.remove" = "画像を削除";
+"stores.title" = "ショップ";
+"stores.add" = "ショップを追加";
+"stores.section.active" = "有効";
+"stores.section.organization" = "整理";
+"stores.section.footer" = "ショップごとに商品、注文、レポートを分けて管理できます。";
+"stores.archived.title" = "アーカイブ済みのショップ";
+"stores.archived.empty.title" = "アーカイブ済みのショップはありません";
+"stores.archived.empty.message" = "アーカイブしたショップがここに表示されます。";
+"stores.trash.title" = "ゴミ箱";
+"stores.trash.empty.title" = "ゴミ箱は空です";
+"stores.trash.empty.message" = "ゴミ箱に入れたショップは30日間ここに表示されます。";
+"stores.trash.footer" = "ゴミ箱のショップは30日後に完全に削除されます。";
+"stores.trash.expires" = "%@に削除";
+"stores.archive" = "アーカイブ";
+"stores.restore" = "復元";
+"stores.moveToTrash" = "ゴミ箱に入れる";
+"stores.deletePermanently" = "完全に削除";
+"stores.current" = "現在のショップ";
+"stores.actions.accessibility" = "%@の操作";
+"stores.select.hint" = "このショップを選択します。";
+"stores.error.title" = "ショップの操作を完了できませんでした";
+"stores.trash.confirm.title" = "ショップをゴミ箱に入れますか？";
+"stores.trash.confirm.message" = "「%@」とすべてのデータは30日間ゴミ箱に保管された後、完全に削除されます。";
+"stores.delete.confirm.title" = "ショップを完全に削除しますか？";
+"stores.delete.confirm.message" = "「%@」とすべてのデータが完全に削除されます：\n\n商品：%@\nバリエーション：%@\n在庫変動：%@\n注文：%@\n\niPhoneのカレンダーに保存済みの予定は変更されません。この操作は取り消せません。";
+"settings.store.manage" = "ショップを管理";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "データベースを開けませんでした";
+"app.error.dataStore.message" = "アプリを強制終了して開き直してください。解決しない場合は端末を再起動してください。";
+"product.form.error.title" = "商品を保存できませんでした";
+"product.form.error.missingVariation" = "商品にバリエーションを1つ以上追加してください。";
+"product.form.error.multipleVariations" = "複数のバリエーションがある商品は、バリエーションを非表示にできません。";
+"product.form.variant.title" = "バリエーション";
+"product.form.variant.enabled" = "バリエーションあり";
+"product.form.variant.name" = "バリエーションまたは色";
+"product.form.variant.initialStock" = "初期在庫";
+"product.form.variant.available" = "現在の在庫";
+"product.form.variant.disabled.footer" = "バリエーションがない場合、在庫は商品本体で管理されます。";
+"product.form.variant.multiple.footer" = "在庫と履歴を保持するため、複数のバリエーションがある場合は有効のままにする必要があります。";
+"product.form.photo.camera" = "写真を撮る";
+"product.form.photo.error" = "この写真を読み込めませんでした。別の画像を選択してください。";
+"product.form.photo.permission" = "カメラへのアクセスが無効です。商品写真を撮影するには、iPhoneの「設定」でアクセスを許可してください。";
+"products.catalog.search" = "商品やバリエーションを検索";
+"products.catalog.quantity" = "在庫 %@";
+"products.edit.hint" = "商品編集画面を開きます。";
+"product.form.variant.edit.hint" = "バリエーション編集画面を開きます。";
+"products.delete.stock.message" = "商品、バリエーション、在庫変動履歴が削除されます。記録済みの売上は残ります。この操作は取り消せません。";
+"products.error.title" = "商品を削除できませんでした";
+"stock.entry.navigationTitle" = "入庫";
+"stock.entry.newVariant" = "バリエーションを追加";
+"stock.entry.new" = "在庫を追加";
+"product.variant.edit.title" = "バリエーションを編集";
+"product.variant.edit.name" = "名前";
+"product.variant.edit.stock" = "在庫";
+"product.variant.new.defaultFooter" = "この商品にはまだバリエーションがありません。別のバリエーションを追加するには、商品を編集して「バリエーションあり」をオンにしてください。";
+"stock.entry.quantity" = "入庫数";
+"stock.entry.note" = "メモ";
+"stock.entry.error" = "入庫を登録できませんでした";
+"order.channel.direct" = "直接販売";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "その他";
+"order.channel.unknown" = "不明なチャネル";
+"order.fulfillment.readyStock" = "在庫発送";
+"order.fulfillment.production" = "受注制作";
+"order.status.new" = "新規";
+"order.status.awaitingProduction" = "制作待ち";
+"order.status.inProduction" = "制作中";
+"order.status.readyToShip" = "発送準備完了";
+"order.status.shipped" = "発送済み";
+"order.status.completed" = "完了";
+"order.status.cancelled" = "キャンセル済み";
+"order.item.error.quantity" = "0より大きい数量を入力してください。";
+"order.item.error.variant" = "このバリエーションは選択中の商品とショップに属していません。";
+"order.item.error.prices" = "商品の販売価格と原価には0以上の有効な金額を入力してください。";
+"order.error.empty" = "注文に商品を1点以上追加してください。";
+"order.error.store" = "アーカイブされていない有効なショップを選択してください。";
+"order.error.product" = "この商品は選択中のショップでは利用できません。";
+"order.error.variant" = "このバリエーションは選択中の商品では利用できません。";
+"order.error.quantity" = "0より大きい数量を入力してください。";
+"order.error.quantityOverflow" = "合計数量が上限を超えています。";
+"order.error.stock" = "%2$@（%3$@）を%1$@点指定しましたが、利用可能な在庫は%4$@点のみです。";
+"order.error.money" = "商品価格または注文合計が無効か、上限を超えています。";
+"order.error.fee" = "チャネル手数料は0〜100%の間で入力してください。";
+"order.error.dates" = "有効な販売日と期限を入力してください。";
+"order.error.futureDate" = "販売日に未来の日付は設定できません。";
+"order.error.shippingDate" = "発送日は販売日より前に設定できません。";
+"order.error.productionRequired" = "この注文の制作日を選択してください。";
+"order.error.productionDate" = "制作日は販売日と発送日の間に設定してください。";
+"order.error.duplicate" = "この注文はすでに登録されています。";
+"stock.error.orderManaged" = "この変動は注文に紐づいています。在庫を戻すには注文をキャンセルしてください。";
+"product.error.activeOrders" = "この商品には未完了の注文があります。削除する前に完了またはキャンセルしてください。";
+"order.form.title" = "新規販売";
+"order.form.save" = "追加";
+"order.form.error.title" = "販売を登録できませんでした";
+"order.form.section.product" = "商品";
+"order.form.noVariants" = "販売を登録する前に、この商品にバリエーションを追加してください。";
+"order.form.variant.option" = "%1$@（在庫 %2$@）";
+"order.form.quantity" = "数量";
+"order.form.fulfillment" = "対応方法";
+"order.form.fulfillment.ready.footer" = "現在の在庫を使用し、注文を発送準備完了の状態にします。";
+"order.form.fulfillment.production.footer" = "現在の在庫は変更せず、注文を制作待ちに追加します。";
+"order.form.section.customer" = "購入者";
+"order.form.buyer" = "購入者名";
+"order.form.reference" = "参照番号（任意）";
+"order.form.section.dates" = "日付";
+"order.form.orderedAt" = "販売";
+"order.form.productionDueAt" = "制作";
+"order.form.shippingDueAt" = "発送";
+"order.form.section.channel" = "販売チャネル";
+"order.form.channel" = "チャネル";
+"order.form.customChannel" = "チャネル名";
+"order.form.channelFee" = "チャネル手数料";
+"order.form.section.summary" = "合計";
+"order.form.total" = "合計";
+"order.form.fee" = "手数料";
+"order.form.netProfit" = "純利益";
+"order.form.section.notes" = "メモ";
+"order.form.note" = "メモ（任意）";
+"order.management.error.unavailable" = "この注文は利用できなくなりました。";
+"order.management.error.editing" = "発送済み、完了、またはキャンセル済みの注文は編集できません。";
+"order.management.error.cancellation" = "この注文は自動でキャンセルできなくなりました。";
+"order.management.error.data" = "この注文には現在のTinyStockで安全に変更できないデータが含まれています。";
+"order.management.error.stockHistory" = "在庫履歴がこの注文と一致しません。変更は行われませんでした。";
+"order.management.error.quantityOverflow" = "この注文の在庫を戻すと在庫上限を超えます。";
+"order.management.error.transition" = "この注文は選択したステータスへ変更できません。";
+"order.management.error.transitionDate" = "ステータスの日付は販売日や前の処理より前に設定できません。";
+"order.queue.empty.title" = "注文はまだありません";
+"order.queue.empty.message" = "商品から販売を登録すると、ここに表示されます。";
+"order.queue.unknown" = "不明なステータス";
+"order.queue.untitled" = "商品なしの注文";
+"order.queue.moreItems" = "%1$@ ほか%2$@件";
+"order.queue.productionDate" = "%@までに制作";
+"order.queue.shippingDate" = "%@までに発送";
+"order.queue.shippedDate" = "%@に発送済み";
+"order.queue.completedDate" = "%@に完了";
+"order.queue.cancelledDate" = "%@にキャンセル";
+"order.queue.orderDate" = "%@に販売";
+"order.action.produced" = "制作完了";
+"order.action.shipped" = "発送済み";
+"order.action.completed" = "完了";
+"order.action.cancel" = "注文をキャンセル";
+"order.cancel.title" = "この注文をキャンセルしますか？";
+"order.cancel.message" = "在庫発送分の数量は各バリエーションの在庫に戻されます。この操作は取り消せません。";
+"order.cancel.reason" = "理由（任意）";
+"order.operation.error.title" = "注文を更新できませんでした";
+"order.detail.title" = "注文";
+"order.detail.open.hint" = "注文の詳細を開きます。";
+"order.detail.status" = "ステータス";
+"order.detail.items" = "商品";
+"order.detail.buyer" = "購入者";
+"order.detail.reference" = "参照番号";
+"order.detail.productionStartedAt" = "制作開始";
+"order.detail.producedAt" = "制作完了";
+"order.detail.shippedAt" = "発送済み";
+"order.detail.completedAt" = "完了";
+"order.detail.cancelledAt" = "キャンセル済み";
+"order.detail.grossProfit" = "粗利益";
+"order.detail.additional" = "追加情報";
+"order.detail.cancellationReason" = "キャンセル理由";
+"order.edit.title" = "注文を編集";
+"order.edit.items.footer" = "商品、バリエーション、数量、対応方法は元の販売内容のまま保持されます。";
+"order.edit.tracking" = "追跡番号";
+
+// Calendario operacional
+"order.calendar.mode" = "表示";
+"order.calendar.day" = "日";
+"order.calendar.list" = "リスト";
+"order.calendar.today" = "今日";
+"order.calendar.previousMonth" = "前月";
+"order.calendar.nextMonth" = "翌月";
+"order.calendar.dayCount" = "注文：%@";
+"order.calendar.filter" = "注文を絞り込む";
+"order.calendar.filter.label" = "表示";
+"order.calendar.allStatuses" = "すべての注文";
+"order.calendar.overdue" = "期限超過";
+"order.calendar.overdueBadge" = "期限超過";
+"order.calendar.empty" = "この条件に一致する注文はありません";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "明日が制作期限です";
+"reminder.production.today" = "今日が制作期限です";
+"reminder.production.overdue" = "制作期限を過ぎています";
+"reminder.shipping.tomorrow" = "明日が発送期限です";
+"reminder.shipping.today" = "今日が発送期限です";
+"reminder.shipping.overdue" = "発送期限を過ぎています";
+"reminder.body" = "%1$@：%2$@";
+"reminder.product.fallback" = "注文";
+
+/* Notification settings */
+"notifications.title" = "通知";
+"notifications.enabled" = "注文リマインダー";
+"notifications.scope" = "この端末にあるすべての有効なショップ。";
+"notifications.permission" = "iOSの権限";
+"notifications.permission.status" = "状態";
+"notifications.permission.request" = "通知を許可";
+"notifications.permission.settings" = "通知設定を開く";
+"notifications.authorization.notDetermined" = "未リクエスト";
+"notifications.authorization.denied" = "iOSでブロック済み";
+"notifications.authorization.authorized" = "許可済み";
+"notifications.authorization.provisional" = "静かに通知";
+"notifications.authorization.unknown" = "利用不可";
+"notifications.stages" = "通知対象";
+"notifications.production" = "制作";
+"notifications.shipping" = "発送";
+"notifications.when" = "通知タイミング";
+"notifications.dayBefore" = "期限の前日";
+"notifications.dueDay" = "期限当日";
+"notifications.overdue" = "期限超過の翌日";
+"notifications.time" = "通知時刻";
+"notifications.time.footer" = "リマインダーは注文時刻ではなく、この現地時刻で通知されます。期限超過の通知は期限の翌日に1回だけ届きます。";
+"notifications.sound" = "サウンド";
+"notifications.scheduled" = "予定済みリマインダー";
+"notifications.deferred" = "空き待ち";
+"notifications.capacity.footer" = "直近のリマインダーが優先されます。空きができ次第、残りを予約できるよう定期的にTinyStockを開いてください。";
+"notifications.retry" = "再試行";
+"notifications.error.preferences" = "通知設定を読み込みまたは保存できませんでした。もう一度設定してください。";
+"notifications.error.permission" = "iOSで権限リクエストを完了できませんでした。もう一度お試しください。";
+"notifications.error.data" = "注文を読み込めませんでした。以前予約したリマインダーは保持されています。";
+"notifications.error.scheduling" = "一部のリマインダーを更新できませんでした。もう一度お試しください。";
+"notifications.order.unavailable" = "注文が利用できないか、ショップがアーカイブされています。";
+"notifications.order.error" = "注文を開けませんでした。カレンダーからもう一度お試しください。";
+
+/* Settings */
+"settings.section.system" = "システム";
+"settings.section.about" = "アプリ情報";
+"settings.section.visual" = "表示";
+"settings.language" = "言語";
+"settings.language.hint" = "この端末のアプリ設定を開きます。";
+"settings.backup.title" = "バックアップ";
+"settings.appearance.title" = "外観";
+"settings.appearance.mode.header" = "モード";
+"settings.appearance.mode.system" = "デバイス";
+"settings.appearance.mode.light" = "ライト";
+"settings.appearance.mode.dark" = "ダーク";
+"settings.appearance.mode.hint" = "タップしてこのモードにします。";
+"settings.color.subtitle" = "アプリ全体で使用するアクセントカラー";
+"settings.color.preview" = "プレビュー";
+"settings.color.preview.product" = "Tシャツ";
+"settings.color.hint" = "タップしてこの色にします。";
+"accessibility.selected" = "選択中";
+"accessibility.notSelected" = "未選択";
+"color.green" = "グリーン";
+"color.blue" = "ブルー";
+"color.purple" = "パープル";
+"color.red" = "レッド";
+"color.orange" = "オレンジ";
+"color.yellow" = "イエロー";
+"color.cyan" = "シアン";
+"color.pink" = "ピンク";
+"settings.about.title" = "TinyStockについて";
+"settings.about.description" = "TinyStockは、小さなショップや個人事業主が商品、バリエーション、在庫、注文、制作・発送期限を整理するためのアプリです。";
+"settings.about.developer" = "開発者";
+"settings.about.feedback" = "フィードバックを送信";
+"settings.about.website" = "開発者サイト";
+"settings.about.versionBuild" = "バージョン %1$@ (%2$@)";
+"settings.privacy.title" = "プライバシー";
+"settings.privacy.local.title" = "端末内のデータ";
+"settings.privacy.local.message" = "商品、在庫、ショップ、注文はTinyStockによってお使いの端末に保存されます。アカウントは不要で、これらのデータが開発者に送信されることはありません。";
+"settings.privacy.icloud.title" = "Appleサービス";
+"settings.privacy.icloud.message" = "バックアップや同期機能を使う場合、データはお使いのプライベートなiCloudアカウントに保存され、Apple Accountの設定に従って管理されます。";
+"settings.privacy.notifications.title" = "通知";
+"settings.privacy.notifications.message" = "注文リマインダーはiOSによって端末内でスケジュールされます。通知の許可と配信はiOSの「設定」で管理されます。";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhoneのカレンダー";
+"settings.calendar.export.section" = "予定の書き出し";
+"settings.calendar.showExport" = "書き出しオプションを表示";
+"settings.calendar.showExport.footer" = "オンにすると、対象の注文から制作・発送の予定をカレンダーへ書き出せます。";
+"settings.calendar.privacy" = "プライバシー";
+"settings.calendar.privacy.message" = "各予定は保存前にAppleカレンダーの編集画面で確認できます。TinyStockがカレンダーを読み取ることはありません。";
+"calendar.export.section" = "iPhoneのカレンダー";
+"calendar.export.production.action" = "制作を追加";
+"calendar.export.shipping.action" = "発送を追加";
+"calendar.export.production.title" = "制作：%@";
+"calendar.export.shipping.title" = "発送：%@";
+"calendar.export.subject.fallback" = "注文";
+"calendar.export.subject.multiple" = "%1$@ ほか%2$d件";
+"calendar.export.notes.store" = "ショップ：%@";
+"calendar.export.notes.buyer" = "購入者：%@";
+"calendar.export.notes.reference" = "参照番号：%@";
+"calendar.export.notes.channel" = "販売チャネル：%@";
+"calendar.export.open.hint" = "カレンダーの編集画面を開きます。";
+"stock.entry.notePlaceholder" = "任意";
+"stock.entry.currentSummary" = "現在の在庫：%@";
+"stock.entry.resultSummary" = "入庫後の在庫：%@";
+"product.form.unitProfitSummary" = "1点あたりの利益：%@";
+"product.form.variants" = "バリエーション";
+"order.form.section.reference" = "注文の参照番号";
+"order.form.optional" = "任意";
+"order.form.orderedAtTitle" = "販売日";
+"order.form.productionDueAtTitle" = "制作期限";
+"order.form.shippingDueAtTitle" = "発送期限";
+"product.details.potential" = "在庫をすべて売った場合";
+"products.mode" = "表示";
+"products.mode.products" = "商品";
+"products.mode.variants" = "バリエーション";
+"products.variants.noVariation" = "バリエーションなし";
+"products.actions" = "商品の操作";
+"products.viewMode.showGrid" = "グリッドで表示";
+"products.viewMode.showList" = "リストで表示";
+"products.grid.hint" = "タップして操作を表示します。";
+"store.switcher.current" = "現在のショップ";
+"store.switcher.others" = "ショップを切り替え";
+
+/* MARK: - Home */
+"home.add" = "追加";
+"home.box.products" = "商品";
+"home.box.units" = "在庫";
+"home.box.hint" = "各数値の意味を表示します。";
+"home.box.a11y" = "ショップ概要：商品%d点、在庫%d点、制作中の注文%d件、発送準備完了%d件、発送済み%d件";
+"home.box.info.title" = "ショップ概要";
+"home.box.info.products" = "商品";
+"home.box.info.units" = "在庫";
+"home.box.info.production" = "制作中";
+"home.box.info.ready" = "発送待ち";
+"home.box.info.shipped" = "発送済み";
+"home.box.info.orders" = "未完了の注文";
+"home.box.info.catalog" = "カタログ";
+"home.status.empty" = "商品を追加して始めましょう";
+"home.status.overdue" = "期限超過の注文：%d件";
+"home.status.outOfStock" = "在庫切れの商品：%d件";
+"home.status.open" = "未完了の注文：%d件";
+"home.status.allGood" = "すべて順調です";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "はじめる";
+"welcome.button.continue" = "続ける";
+"welcome.button.skip" = "スキップ";
+"welcome.button.back" = "戻る";
+"welcome.button.finish" = "TinyStockを使い始める";
+"welcome.start.restore" = "バックアップを復元";
+"welcome.restore.icloud" = "iCloud Driveから";
+"welcome.restore.file" = "JSONファイルから";
+"welcome.step.start.title" = "こんにちは！";
+"welcome.step.start.subtitle" = "TinyStockは、小さなショップの商品・在庫・注文をすっきり整理します。";
+"welcome.step.store.title" = "あなたのショップ";
+"welcome.step.store.subtitle" = "ショップ名は何にしますか？スキップして、あとから「設定」で変更することもできます。";
+"welcome.store.field" = "ショップ名";
+"welcome.button.addNow" = "今すぐ追加";
+"welcome.button.addProduct" = "商品を追加";
+"welcome.step.product.title" = "最初の商品";
+"welcome.step.product.subtitle" = "販売している商品を登録しましょう。1分もかかりません。";
+"welcome.product.photo.title" = "写真";
+"welcome.product.photo.desc" = "その場で撮影するか、写真ライブラリから選べます。";
+"welcome.product.price.title" = "価格と原価";
+"welcome.product.price.desc" = "両方入力すると、販売ごとの利益が表示されます。";
+"welcome.product.stock.title" = "在庫";
+"welcome.product.stock.desc" = "現在の在庫数です。販売や入庫にあわせて自動で更新されます。";
+"welcome.step.variants.title" = "バリエーション";
+"welcome.step.variants.subtitle" = "色やサイズなど、同じ商品の種類です。それぞれに在庫を持てます。";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "バリエーションあり";
+"welcome.variants.with.desc" = "S、M、LのTシャツなど、サイズごとに在庫数を管理できます。";
+"welcome.variants.without.title" = "バリエーションなし";
+"welcome.variants.without.desc" = "1種類のみの商品です。フォームで「バリエーションあり」をオフにしてください。";
+"welcome.step.ready.title" = "準備完了";
+"welcome.step.ready.subtitle" = "始める前に、売上や期限を確認する場所を見てみましょう。";
+"welcome.ready.reports.title" = "レポート";
+"welcome.ready.reports.desc" = "売上、利益、人気商品を確認できます。";
+"welcome.ready.calendar.title" = "カレンダー";
+"welcome.ready.calendar.desc" = "制作や発送の期限を確認できます。";
+"welcome.ready.notifications.title" = "注文リマインダー";
+"welcome.ready.notifications.desc" = "前日、当日、期限を過ぎたときに通知します。";
+"welcome.ready.allow" = "許可";
+"welcome.ready.allowed" = "許可済み";
+"welcome.ready.denied" = "拒否";
+"a11y.welcome.progress" = "ステップ %d / %d";

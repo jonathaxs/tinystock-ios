@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/es.lproj/Localizable.strings
+
+  Propósito: Spanish (Latin America) UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Paquetes";
+"tab.sales" = "Calendario";
+"tab.reports" = "Reportes";
+"tab.settings" = "Configuración";
+
+
+/* MARK: - Common actions */
+"common.save" = "Guardar";
+"common.apply" = "Aplicar";
+"common.cancel" = "Cancelar";
+"common.done" = "Listo";
+"common.edit" = "Editar";
+"common.delete" = "Eliminar";
+"common.ok" = "OK";
+"keyboard.previous" = "Campo anterior";
+"keyboard.next" = "Siguiente campo";
+"common.close" = "Cerrar";
+"common.decrease" = "Disminuir";
+"common.increase" = "Aumentar";
+"common.clear" = "Limpiar";
+
+
+/* MARK: - Products */
+"products.empty.title" = "Aún no hay productos";
+"products.empty.message" = "Agrega tu primer producto para empezar a llevar el inventario.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Agregar producto";
+"product.form.section.prices" = "Precios";
+"product.form.name" = "Nombre o categoría";
+"product.form.costPrice" = "Costo";
+"product.form.salePrice" = "Precio de venta";
+"product.form.unitProfit" = "Ganancia por unidad";
+"product.form.title.edit" = "Editar producto";
+"products.details" = "Ver detalles";
+"product.details.title" = "Detalles";
+"product.details.stock" = "Inventario";
+"product.details.totalStock" = "Inventario total";
+"product.details.potentialRevenue" = "Ingresos";
+"product.details.potentialProfit" = "Ganancia";
+"product.details.potentialFooter" = "Calculado con el inventario actual y los precios registrados, sin comisiones de los canales de venta.";
+"product.form.photo.choose" = "Elegir foto";
+"product.form.photo.change" = "Cambiar foto";
+"product.form.photo.remove" = "Quitar foto";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "¿Eliminar este producto?";
+"product.error.emptyName" = "Ingresa un nombre para el producto.";
+"product.error.duplicateName" = "Ya existe un producto con este nombre en esta tienda.";
+"product.error.negativeCostPrice" = "El costo de producción no puede ser negativo.";
+"product.error.negativeSalePrice" = "El precio de venta no puede ser negativo.";
+"variant.error.emptyName" = "Ingresa un nombre para la variante.";
+"variant.error.duplicateName" = "Ya existe una variante con este nombre para este producto.";
+"variant.error.negativeQuantity" = "La cantidad de la variante no puede ser negativa.";
+"variant.error.productMismatch" = "Esta variante pertenece a otro producto.";
+"stock.error.invalidQuantity" = "Ingresa una cantidad mayor que cero.";
+"stock.error.negativeBalance" = "El inventario no puede quedar negativo.";
+"stock.error.noChange" = "La nueva cantidad es igual al inventario actual.";
+"stock.error.quantityOverflow" = "Esta cantidad supera el límite de inventario permitido.";
+"stock.error.productMismatch" = "Esta variante pertenece a otro producto.";
+"stock.error.movementMismatch" = "Este movimiento de inventario pertenece a otra variante.";
+"stock.error.alreadyReversed" = "Este movimiento de inventario ya fue revertido.";
+"stock.error.reversalNotAllowed" = "Una reversión no se puede revertir directamente.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "Hoy";
+"sales.day.yesterday" = "Ayer";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "Nueva venta";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Elige un producto antes de confirmar.";
+"sale.error.invalidQuantity" = "La cantidad debe ser de al menos una unidad.";
+"sale.error.insufficientStock" = "Solo quedan %1$d unidades de %2$@ en inventario.";
+"sale.error.invalidChannelFeePercentage" = "La comisión del canal debe estar entre 0% y 100%.";
+"sale.error.mixedStores" = "Agrega productos de la misma tienda.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Efectivo";
+"payment.card" = "Tarjeta";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "Aún no hay datos";
+"reports.placeholder.message" = "Los reportes aparecerán aquí cuando registres pedidos.";
+"reports.period.today" = "Hoy";
+"reports.period.sevenDays" = "7 días";
+"reports.period.month" = "Mes";
+"reports.period.all" = "Todo";
+"reports.period.custom" = "Personalizado";
+"reports.period.label" = "Período";
+"reports.custom.title" = "Período personalizado";
+"reports.custom.start" = "Fecha de inicio";
+"reports.custom.end" = "Fecha de fin";
+"reports.custom.invalid" = "La fecha de fin no puede ser anterior a la fecha de inicio.";
+"reports.received.title" = "Pedidos recibidos en el período";
+"reports.metric.revenue" = "Valor de los pedidos";
+"reports.metric.netProfit" = "Ganancia neta estimada";
+"reports.metric.orders" = "Pedidos recibidos";
+"reports.metric.units" = "Unidades";
+"reports.metric.cost" = "Costo de producción";
+"reports.metric.fees" = "Comisiones de los canales";
+"reports.activity.title" = "Actividad en el período";
+"reports.activity.dispatched" = "Enviados";
+"reports.activity.completed" = "Completados";
+"reports.activity.cancelled" = "Cancelados";
+"reports.operation.title" = "Operación actual";
+"reports.operation.toProduce" = "Por producir";
+"reports.operation.readyToShip" = "Listos para enviar";
+"reports.operation.overdue" = "Atrasados";
+"reports.operation.shipped" = "Enviados";
+"reports.operation.openCalendar" = "Abre el Calendario con este filtro.";
+"reports.count.orders.one" = "%d pedido";
+"reports.count.orders.other" = "%d pedidos";
+"reports.count.units.one" = "%@ unidad";
+"reports.count.units" = "%@ unidades";
+"reports.daily.title" = "Por día";
+"reports.daily.profit" = "Ganancia neta: %@";
+"reports.empty.period.title" = "No hay ventas en este período";
+"reports.empty.period.message" = "Elige otro período o registra una nueva venta.";
+"reports.bestSellers.title" = "Más vendidos";
+"reports.bestSellers.units.one" = "%@ unidad vendida";
+"reports.bestSellers.units.other" = "%@ unidades vendidas";
+"reports.channels.title" = "Por canal de venta";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "Este archivo no es un respaldo válido de TinyStock.";
+"backup.error.unsupportedVersion" = "Este respaldo fue creado con una versión incompatible de TinyStock.";
+"settings.backup.file.section" = "Local";
+"settings.backup.export" = "Exportar respaldo";
+"settings.backup.import" = "Importar respaldo";
+"settings.backup.section.footer" = "El archivo JSON incluye todas las tiendas, fotos, productos, variantes, historial de inventario y pedidos.";
+"settings.backup.import.confirm.title" = "¿Reemplazar los datos actuales?";
+"settings.backup.import.confirm.message.v2" = "Este respaldo contiene %1$d tiendas, %2$d productos, %3$d variantes y %4$d pedidos. Todos los datos actuales de TinyStock serán reemplazados.";
+"settings.backup.import.confirm.legacy" = "Este respaldo antiguo contiene %1$d productos y %2$d ventas. Reemplazará la tienda seleccionada y migrará sus datos al formato actual.";
+"settings.backup.import.confirm.action" = "Restaurar respaldo";
+"settings.backup.success.title" = "Respaldo completado";
+"settings.backup.export.success" = "Se exportó el respaldo de TinyStock.";
+"settings.backup.import.success" = "Se restauró el respaldo de TinyStock.";
+"settings.backup.restore.legacy.success" = "El respaldo antiguo se restauró y se migró al formato actual.";
+"settings.backup.error.title" = "Error en el respaldo";
+"icloud.error.unavailable" = "iCloud Drive no está disponible. Revisa tu Cuenta de Apple y la configuración de iCloud Drive.";
+"icloud.error.downloadTimeout" = "El respaldo de iCloud no pudo descargarse a tiempo. Intenta de nuevo.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Respaldar ahora";
+"settings.backup.icloud.restore" = "Restaurar respaldo";
+"settings.backup.icloud.unavailable" = "iCloud Drive no disponible";
+"settings.backup.icloud.unavailable.footer" = "Inicia sesión en tu Cuenta de Apple y activa iCloud Drive para usar el respaldo en la nube.";
+"settings.backup.icloud.noBackup" = "Aún no se ha guardado ningún respaldo manual en iCloud Drive.";
+"settings.backup.icloud.lastBackup" = "Último respaldo: %@";
+"settings.backup.icloud.restore.confirm.title" = "¿Restaurar respaldo de iCloud?";
+"settings.backup.icloud.restore.confirm.message" = "El respaldo de iCloud se validará antes de reemplazar los datos actuales de TinyStock.";
+"settings.backup.icloud.save.success" = "El respaldo de TinyStock se guardó en iCloud Drive.";
+"settings.backup.icloud.restore.success" = "Se restauró el respaldo de iCloud.";
+"backup.legacy.variant.default" = "Predeterminada";
+
+
+/* MARK: - Stores */
+"store.default.name" = "Mi tienda";
+"store.error.emptyName" = "Ingresa un nombre para la tienda.";
+"store.error.duplicateName" = "Ya existe una tienda con este nombre.";
+"store.error.lastActiveStore" = "Mantén al menos una tienda activa.";
+"store.error.archivedStore" = "Elige una tienda activa.";
+"store.error.trashedStore" = "Restaura esta tienda antes de editarla.";
+"store.error.storeNotInTrash" = "Mueve esta tienda a la Papelera antes de eliminarla permanentemente.";
+"store.error.title" = "No se pudo guardar la tienda";
+"store.switcher.accessibility" = "Elegir tienda";
+"store.form.title.new" = "Agregar tienda";
+"store.form.title.edit" = "Editar tienda";
+"store.form.section.identification" = "Identificación";
+"store.form.name" = "Nombre de la tienda";
+"store.form.photo.choose" = "Elegir imagen de la tienda";
+"store.form.photo.remove" = "Quitar imagen";
+"stores.title" = "Tiendas";
+"stores.add" = "Agregar tienda";
+"stores.section.active" = "Activas";
+"stores.section.organization" = "Organización";
+"stores.section.footer" = "Cada tienda mantiene sus productos, pedidos y reportes por separado.";
+"stores.archived.title" = "Tiendas archivadas";
+"stores.archived.empty.title" = "No hay tiendas archivadas";
+"stores.archived.empty.message" = "Las tiendas que archives aparecerán aquí.";
+"stores.trash.title" = "Papelera";
+"stores.trash.empty.title" = "La Papelera está vacía";
+"stores.trash.empty.message" = "Las tiendas que muevas a la Papelera aparecerán aquí durante 30 días.";
+"stores.trash.footer" = "Las tiendas en la Papelera se eliminan permanentemente después de 30 días.";
+"stores.trash.expires" = "Se elimina el %@";
+"stores.archive" = "Archivar";
+"stores.restore" = "Restaurar";
+"stores.moveToTrash" = "Mover a la Papelera";
+"stores.deletePermanently" = "Eliminar permanentemente";
+"stores.current" = "Tienda actual";
+"stores.actions.accessibility" = "Acciones de %@";
+"stores.select.hint" = "Selecciona esta tienda.";
+"stores.error.title" = "No se pudo completar la operación de la tienda";
+"stores.trash.confirm.title" = "¿Mover tienda a la Papelera?";
+"stores.trash.confirm.message" = "\"%@\" y todos sus datos permanecerán en la Papelera durante 30 días antes de eliminarse permanentemente.";
+"stores.delete.confirm.title" = "¿Eliminar tienda permanentemente?";
+"stores.delete.confirm.message" = "\"%@\" y todos sus datos se eliminarán permanentemente:\n\nProductos: %@\nVariantes: %@\nMovimientos de inventario: %@\nPedidos: %@\n\nLos eventos ya guardados en el Calendario del iPhone no cambiarán. Esta acción no se puede deshacer.";
+"settings.store.manage" = "Administrar tiendas";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "No se pudo abrir la base de datos";
+"app.error.dataStore.message" = "Cierra la app por completo y vuelve a abrirla. Si el problema continúa, reinicia tu dispositivo.";
+"product.form.error.title" = "No se pudo guardar el producto";
+"product.form.error.missingVariation" = "Agrega al menos una variante al producto.";
+"product.form.error.multipleVariations" = "Un producto con varias variantes no puede ocultarlas.";
+"product.form.variant.title" = "Variante";
+"product.form.variant.enabled" = "Tiene variantes";
+"product.form.variant.name" = "Variante o color";
+"product.form.variant.initialStock" = "Inventario inicial";
+"product.form.variant.available" = "Inventario actual";
+"product.form.variant.disabled.footer" = "Sin variantes, el inventario se lleva directamente en el producto.";
+"product.form.variant.multiple.footer" = "Las variantes existentes deben permanecer activas para conservar su inventario e historial.";
+"product.form.photo.camera" = "Tomar foto";
+"product.form.photo.error" = "No se pudo leer esta foto. Elige otra imagen.";
+"product.form.photo.permission" = "El acceso a la cámara está desactivado. Permite el acceso en Configuración del iPhone para tomar una foto del producto.";
+"products.catalog.search" = "Buscar producto o variante";
+"products.catalog.quantity" = "%@ en inventario";
+"products.edit.hint" = "Abre el editor del producto.";
+"product.form.variant.edit.hint" = "Abre el editor de la variante.";
+"products.delete.stock.message" = "Se eliminarán el producto, sus variantes y los movimientos de inventario. Las ventas registradas se conservarán. Esta acción no se puede deshacer.";
+"products.error.title" = "No se pudo eliminar el producto";
+"stock.entry.navigationTitle" = "Entrada";
+"stock.entry.newVariant" = "Agregar variante";
+"stock.entry.new" = "Agregar inventario";
+"product.variant.edit.title" = "Editar variante";
+"product.variant.edit.name" = "Nombre";
+"product.variant.edit.stock" = "Inventario";
+"product.variant.new.defaultFooter" = "Este producto aún no tiene variantes. Edita el producto y activa Tiene variantes antes de agregar otra.";
+"stock.entry.quantity" = "Entrada de inventario";
+"stock.entry.note" = "Nota";
+"stock.entry.error" = "No se pudo registrar la entrada de inventario";
+"order.channel.direct" = "Venta directa";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Libre";
+"order.channel.other" = "Otro";
+"order.channel.unknown" = "Canal desconocido";
+"order.fulfillment.readyStock" = "Entrega inmediata";
+"order.fulfillment.production" = "Producir";
+"order.status.new" = "Nuevo";
+"order.status.awaitingProduction" = "En espera de producción";
+"order.status.inProduction" = "En producción";
+"order.status.readyToShip" = "Listo para enviar";
+"order.status.shipped" = "Enviado";
+"order.status.completed" = "Completado";
+"order.status.cancelled" = "Cancelado";
+"order.item.error.quantity" = "Ingresa una cantidad mayor que cero.";
+"order.item.error.variant" = "Esta variante no pertenece al producto ni a la tienda seleccionados.";
+"order.item.error.prices" = "El precio y el costo del producto deben ser montos válidos y no negativos.";
+"order.error.empty" = "Agrega al menos un artículo al pedido.";
+"order.error.store" = "Selecciona una tienda disponible y no archivada.";
+"order.error.product" = "Este producto no está disponible en la tienda seleccionada.";
+"order.error.variant" = "Esta variante no está disponible para el producto seleccionado.";
+"order.error.quantity" = "Ingresa una cantidad mayor que cero.";
+"order.error.quantityOverflow" = "La cantidad combinada supera el límite permitido.";
+"order.error.stock" = "Solicitaste %1$@ unidades de %2$@ (%3$@), pero solo hay %4$@ disponibles.";
+"order.error.money" = "Los precios del producto o los totales del pedido no son válidos o superan el límite permitido.";
+"order.error.fee" = "Ingresa una comisión del canal entre cero y 100 por ciento.";
+"order.error.dates" = "Ingresa fechas válidas para el pedido y los plazos.";
+"order.error.futureDate" = "La fecha de venta no puede ser futura.";
+"order.error.shippingDate" = "La fecha de envío no puede ser anterior a la fecha de venta.";
+"order.error.productionRequired" = "Selecciona una fecha de producción para este pedido.";
+"order.error.productionDate" = "La fecha de producción debe estar entre la fecha de venta y la fecha de envío.";
+"order.error.duplicate" = "Este pedido ya fue registrado.";
+"stock.error.orderManaged" = "Este movimiento pertenece a un pedido. Cancela el pedido para revertir su efecto en el inventario.";
+"product.error.activeOrders" = "Este producto tiene pedidos abiertos. Complétalos o cancélalos antes de eliminarlo.";
+"order.form.title" = "Nueva venta";
+"order.form.save" = "Agregar";
+"order.form.error.title" = "No se pudo registrar la venta";
+"order.form.section.product" = "Producto";
+"order.form.noVariants" = "Agrega una variante a este producto antes de registrar una venta.";
+"order.form.variant.option" = "%1$@ (%2$@ disponibles)";
+"order.form.quantity" = "Cantidad";
+"order.form.fulfillment" = "Preparación";
+"order.form.fulfillment.ready.footer" = "Usa el inventario disponible y deja el pedido listo para enviar.";
+"order.form.fulfillment.production.footer" = "Mantiene el inventario actual sin cambios y agrega el pedido a la cola de producción.";
+"order.form.section.customer" = "Cliente";
+"order.form.buyer" = "Nombre del cliente";
+"order.form.reference" = "Referencia del pedido (opcional)";
+"order.form.section.dates" = "Fechas";
+"order.form.orderedAt" = "Venta";
+"order.form.productionDueAt" = "Producción";
+"order.form.shippingDueAt" = "Envío";
+"order.form.section.channel" = "Canal de venta";
+"order.form.channel" = "Canal";
+"order.form.customChannel" = "Nombre del canal";
+"order.form.channelFee" = "Comisión del canal";
+"order.form.section.summary" = "Resumen";
+"order.form.total" = "Total";
+"order.form.fee" = "Comisión";
+"order.form.netProfit" = "Ganancia neta";
+"order.form.section.notes" = "Notas";
+"order.form.note" = "Nota (opcional)";
+"order.management.error.unavailable" = "Este pedido ya no está disponible.";
+"order.management.error.editing" = "Los pedidos enviados, completados o cancelados no se pueden editar.";
+"order.management.error.cancellation" = "Este pedido ya no se puede cancelar automáticamente.";
+"order.management.error.data" = "El pedido contiene datos que esta versión de TinyStock no puede modificar de forma segura.";
+"order.management.error.stockHistory" = "El historial de inventario no coincide con este pedido. No se hicieron cambios.";
+"order.management.error.quantityOverflow" = "Devolver este pedido superaría el límite de inventario permitido.";
+"order.management.error.transition" = "Este pedido no puede pasar al estado seleccionado.";
+"order.management.error.transitionDate" = "La fecha del estado no puede ser anterior a la venta ni a la operación anterior.";
+"order.queue.empty.title" = "Aún no hay pedidos";
+"order.queue.empty.message" = "Registra una venta desde un producto para agregarla a esta cola.";
+"order.queue.unknown" = "Estado desconocido";
+"order.queue.untitled" = "Pedido sin artículos";
+"order.queue.moreItems" = "%1$@ y %2$@ más";
+"order.queue.productionDate" = "Producir hasta el %@";
+"order.queue.shippingDate" = "Enviar hasta el %@";
+"order.queue.shippedDate" = "Enviado el %@";
+"order.queue.completedDate" = "Completado el %@";
+"order.queue.cancelledDate" = "Cancelado el %@";
+"order.queue.orderDate" = "Vendido el %@";
+"order.action.produced" = "Producido";
+"order.action.shipped" = "Enviado";
+"order.action.completed" = "Completar";
+"order.action.cancel" = "Cancelar pedido";
+"order.cancel.title" = "¿Cancelar este pedido?";
+"order.cancel.message" = "Las unidades de entrega inmediata volverán a sus variantes. Esta acción no se puede deshacer.";
+"order.cancel.reason" = "Motivo (opcional)";
+"order.operation.error.title" = "No se pudo actualizar el pedido";
+"order.detail.title" = "Pedido";
+"order.detail.open.hint" = "Abre los detalles del pedido.";
+"order.detail.status" = "Estado";
+"order.detail.items" = "Artículos";
+"order.detail.buyer" = "Comprador";
+"order.detail.reference" = "Referencia";
+"order.detail.productionStartedAt" = "Producción iniciada";
+"order.detail.producedAt" = "Producido";
+"order.detail.shippedAt" = "Enviado";
+"order.detail.completedAt" = "Completado";
+"order.detail.cancelledAt" = "Cancelado";
+"order.detail.grossProfit" = "Ganancia bruta";
+"order.detail.additional" = "Información adicional";
+"order.detail.cancellationReason" = "Motivo de cancelación";
+"order.edit.title" = "Editar pedido";
+"order.edit.items.footer" = "El producto, la variante, la cantidad y la preparación se mantienen de la venta original.";
+"order.edit.tracking" = "Código de seguimiento";
+
+// Calendario operacional
+"order.calendar.mode" = "Vista";
+"order.calendar.day" = "Día";
+"order.calendar.list" = "Lista";
+"order.calendar.today" = "Hoy";
+"order.calendar.previousMonth" = "Mes anterior";
+"order.calendar.nextMonth" = "Mes siguiente";
+"order.calendar.dayCount" = "Pedidos: %@";
+"order.calendar.filter" = "Filtrar pedidos";
+"order.calendar.filter.label" = "Mostrar";
+"order.calendar.allStatuses" = "Todos los pedidos";
+"order.calendar.overdue" = "Atrasados";
+"order.calendar.overdueBadge" = "Atrasado";
+"order.calendar.empty" = "No hay pedidos en esta selección";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Producción para mañana";
+"reminder.production.today" = "Producción para hoy";
+"reminder.production.overdue" = "Producción atrasada";
+"reminder.shipping.tomorrow" = "Envío para mañana";
+"reminder.shipping.today" = "Envío para hoy";
+"reminder.shipping.overdue" = "Envío atrasado";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Pedido";
+
+/* Notification settings */
+"notifications.title" = "Notificaciones";
+"notifications.enabled" = "Recordatorios de pedidos";
+"notifications.scope" = "Todas las tiendas activas en este dispositivo.";
+"notifications.permission" = "Permiso de iOS";
+"notifications.permission.status" = "Estado";
+"notifications.permission.request" = "Permitir notificaciones";
+"notifications.permission.settings" = "Abrir configuración de notificaciones";
+"notifications.authorization.notDetermined" = "No solicitado";
+"notifications.authorization.denied" = "Bloqueado en iOS";
+"notifications.authorization.authorized" = "Permitido";
+"notifications.authorization.provisional" = "Entrega silenciosa";
+"notifications.authorization.unknown" = "No disponible";
+"notifications.stages" = "Etapas";
+"notifications.production" = "Producción";
+"notifications.shipping" = "Envío";
+"notifications.when" = "Cuándo recordar";
+"notifications.dayBefore" = "El día antes del plazo";
+"notifications.dueDay" = "El día del plazo";
+"notifications.overdue" = "El primer día de atraso";
+"notifications.time" = "Hora del recordatorio";
+"notifications.time.footer" = "Los recordatorios usan esta hora local, no la hora del pedido. El aviso de atraso ocurre solo una vez, al día siguiente del plazo.";
+"notifications.sound" = "Sonido";
+"notifications.scheduled" = "Recordatorios programados";
+"notifications.deferred" = "En espera de espacio";
+"notifications.capacity.footer" = "Los recordatorios más cercanos tienen prioridad. Abre TinyStock con frecuencia para programar los demás cuando haya espacio disponible.";
+"notifications.retry" = "Intentar de nuevo";
+"notifications.error.preferences" = "No se pudieron cargar ni guardar las preferencias de notificaciones. Vuelve a configurarlas.";
+"notifications.error.permission" = "iOS no pudo completar la solicitud de permiso. Intenta de nuevo.";
+"notifications.error.data" = "No se pudieron leer los pedidos. Se conservaron los recordatorios programados anteriormente.";
+"notifications.error.scheduling" = "No se pudieron actualizar algunos recordatorios. Intenta de nuevo.";
+"notifications.order.unavailable" = "Pedido no disponible o tienda archivada.";
+"notifications.order.error" = "No se pudo abrir el pedido. Intenta de nuevo desde Calendario.";
+
+/* Settings */
+"settings.section.system" = "Sistema";
+"settings.section.about" = "Acerca de";
+"settings.section.visual" = "Pantalla";
+"settings.language" = "Idioma";
+"settings.language.hint" = "Abre la configuración de la app en este dispositivo.";
+"settings.backup.title" = "Respaldos";
+"settings.appearance.title" = "Apariencia";
+"settings.appearance.mode.header" = "Modo";
+"settings.appearance.mode.system" = "Dispositivo";
+"settings.appearance.mode.light" = "Claro";
+"settings.appearance.mode.dark" = "Oscuro";
+"settings.appearance.mode.hint" = "Toca para usar este modo.";
+"settings.color.subtitle" = "Color destacado usado en toda la app";
+"settings.color.preview" = "Vista previa";
+"settings.color.preview.product" = "Camiseta";
+"settings.color.hint" = "Toca para usar este color.";
+"accessibility.selected" = "Seleccionado";
+"accessibility.notSelected" = "No seleccionado";
+"color.green" = "Verde";
+"color.blue" = "Azul";
+"color.purple" = "Morado";
+"color.red" = "Rojo";
+"color.orange" = "Naranja";
+"color.yellow" = "Amarillo";
+"color.cyan" = "Cian";
+"color.pink" = "Rosa";
+"settings.about.title" = "Acerca de TinyStock";
+"settings.about.description" = "TinyStock ayuda a pequeños vendedores a organizar productos, variantes, inventario, pedidos, producción y plazos de envío.";
+"settings.about.developer" = "Desarrollador";
+"settings.about.feedback" = "Enviar comentarios";
+"settings.about.website" = "Sitio web del desarrollador";
+"settings.about.versionBuild" = "Versión %1$@ (%2$@)";
+"settings.privacy.title" = "Privacidad";
+"settings.privacy.local.title" = "Datos en este dispositivo";
+"settings.privacy.local.message" = "TinyStock guarda los productos, el inventario, las tiendas y los pedidos en tu dispositivo. TinyStock no requiere una cuenta y no envía estos datos al desarrollador.";
+"settings.privacy.icloud.title" = "Servicios de Apple";
+"settings.privacy.icloud.message" = "Cuando usas funciones de respaldo o sincronización, los datos pueden guardarse en tu cuenta privada de iCloud y gestionarse según la configuración de tu Cuenta de Apple.";
+"settings.privacy.notifications.title" = "Notificaciones";
+"settings.privacy.notifications.message" = "iOS programa los recordatorios de pedidos localmente. El permiso y la entrega de las notificaciones se controlan en Configuración de iOS.";
+
+/* Calendar export */
+"settings.calendar.title" = "Calendario del iPhone";
+"settings.calendar.export.section" = "Exportación de eventos";
+"settings.calendar.showExport" = "Mostrar opciones de exportación";
+"settings.calendar.showExport.footer" = "Al activarlo, los pedidos elegibles ofrecen eventos de producción y envío para exportar.";
+"settings.calendar.privacy" = "Privacidad";
+"settings.calendar.privacy.message" = "Cada evento se revisa en el editor de Calendario de Apple antes de guardarlo. TinyStock no lee tus calendarios.";
+"calendar.export.section" = "Calendario del iPhone";
+"calendar.export.production.action" = "Agregar producción";
+"calendar.export.shipping.action" = "Agregar envío";
+"calendar.export.production.title" = "Producir: %@";
+"calendar.export.shipping.title" = "Enviar: %@";
+"calendar.export.subject.fallback" = "Pedido";
+"calendar.export.subject.multiple" = "%1$@ + %2$d más";
+"calendar.export.notes.store" = "Tienda: %@";
+"calendar.export.notes.buyer" = "Comprador: %@";
+"calendar.export.notes.reference" = "Referencia: %@";
+"calendar.export.notes.channel" = "Canal de venta: %@";
+"calendar.export.open.hint" = "Abre el editor de Calendario.";
+"stock.entry.notePlaceholder" = "Opcional";
+"stock.entry.currentSummary" = "Inventario actual: %@";
+"stock.entry.resultSummary" = "Inventario después de la entrada: %@";
+"product.form.unitProfitSummary" = "Ganancia por unidad: %@";
+"product.form.variants" = "Variantes";
+"order.form.section.reference" = "Referencia del pedido";
+"order.form.optional" = "Opcional";
+"order.form.orderedAtTitle" = "Fecha de venta";
+"order.form.productionDueAtTitle" = "Producir hasta";
+"order.form.shippingDueAtTitle" = "Enviar hasta";
+"product.details.potential" = "Si se vende todo el inventario";
+"products.mode" = "Vista";
+"products.mode.products" = "Productos";
+"products.mode.variants" = "Variantes";
+"products.variants.noVariation" = "Sin variante";
+"products.actions" = "Acciones del producto";
+"products.viewMode.showGrid" = "Ver en cuadrícula";
+"products.viewMode.showList" = "Ver en lista";
+"products.grid.hint" = "Toca para ver las acciones.";
+"store.switcher.current" = "Tienda actual";
+"store.switcher.others" = "Cambiar de tienda";
+
+/* MARK: - Home */
+"home.add" = "Agregar";
+"home.box.products" = "productos";
+"home.box.units" = "en inventario";
+"home.box.hint" = "Muestra qué significa cada número.";
+"home.box.a11y" = "Resumen de la tienda: %d productos, %d unidades en inventario, %d pedidos en producción, %d listos para enviar, %d enviados";
+"home.box.info.title" = "Resumen de la tienda";
+"home.box.info.products" = "Productos";
+"home.box.info.units" = "En inventario";
+"home.box.info.production" = "En producción";
+"home.box.info.ready" = "Por enviar";
+"home.box.info.shipped" = "Enviados";
+"home.box.info.orders" = "Pedidos abiertos";
+"home.box.info.catalog" = "Catálogo";
+"home.status.empty" = "Agrega un producto para empezar";
+"home.status.overdue" = "Pedidos atrasados: %d";
+"home.status.outOfStock" = "Productos sin inventario: %d";
+"home.status.open" = "Pedidos abiertos: %d";
+"home.status.allGood" = "Todo al día";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Comenzar";
+"welcome.button.continue" = "Continuar";
+"welcome.button.skip" = "Omitir";
+"welcome.button.back" = "Atrás";
+"welcome.button.finish" = "Empezar a usar TinyStock";
+"welcome.start.restore" = "Restaurar respaldo";
+"welcome.restore.icloud" = "Desde iCloud Drive";
+"welcome.restore.file" = "Desde un archivo JSON";
+"welcome.step.start.title" = "¡Hola!";
+"welcome.step.start.subtitle" = "TinyStock mantiene organizados los productos, el inventario y los pedidos de tu pequeño negocio.";
+"welcome.step.store.title" = "Tu tienda";
+"welcome.step.store.subtitle" = "¿Cómo se llama tu tienda? Puedes omitir este paso y cambiarlo después en Configuración.";
+"welcome.store.field" = "Nombre de la tienda";
+"welcome.button.addNow" = "Agregar ahora";
+"welcome.button.addProduct" = "Agregar producto";
+"welcome.step.product.title" = "Tu primer producto";
+"welcome.step.product.subtitle" = "Agrega algo que vendas. Toma menos de un minuto.";
+"welcome.product.photo.title" = "Foto";
+"welcome.product.photo.desc" = "Toma una ahora o elige una de tu galería.";
+"welcome.product.price.title" = "Precio y costo";
+"welcome.product.price.desc" = "Con ambos, la app muestra la ganancia de cada venta.";
+"welcome.product.stock.title" = "Inventario";
+"welcome.product.stock.desc" = "Cuántas unidades tienes ahora. Las ventas y entradas lo actualizan automáticamente.";
+"welcome.step.variants.title" = "Variantes";
+"welcome.step.variants.subtitle" = "Versiones del mismo producto, como color o talla. Cada una tiene su propio inventario.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "Con variantes";
+"welcome.variants.with.desc" = "Una camiseta en S, M y L, cada talla con su propia cantidad.";
+"welcome.variants.without.title" = "Sin variantes";
+"welcome.variants.without.desc" = "Un producto con una sola presentación. En el formulario, desactiva Tiene variantes.";
+"welcome.step.ready.title" = "Todo listo";
+"welcome.step.ready.subtitle" = "Antes de empezar, aquí es donde puedes seguir tus ventas y plazos.";
+"welcome.ready.reports.title" = "Reportes";
+"welcome.ready.reports.desc" = "Ventas, ganancias y los más vendidos.";
+"welcome.ready.calendar.title" = "Calendario";
+"welcome.ready.calendar.desc" = "Fechas de producción y envío.";
+"welcome.ready.notifications.title" = "Recordatorios de pedidos";
+"welcome.ready.notifications.desc" = "Avisos el día anterior, el mismo día y cuando un pedido se atrasa.";
+"welcome.ready.allow" = "Permitir";
+"welcome.ready.allowed" = "Permitido";
+"welcome.ready.denied" = "Denegado";
+"a11y.welcome.progress" = "Paso %d de %d";

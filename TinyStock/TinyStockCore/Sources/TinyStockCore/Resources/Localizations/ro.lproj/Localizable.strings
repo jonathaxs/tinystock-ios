@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/ro.lproj/Localizable.strings
+
+  Propósito: Romanian UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "Pachete";
+"tab.sales" = "Calendar";
+"tab.reports" = "Rapoarte";
+"tab.settings" = "Setări";
+
+
+/* MARK: - Common actions */
+"common.save" = "Salvează";
+"common.apply" = "Aplică";
+"common.cancel" = "Anulează";
+"common.done" = "Gata";
+"common.edit" = "Editează";
+"common.delete" = "Șterge";
+"common.ok" = "OK";
+"keyboard.previous" = "Câmpul anterior";
+"keyboard.next" = "Câmpul următor";
+"common.close" = "Închide";
+"common.decrease" = "Scade";
+"common.increase" = "Crește";
+"common.clear" = "Golește";
+
+
+/* MARK: - Products */
+"products.empty.title" = "Niciun produs încă";
+"products.empty.message" = "Adaugă primul tău produs ca să începi să urmărești stocul.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "Adaugă produs";
+"product.form.section.prices" = "Prețuri";
+"product.form.name" = "Nume sau categorie";
+"product.form.costPrice" = "Cost";
+"product.form.salePrice" = "Preț de vânzare";
+"product.form.unitProfit" = "Profit pe unitate";
+"product.form.title.edit" = "Editează produsul";
+"products.details" = "Vezi detalii";
+"product.details.title" = "Detalii";
+"product.details.stock" = "Stoc";
+"product.details.totalStock" = "Stoc total";
+"product.details.potentialRevenue" = "Venituri";
+"product.details.potentialProfit" = "Profit";
+"product.details.potentialFooter" = "Calculat pe baza stocului actual și a prețurilor înregistrate, fără comisioanele canalelor de vânzare.";
+"product.form.photo.choose" = "Alege o fotografie";
+"product.form.photo.change" = "Schimbă fotografia";
+"product.form.photo.remove" = "Elimină fotografia";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "Ștergi acest produs?";
+"product.error.emptyName" = "Introdu un nume pentru produs.";
+"product.error.duplicateName" = "Există deja un produs cu acest nume în acest magazin.";
+"product.error.negativeCostPrice" = "Costul de producție nu poate fi negativ.";
+"product.error.negativeSalePrice" = "Prețul de vânzare nu poate fi negativ.";
+"variant.error.emptyName" = "Introdu un nume pentru variantă.";
+"variant.error.duplicateName" = "Există deja o variantă cu acest nume pentru acest produs.";
+"variant.error.negativeQuantity" = "Cantitatea variantei nu poate fi negativă.";
+"variant.error.productMismatch" = "Această variantă aparține altui produs.";
+"stock.error.invalidQuantity" = "Introdu o cantitate mai mare decât zero.";
+"stock.error.negativeBalance" = "Stocul nu poate deveni negativ.";
+"stock.error.noChange" = "Noua cantitate este identică cu stocul actual.";
+"stock.error.quantityOverflow" = "Această cantitate depășește limita de stoc acceptată.";
+"stock.error.productMismatch" = "Această variantă aparține altui produs.";
+"stock.error.movementMismatch" = "Această mișcare de stoc aparține altei variante.";
+"stock.error.alreadyReversed" = "Această mișcare de stoc a fost deja inversată.";
+"stock.error.reversalNotAllowed" = "O inversare nu poate fi inversată direct.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "Azi";
+"sales.day.yesterday" = "Ieri";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "Vânzare nouă";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "Alege un produs înainte de a confirma.";
+"sale.error.invalidQuantity" = "Cantitatea trebuie să fie de cel puțin o unitate.";
+"sale.error.insufficientStock" = "Au mai rămas doar %1$d unități de %2$@ în stoc.";
+"sale.error.invalidChannelFeePercentage" = "Comisionul canalului trebuie să fie între 0% și 100%.";
+"sale.error.mixedStores" = "Adaugă produse din același magazin.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "Numerar";
+"payment.card" = "Card";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "Încă nu există date";
+"reports.placeholder.message" = "Rapoartele vor apărea aici după ce înregistrezi comenzi.";
+"reports.period.today" = "Azi";
+"reports.period.sevenDays" = "7 zile";
+"reports.period.month" = "Lună";
+"reports.period.all" = "Tot";
+"reports.period.custom" = "Personalizat";
+"reports.period.label" = "Perioadă";
+"reports.custom.title" = "Perioadă personalizată";
+"reports.custom.start" = "Data de început";
+"reports.custom.end" = "Data de sfârșit";
+"reports.custom.invalid" = "Data de sfârșit nu poate fi anterioară datei de început.";
+"reports.received.title" = "Comenzi primite în această perioadă";
+"reports.metric.revenue" = "Valoarea comenzilor";
+"reports.metric.netProfit" = "Profit net estimat";
+"reports.metric.orders" = "Comenzi primite";
+"reports.metric.units" = "Unități";
+"reports.metric.cost" = "Cost de producție";
+"reports.metric.fees" = "Comisioane canale";
+"reports.activity.title" = "Activitate în această perioadă";
+"reports.activity.dispatched" = "Expediate";
+"reports.activity.completed" = "Finalizate";
+"reports.activity.cancelled" = "Anulate";
+"reports.operation.title" = "Operațiuni curente";
+"reports.operation.toProduce" = "De produs";
+"reports.operation.readyToShip" = "Gata de expediere";
+"reports.operation.overdue" = "Întârziate";
+"reports.operation.shipped" = "Expediate";
+"reports.operation.openCalendar" = "Deschide Calendarul cu acest filtru.";
+"reports.count.orders.one" = "%d comandă";
+"reports.count.orders.other" = "%d comenzi";
+"reports.count.units.one" = "%@ unitate";
+"reports.count.units" = "%@ unități";
+"reports.daily.title" = "Pe zi";
+"reports.daily.profit" = "Profit net: %@";
+"reports.empty.period.title" = "Nicio vânzare în această perioadă";
+"reports.empty.period.message" = "Alege altă perioadă sau înregistrează o vânzare nouă.";
+"reports.bestSellers.title" = "Cele mai vândute";
+"reports.bestSellers.units.one" = "%@ unitate vândută";
+"reports.bestSellers.units.other" = "%@ unități vândute";
+"reports.channels.title" = "După canalul de vânzare";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "Acest fișier nu este un backup TinyStock valid.";
+"backup.error.unsupportedVersion" = "Acest backup a fost creat cu o versiune incompatibilă de TinyStock.";
+"settings.backup.file.section" = "Local";
+"settings.backup.export" = "Exportă backup";
+"settings.backup.import" = "Importă backup";
+"settings.backup.section.footer" = "Fișierul JSON include toate magazinele, fotografiile, produsele, variantele, istoricul stocului și comenzile.";
+"settings.backup.import.confirm.title" = "Înlocuiești datele actuale?";
+"settings.backup.import.confirm.message.v2" = "Acest backup conține %1$d magazine, %2$d produse, %3$d variante și %4$d comenzi. Toate datele actuale din TinyStock vor fi înlocuite.";
+"settings.backup.import.confirm.legacy" = "Acest backup mai vechi conține %1$d produse și %2$d vânzări. Va înlocui magazinul selectat și va migra datele la formatul actual.";
+"settings.backup.import.confirm.action" = "Restaurează backup";
+"settings.backup.success.title" = "Backup finalizat";
+"settings.backup.export.success" = "Backupul TinyStock a fost exportat.";
+"settings.backup.import.success" = "Backupul TinyStock a fost restaurat.";
+"settings.backup.restore.legacy.success" = "Backupul mai vechi a fost restaurat și migrat la formatul actual.";
+"settings.backup.error.title" = "Backup eșuat";
+"icloud.error.unavailable" = "iCloud Drive este indisponibil. Verifică setările pentru Contul Apple și iCloud Drive.";
+"icloud.error.downloadTimeout" = "Backupul iCloud nu a putut fi descărcat la timp. Încearcă din nou.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "Fă backup acum";
+"settings.backup.icloud.restore" = "Restaurează backup";
+"settings.backup.icloud.unavailable" = "iCloud Drive indisponibil";
+"settings.backup.icloud.unavailable.footer" = "Conectează-te la Contul tău Apple și activează iCloud Drive pentru a folosi backupul în cloud.";
+"settings.backup.icloud.noBackup" = "Nu a fost salvat încă niciun backup manual în iCloud Drive.";
+"settings.backup.icloud.lastBackup" = "Ultimul backup: %@";
+"settings.backup.icloud.restore.confirm.title" = "Restaurezi backupul iCloud?";
+"settings.backup.icloud.restore.confirm.message" = "Backupul iCloud va fi validat înainte de a înlocui datele actuale din TinyStock.";
+"settings.backup.icloud.save.success" = "Backupul TinyStock a fost salvat în iCloud Drive.";
+"settings.backup.icloud.restore.success" = "Backupul iCloud a fost restaurat.";
+"backup.legacy.variant.default" = "Implicit";
+
+
+/* MARK: - Stores */
+"store.default.name" = "Magazinul meu";
+"store.error.emptyName" = "Introdu un nume pentru magazin.";
+"store.error.duplicateName" = "Există deja un magazin cu acest nume.";
+"store.error.lastActiveStore" = "Păstrează cel puțin un magazin activ.";
+"store.error.archivedStore" = "Alege un magazin activ.";
+"store.error.trashedStore" = "Restaurează acest magazin înainte de a-l edita.";
+"store.error.storeNotInTrash" = "Mută acest magazin în Coșul de gunoi înainte de a-l șterge definitiv.";
+"store.error.title" = "Magazinul nu a putut fi salvat";
+"store.switcher.accessibility" = "Alege magazinul";
+"store.form.title.new" = "Adaugă magazin";
+"store.form.title.edit" = "Editează magazinul";
+"store.form.section.identification" = "Identificare";
+"store.form.name" = "Numele magazinului";
+"store.form.photo.choose" = "Alege imaginea magazinului";
+"store.form.photo.remove" = "Elimină imaginea";
+"stores.title" = "Magazine";
+"stores.add" = "Adaugă magazin";
+"stores.section.active" = "Active";
+"stores.section.organization" = "Organizare";
+"stores.section.footer" = "Fiecare magazin își păstrează separat produsele, comenzile și rapoartele.";
+"stores.archived.title" = "Magazine arhivate";
+"stores.archived.empty.title" = "Niciun magazin arhivat";
+"stores.archived.empty.message" = "Magazinele pe care le arhivezi vor apărea aici.";
+"stores.trash.title" = "Coș de gunoi";
+"stores.trash.empty.title" = "Coșul de gunoi este gol";
+"stores.trash.empty.message" = "Magazinele mutate în Coșul de gunoi vor rămâne aici timp de 30 de zile.";
+"stores.trash.footer" = "Magazinele din Coșul de gunoi sunt șterse definitiv după 30 de zile.";
+"stores.trash.expires" = "Se șterge pe %@";
+"stores.archive" = "Arhivează";
+"stores.restore" = "Restaurează";
+"stores.moveToTrash" = "Mută în Coșul de gunoi";
+"stores.deletePermanently" = "Șterge definitiv";
+"stores.current" = "Magazinul actual";
+"stores.actions.accessibility" = "Acțiuni pentru %@";
+"stores.select.hint" = "Selectează acest magazin.";
+"stores.error.title" = "Operațiunea nu a putut fi finalizată";
+"stores.trash.confirm.title" = "Muți magazinul în Coșul de gunoi?";
+"stores.trash.confirm.message" = "\"%@\" și toate datele sale vor rămâne în Coșul de gunoi timp de 30 de zile înainte de a fi șterse definitiv.";
+"stores.delete.confirm.title" = "Ștergi definitiv magazinul?";
+"stores.delete.confirm.message" = "\"%@\" și toate datele sale vor fi șterse definitiv:\n\nProduse: %@\nVariante: %@\nMișcări de stoc: %@\nComenzi: %@\n\nEvenimentele salvate deja în Calendarul iPhone nu vor fi modificate. Această acțiune nu poate fi anulată.";
+"settings.store.manage" = "Gestionează magazinele";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "Baza de date nu a putut fi deschisă";
+"app.error.dataStore.message" = "Închide forțat și redeschide aplicația. Dacă problema persistă, repornește dispozitivul.";
+"product.form.error.title" = "Produsul nu a putut fi salvat";
+"product.form.error.missingVariation" = "Adaugă cel puțin o variantă produsului.";
+"product.form.error.multipleVariations" = "Un produs cu mai multe variante nu le poate ascunde.";
+"product.form.variant.title" = "Variantă";
+"product.form.variant.enabled" = "Are variante";
+"product.form.variant.name" = "Variantă sau culoare";
+"product.form.variant.initialStock" = "Stoc inițial";
+"product.form.variant.available" = "Stoc actual";
+"product.form.variant.disabled.footer" = "Fără variante, stocul rămâne direct pe produs.";
+"product.form.variant.multiple.footer" = "Variantele multiple existente trebuie să rămână active pentru a le păstra stocul și istoricul.";
+"product.form.photo.camera" = "Fă o fotografie";
+"product.form.photo.error" = "Această fotografie nu a putut fi citită. Alege altă imagine.";
+"product.form.photo.permission" = "Accesul la cameră este dezactivat. Permite accesul în Configurări iPhone pentru a fotografia produsul.";
+"products.catalog.search" = "Caută după produs sau variantă";
+"products.catalog.quantity" = "%@ în stoc";
+"products.edit.hint" = "Deschide editorul de produs.";
+"product.form.variant.edit.hint" = "Deschide editorul de variantă.";
+"products.delete.stock.message" = "Produsul, variantele și mișcările de stoc vor fi șterse. Vânzările înregistrate vor fi păstrate. Această acțiune nu poate fi anulată.";
+"products.error.title" = "Produsul nu a putut fi șters";
+"stock.entry.navigationTitle" = "Intrare";
+"stock.entry.newVariant" = "Adaugă variantă";
+"stock.entry.new" = "Adaugă stoc";
+"product.variant.edit.title" = "Editează varianta";
+"product.variant.edit.name" = "Nume";
+"product.variant.edit.stock" = "Stoc";
+"product.variant.new.defaultFooter" = "Acest produs nu are încă variante. Editează produsul și activează Are variante înainte de a adăuga alta.";
+"stock.entry.quantity" = "Intrare de stoc";
+"stock.entry.note" = "Notă";
+"stock.entry.error" = "Intrarea de stoc nu a putut fi înregistrată";
+"order.channel.direct" = "Vânzare directă";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "Altul";
+"order.channel.unknown" = "Canal necunoscut";
+"order.fulfillment.readyStock" = "Din stoc";
+"order.fulfillment.production" = "De produs";
+"order.status.new" = "Nouă";
+"order.status.awaitingProduction" = "În așteptarea producției";
+"order.status.inProduction" = "În producție";
+"order.status.readyToShip" = "Gata de expediere";
+"order.status.shipped" = "Expediată";
+"order.status.completed" = "Finalizată";
+"order.status.cancelled" = "Anulată";
+"order.item.error.quantity" = "Introdu o cantitate mai mare decât zero.";
+"order.item.error.variant" = "Această variantă nu aparține produsului și magazinului selectat.";
+"order.item.error.prices" = "Prețul și costul produsului trebuie să fie sume valide, nenegative.";
+"order.error.empty" = "Adaugă cel puțin un articol în comandă.";
+"order.error.store" = "Selectează un magazin disponibil și nearhivat.";
+"order.error.product" = "Acest produs nu este disponibil în magazinul selectat.";
+"order.error.variant" = "Această variantă nu este disponibilă pentru produsul selectat.";
+"order.error.quantity" = "Introdu o cantitate mai mare decât zero.";
+"order.error.quantityOverflow" = "Cantitatea totală depășește limita acceptată.";
+"order.error.stock" = "Ai solicitat %1$@ unități de %2$@ (%3$@), dar doar %4$@ sunt disponibile.";
+"order.error.money" = "Prețurile produsului sau totalurile comenzii sunt invalide sau depășesc limita acceptată.";
+"order.error.fee" = "Introdu un comision de canal între zero și 100 la sută.";
+"order.error.dates" = "Introdu date valide pentru comandă și termene.";
+"order.error.futureDate" = "Data vânzării nu poate fi în viitor.";
+"order.error.shippingDate" = "Data expedierii nu poate fi anterioară datei vânzării.";
+"order.error.productionRequired" = "Selectează o dată de producție pentru această comandă.";
+"order.error.productionDate" = "Data de producție trebuie să fie între data vânzării și data expedierii.";
+"order.error.duplicate" = "Această comandă a fost deja înregistrată.";
+"stock.error.orderManaged" = "Această mișcare aparține unei comenzi. Anulează comanda pentru a inversa efectul asupra stocului.";
+"product.error.activeOrders" = "Acest produs are comenzi deschise. Finalizează-le sau anulează-le înainte de a-l șterge.";
+"order.form.title" = "Vânzare nouă";
+"order.form.save" = "Adaugă";
+"order.form.error.title" = "Vânzarea nu a putut fi înregistrată";
+"order.form.section.product" = "Produs";
+"order.form.noVariants" = "Adaugă o variantă acestui produs înainte de a înregistra o vânzare.";
+"order.form.variant.option" = "%1$@ (%2$@ disponibile)";
+"order.form.quantity" = "Cantitate";
+"order.form.fulfillment" = "Onorare";
+"order.form.fulfillment.ready.footer" = "Folosește stocul disponibil și lasă comanda gata de expediere.";
+"order.form.fulfillment.production.footer" = "Păstrează stocul actual neschimbat și adaugă comanda în lista de producție.";
+"order.form.section.customer" = "Client";
+"order.form.buyer" = "Numele clientului";
+"order.form.reference" = "Referință comandă (opțional)";
+"order.form.section.dates" = "Date";
+"order.form.orderedAt" = "Vânzare";
+"order.form.productionDueAt" = "Producție";
+"order.form.shippingDueAt" = "Expediere";
+"order.form.section.channel" = "Canal de vânzare";
+"order.form.channel" = "Canal";
+"order.form.customChannel" = "Numele canalului";
+"order.form.channelFee" = "Comision canal";
+"order.form.section.summary" = "Rezumat";
+"order.form.total" = "Total";
+"order.form.fee" = "Comision";
+"order.form.netProfit" = "Profit net";
+"order.form.section.notes" = "Note";
+"order.form.note" = "Notă (opțional)";
+"order.management.error.unavailable" = "Această comandă nu mai este disponibilă.";
+"order.management.error.editing" = "Comenzile expediate, finalizate sau anulate nu pot fi editate.";
+"order.management.error.cancellation" = "Această comandă nu mai poate fi anulată automat.";
+"order.management.error.data" = "Comanda conține date pe care această versiune de TinyStock nu le poate modifica în siguranță.";
+"order.management.error.stockHistory" = "Istoricul stocului nu corespunde acestei comenzi. Nu s-au făcut modificări.";
+"order.management.error.quantityOverflow" = "Returnarea acestei comenzi ar depăși limita de stoc acceptată.";
+"order.management.error.transition" = "Această comandă nu poate trece la starea selectată.";
+"order.management.error.transitionDate" = "Data stării nu poate fi anterioară vânzării sau operațiunii precedente.";
+"order.queue.empty.title" = "Nicio comandă încă";
+"order.queue.empty.message" = "Înregistrează o vânzare dintr-un produs pentru a o adăuga în această listă.";
+"order.queue.unknown" = "Stare necunoscută";
+"order.queue.untitled" = "Comandă fără articole";
+"order.queue.moreItems" = "%1$@ și încă %2$@";
+"order.queue.productionDate" = "De produs până pe %@";
+"order.queue.shippingDate" = "De expediat până pe %@";
+"order.queue.shippedDate" = "Expediată pe %@";
+"order.queue.completedDate" = "Finalizată pe %@";
+"order.queue.cancelledDate" = "Anulată pe %@";
+"order.queue.orderDate" = "Vândută pe %@";
+"order.action.produced" = "Produsă";
+"order.action.shipped" = "Expediată";
+"order.action.completed" = "Finalizează";
+"order.action.cancel" = "Anulează comanda";
+"order.cancel.title" = "Anulezi această comandă?";
+"order.cancel.message" = "Unitățile din stoc vor fi returnate la variantele lor. Această acțiune nu poate fi anulată.";
+"order.cancel.reason" = "Motiv (opțional)";
+"order.operation.error.title" = "Comanda nu a putut fi actualizată";
+"order.detail.title" = "Comandă";
+"order.detail.open.hint" = "Deschide detaliile comenzii.";
+"order.detail.status" = "Stare";
+"order.detail.items" = "Articole";
+"order.detail.buyer" = "Cumpărător";
+"order.detail.reference" = "Referință";
+"order.detail.productionStartedAt" = "Producție începută";
+"order.detail.producedAt" = "Produsă";
+"order.detail.shippedAt" = "Expediată";
+"order.detail.completedAt" = "Finalizată";
+"order.detail.cancelledAt" = "Anulată";
+"order.detail.grossProfit" = "Profit brut";
+"order.detail.additional" = "Informații suplimentare";
+"order.detail.cancellationReason" = "Motivul anulării";
+"order.edit.title" = "Editează comanda";
+"order.edit.items.footer" = "Produsul, varianta, cantitatea și onorarea se păstrează din vânzarea inițială.";
+"order.edit.tracking" = "Cod de urmărire";
+
+// Calendario operacional
+"order.calendar.mode" = "Vizualizare";
+"order.calendar.day" = "Zi";
+"order.calendar.list" = "Listă";
+"order.calendar.today" = "Azi";
+"order.calendar.previousMonth" = "Luna anterioară";
+"order.calendar.nextMonth" = "Luna următoare";
+"order.calendar.dayCount" = "Comenzi: %@";
+"order.calendar.filter" = "Filtrează comenzile";
+"order.calendar.filter.label" = "Afișează";
+"order.calendar.allStatuses" = "Toate comenzile";
+"order.calendar.overdue" = "Întârziate";
+"order.calendar.overdueBadge" = "Întârziată";
+"order.calendar.empty" = "Nicio comandă pentru această selecție";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "Producție cu termen mâine";
+"reminder.production.today" = "Producție cu termen azi";
+"reminder.production.overdue" = "Producție întârziată";
+"reminder.shipping.tomorrow" = "Expediere cu termen mâine";
+"reminder.shipping.today" = "Expediere cu termen azi";
+"reminder.shipping.overdue" = "Expediere întârziată";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "Comandă";
+
+/* Notification settings */
+"notifications.title" = "Notificări";
+"notifications.enabled" = "Mementouri comenzi";
+"notifications.scope" = "Toate magazinele active pe acest dispozitiv.";
+"notifications.permission" = "Permisiune iOS";
+"notifications.permission.status" = "Stare";
+"notifications.permission.request" = "Permite notificările";
+"notifications.permission.settings" = "Deschide setările de notificări";
+"notifications.authorization.notDetermined" = "Nesolicitată";
+"notifications.authorization.denied" = "Blocată în iOS";
+"notifications.authorization.authorized" = "Permisă";
+"notifications.authorization.provisional" = "Livrare silențioasă";
+"notifications.authorization.unknown" = "Indisponibilă";
+"notifications.stages" = "Etape";
+"notifications.production" = "Producție";
+"notifications.shipping" = "Expediere";
+"notifications.when" = "Când să primești mementouri";
+"notifications.dayBefore" = "Cu o zi înainte de termen";
+"notifications.dueDay" = "În ziua termenului";
+"notifications.overdue" = "În prima zi de întârziere";
+"notifications.time" = "Ora mementourilor";
+"notifications.time.footer" = "Mementourile folosesc această oră locală, nu ora comenzii. Mementoul de întârziere apare o singură dată, în ziua următoare termenului.";
+"notifications.sound" = "Sunet";
+"notifications.scheduled" = "Mementouri programate";
+"notifications.deferred" = "În așteptarea unui loc";
+"notifications.capacity.footer" = "Cele mai apropiate mementouri au prioritate. Deschide TinyStock regulat pentru a le programa pe celelalte pe măsură ce se eliberează loc.";
+"notifications.retry" = "Încearcă din nou";
+"notifications.error.preferences" = "Preferințele de notificări nu au putut fi încărcate sau salvate. Configurează-le din nou.";
+"notifications.error.permission" = "iOS nu a putut finaliza solicitarea de permisiune. Încearcă din nou.";
+"notifications.error.data" = "Comenzile nu au putut fi citite. Mementourile programate anterior au fost păstrate.";
+"notifications.error.scheduling" = "Unele mementouri nu au putut fi actualizate. Încearcă din nou.";
+"notifications.order.unavailable" = "Comandă indisponibilă sau magazin arhivat.";
+"notifications.order.error" = "Comanda nu a putut fi deschisă. Încearcă din nou din Calendar.";
+
+/* Settings */
+"settings.section.system" = "Sistem";
+"settings.section.about" = "Despre";
+"settings.section.visual" = "Afișaj";
+"settings.language" = "Limbă";
+"settings.language.hint" = "Deschide setările aplicației pe acest dispozitiv.";
+"settings.backup.title" = "Backupuri";
+"settings.appearance.title" = "Aspect";
+"settings.appearance.mode.header" = "Mod";
+"settings.appearance.mode.system" = "Dispozitiv";
+"settings.appearance.mode.light" = "Luminos";
+"settings.appearance.mode.dark" = "Întunecat";
+"settings.appearance.mode.hint" = "Atinge pentru a folosi acest mod.";
+"settings.color.subtitle" = "Culoarea de accent folosită în aplicație";
+"settings.color.preview" = "Previzualizare";
+"settings.color.preview.product" = "Tricou";
+"settings.color.hint" = "Atinge pentru a folosi această culoare.";
+"accessibility.selected" = "Selectat";
+"accessibility.notSelected" = "Neselectat";
+"color.green" = "Verde";
+"color.blue" = "Albastru";
+"color.purple" = "Mov";
+"color.red" = "Roșu";
+"color.orange" = "Portocaliu";
+"color.yellow" = "Galben";
+"color.cyan" = "Cyan";
+"color.pink" = "Roz";
+"settings.about.title" = "Despre TinyStock";
+"settings.about.description" = "TinyStock ajută micii comercianți să organizeze produsele, variantele, stocul, comenzile, producția și termenele de expediere.";
+"settings.about.developer" = "Dezvoltator";
+"settings.about.feedback" = "Trimite feedback";
+"settings.about.website" = "Site-ul dezvoltatorului";
+"settings.about.versionBuild" = "Versiunea %1$@ (%2$@)";
+"settings.privacy.title" = "Confidențialitate";
+"settings.privacy.local.title" = "Date pe acest dispozitiv";
+"settings.privacy.local.message" = "Produsele, stocul, magazinele și comenzile sunt stocate de TinyStock pe dispozitivul tău. TinyStock nu necesită un cont și nu trimite aceste date dezvoltatorului.";
+"settings.privacy.icloud.title" = "Servicii Apple";
+"settings.privacy.icloud.message" = "Când folosești funcțiile de backup sau sincronizare, datele pot fi stocate în contul tău privat iCloud și gestionate conform setărilor Contului tău Apple.";
+"settings.privacy.notifications.title" = "Notificări";
+"settings.privacy.notifications.message" = "Mementourile pentru comenzi sunt programate local de iOS. Permisiunea și livrarea notificărilor sunt controlate în Configurări iOS.";
+
+/* Calendar export */
+"settings.calendar.title" = "Calendarul iPhone";
+"settings.calendar.export.section" = "Export evenimente";
+"settings.calendar.showExport" = "Afișează opțiunile de export";
+"settings.calendar.showExport.footer" = "Când este activat, comenzile eligibile oferă evenimente de producție și expediere pentru export.";
+"settings.calendar.privacy" = "Confidențialitate";
+"settings.calendar.privacy.message" = "Fiecare eveniment este verificat în editorul Calendarului Apple înainte de salvare. TinyStock nu citește calendarele tale.";
+"calendar.export.section" = "Calendarul iPhone";
+"calendar.export.production.action" = "Adaugă producție";
+"calendar.export.shipping.action" = "Adaugă expediere";
+"calendar.export.production.title" = "De produs: %@";
+"calendar.export.shipping.title" = "De expediat: %@";
+"calendar.export.subject.fallback" = "Comandă";
+"calendar.export.subject.multiple" = "%1$@ + încă %2$d";
+"calendar.export.notes.store" = "Magazin: %@";
+"calendar.export.notes.buyer" = "Cumpărător: %@";
+"calendar.export.notes.reference" = "Referință: %@";
+"calendar.export.notes.channel" = "Canal de vânzare: %@";
+"calendar.export.open.hint" = "Deschide editorul de Calendar.";
+"stock.entry.notePlaceholder" = "Opțional";
+"stock.entry.currentSummary" = "Stoc actual: %@";
+"stock.entry.resultSummary" = "Stoc după intrare: %@";
+"product.form.unitProfitSummary" = "Profit pe unitate: %@";
+"product.form.variants" = "Variante";
+"order.form.section.reference" = "Referință comandă";
+"order.form.optional" = "Opțional";
+"order.form.orderedAtTitle" = "Data vânzării";
+"order.form.productionDueAtTitle" = "De produs până pe";
+"order.form.shippingDueAtTitle" = "De expediat până pe";
+"product.details.potential" = "Dacă se vinde tot stocul";
+"products.mode" = "Vizualizare";
+"products.mode.products" = "Produse";
+"products.mode.variants" = "Variante";
+"products.variants.noVariation" = "Fără variantă";
+"products.actions" = "Acțiuni produs";
+"products.viewMode.showGrid" = "Afișează ca grilă";
+"products.viewMode.showList" = "Afișează ca listă";
+"products.grid.hint" = "Atinge pentru a vedea acțiunile.";
+"store.switcher.current" = "Magazinul actual";
+"store.switcher.others" = "Schimbă magazinul";
+
+/* MARK: - Home */
+"home.add" = "Adaugă";
+"home.box.products" = "produse";
+"home.box.units" = "în stoc";
+"home.box.hint" = "Arată ce înseamnă fiecare număr.";
+"home.box.a11y" = "Rezumat magazin: %d produse, %d unități în stoc, %d comenzi în producție, %d gata de expediere, %d expediate";
+"home.box.info.title" = "Rezumat magazin";
+"home.box.info.products" = "Produse";
+"home.box.info.units" = "În stoc";
+"home.box.info.production" = "În producție";
+"home.box.info.ready" = "De expediat";
+"home.box.info.shipped" = "Expediate";
+"home.box.info.orders" = "Comenzi deschise";
+"home.box.info.catalog" = "Catalog";
+"home.status.empty" = "Adaugă un produs ca să începi";
+"home.status.overdue" = "Comenzi întârziate: %d";
+"home.status.outOfStock" = "Produse fără stoc: %d";
+"home.status.open" = "Comenzi deschise: %d";
+"home.status.allGood" = "Totul la zi";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "Începe";
+"welcome.button.continue" = "Continuă";
+"welcome.button.skip" = "Omite";
+"welcome.button.back" = "Înapoi";
+"welcome.button.finish" = "Începe să folosești TinyStock";
+"welcome.start.restore" = "Restaurează backup";
+"welcome.restore.icloud" = "Din iCloud Drive";
+"welcome.restore.file" = "Dintr-un fișier JSON";
+"welcome.step.start.title" = "Salut!";
+"welcome.step.start.subtitle" = "TinyStock păstrează organizate produsele, stocul și comenzile micii tale afaceri.";
+"welcome.step.store.title" = "Magazinul tău";
+"welcome.step.store.subtitle" = "Cum se numește magazinul tău? Poți omite acest pas și îl poți schimba mai târziu în Setări.";
+"welcome.store.field" = "Numele magazinului";
+"welcome.button.addNow" = "Adaugă acum";
+"welcome.button.addProduct" = "Adaugă produs";
+"welcome.step.product.title" = "Primul tău produs";
+"welcome.step.product.subtitle" = "Adaugă ceva ce vinzi. Durează mai puțin de un minut.";
+"welcome.product.photo.title" = "Fotografie";
+"welcome.product.photo.desc" = "Fă una acum sau alege una din galerie.";
+"welcome.product.price.title" = "Preț și cost";
+"welcome.product.price.desc" = "Cu ambele, aplicația îți arată profitul fiecărei vânzări.";
+"welcome.product.stock.title" = "Stoc";
+"welcome.product.stock.desc" = "Câte unități ai acum. Vânzările și intrările îl actualizează automat.";
+"welcome.step.variants.title" = "Variante";
+"welcome.step.variants.subtitle" = "Versiuni ale aceluiași produs, precum culoarea sau mărimea. Fiecare are propriul stoc.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "Cu variante";
+"welcome.variants.with.desc" = "Un tricou în S, M și L, fiecare mărime cu propria cantitate.";
+"welcome.variants.without.title" = "Fără variante";
+"welcome.variants.without.desc" = "Un produs disponibil într-un singur fel. În formular, dezactivează Are variante.";
+"welcome.step.ready.title" = "Totul e pregătit";
+"welcome.step.ready.subtitle" = "Înainte să începi, iată unde poți urmări vânzările și termenele.";
+"welcome.ready.reports.title" = "Rapoarte";
+"welcome.ready.reports.desc" = "Vânzări, profit și cele mai vândute produse.";
+"welcome.ready.calendar.title" = "Calendar";
+"welcome.ready.calendar.desc" = "Datele de producție și expediere.";
+"welcome.ready.notifications.title" = "Mementouri comenzi";
+"welcome.ready.notifications.desc" = "Alerte cu o zi înainte, în ziua termenului și când o comandă întârzie.";
+"welcome.ready.allow" = "Permite";
+"welcome.ready.allowed" = "Permis";
+"welcome.ready.denied" = "Refuzat";
+"a11y.welcome.progress" = "Pasul %d din %d";

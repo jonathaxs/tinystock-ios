@@ -1,0 +1,564 @@
+/* ⌘
+  TinyStockCore/Resources/Localizations/ko.lproj/Localizable.strings
+
+  Propósito: Korean UI strings for the TinyStock app.
+
+  Created by Jonathas Motta (@jonathaxs) on 2026-08-07.
+
+ ⌘ */
+
+
+/* MARK: - Tabs */
+"tab.products" = "패키지";
+"tab.sales" = "캘린더";
+"tab.reports" = "리포트";
+"tab.settings" = "설정";
+
+
+/* MARK: - Common actions */
+"common.save" = "저장";
+"common.apply" = "적용";
+"common.cancel" = "취소";
+"common.done" = "완료";
+"common.edit" = "편집";
+"common.delete" = "삭제";
+"common.ok" = "확인";
+"keyboard.previous" = "이전 입력란";
+"keyboard.next" = "다음 입력란";
+"common.close" = "닫기";
+"common.decrease" = "감소";
+"common.increase" = "증가";
+"common.clear" = "지우기";
+
+
+/* MARK: - Products */
+"products.empty.title" = "아직 등록된 상품이 없습니다";
+"products.empty.message" = "첫 상품을 추가하여 재고 관리를 시작하세요.";
+
+
+/* MARK: - Product form */
+"product.form.title.new" = "상품 추가";
+"product.form.section.prices" = "가격";
+"product.form.name" = "이름 또는 카테고리";
+"product.form.costPrice" = "원가";
+"product.form.salePrice" = "판매가";
+"product.form.unitProfit" = "개당 수익";
+"product.form.title.edit" = "상품 편집";
+"products.details" = "상세 보기";
+"product.details.title" = "상세 정보";
+"product.details.stock" = "재고";
+"product.details.totalStock" = "총 재고";
+"product.details.potentialRevenue" = "매출";
+"product.details.potentialProfit" = "수익";
+"product.details.potentialFooter" = "현재 재고와 등록된 가격을 기준으로 계산되며, 판매 채널 수수료는 제외됩니다.";
+"product.form.photo.choose" = "사진 선택";
+"product.form.photo.change" = "사진 변경";
+"product.form.photo.remove" = "사진 제거";
+
+
+/* MARK: - Product detail */
+"product.delete.confirm.title" = "이 상품을 삭제하시겠습니까?";
+"product.error.emptyName" = "상품 이름을 입력하세요.";
+"product.error.duplicateName" = "이 스토어에 같은 이름의 상품이 이미 있습니다.";
+"product.error.negativeCostPrice" = "제작 원가는 음수가 될 수 없습니다.";
+"product.error.negativeSalePrice" = "판매가는 음수가 될 수 없습니다.";
+"variant.error.emptyName" = "옵션 이름을 입력하세요.";
+"variant.error.duplicateName" = "이 상품에 같은 이름의 옵션이 이미 있습니다.";
+"variant.error.negativeQuantity" = "옵션 수량은 음수가 될 수 없습니다.";
+"variant.error.productMismatch" = "이 옵션은 다른 상품에 속합니다.";
+"stock.error.invalidQuantity" = "0보다 큰 수량을 입력하세요.";
+"stock.error.negativeBalance" = "재고는 음수가 될 수 없습니다.";
+"stock.error.noChange" = "새 수량이 현재 재고와 같습니다.";
+"stock.error.quantityOverflow" = "이 수량은 지원되는 재고 한도를 초과합니다.";
+"stock.error.productMismatch" = "이 옵션은 다른 상품에 속합니다.";
+"stock.error.movementMismatch" = "이 재고 변동은 다른 옵션에 속합니다.";
+"stock.error.alreadyReversed" = "이 재고 변동은 이미 취소되었습니다.";
+"stock.error.reversalNotAllowed" = "취소 항목은 직접 다시 되돌릴 수 없습니다.";
+
+
+/* MARK: - Sales */
+"sales.day.today" = "오늘";
+"sales.day.yesterday" = "어제";
+
+
+/* MARK: - New sale */
+"sale.new.title" = "새 판매";
+
+
+/* MARK: - Sale errors */
+"sale.error.emptySale" = "확인하기 전에 상품을 선택하세요.";
+"sale.error.invalidQuantity" = "수량은 최소 1개 이상이어야 합니다.";
+"sale.error.insufficientStock" = "%2$@의 남은 재고가 %1$d개뿐입니다.";
+"sale.error.invalidChannelFeePercentage" = "채널 수수료는 0%에서 100% 사이여야 합니다.";
+"sale.error.mixedStores" = "같은 스토어의 상품을 추가하세요.";
+
+
+/* MARK: - Payment methods */
+"payment.pix" = "Pix";
+"payment.cash" = "현금";
+"payment.card" = "카드";
+"payment.shopee" = "Shopee";
+
+
+/* MARK: - Reports */
+"reports.placeholder.title" = "아직 데이터가 없습니다";
+"reports.placeholder.message" = "주문을 등록하면 여기에 리포트가 표시됩니다.";
+"reports.period.today" = "오늘";
+"reports.period.sevenDays" = "7일";
+"reports.period.month" = "이번 달";
+"reports.period.all" = "전체";
+"reports.period.custom" = "직접 설정";
+"reports.period.label" = "기간";
+"reports.custom.title" = "기간 직접 설정";
+"reports.custom.start" = "시작일";
+"reports.custom.end" = "종료일";
+"reports.custom.invalid" = "종료일은 시작일보다 이전일 수 없습니다.";
+"reports.received.title" = "기간 내 접수된 주문";
+"reports.metric.revenue" = "주문 금액";
+"reports.metric.netProfit" = "예상 순수익";
+"reports.metric.orders" = "접수된 주문";
+"reports.metric.units" = "수량";
+"reports.metric.cost" = "제작 원가";
+"reports.metric.fees" = "채널 수수료";
+"reports.activity.title" = "기간 내 활동";
+"reports.activity.dispatched" = "발송 완료";
+"reports.activity.completed" = "완료";
+"reports.activity.cancelled" = "취소됨";
+"reports.operation.title" = "현재 운영 현황";
+"reports.operation.toProduce" = "제작 예정";
+"reports.operation.readyToShip" = "발송 준비";
+"reports.operation.overdue" = "지연됨";
+"reports.operation.shipped" = "발송 완료";
+"reports.operation.openCalendar" = "이 필터가 적용된 캘린더를 엽니다.";
+"reports.count.orders.one" = "주문 %d건";
+"reports.count.orders.other" = "주문 %d건";
+"reports.count.units.one" = "%@개";
+"reports.count.units" = "%@개";
+"reports.daily.title" = "일별";
+"reports.daily.profit" = "순수익: %@";
+"reports.empty.period.title" = "이 기간에 판매 내역이 없습니다";
+"reports.empty.period.message" = "다른 기간을 선택하거나 새 판매를 등록하세요.";
+"reports.bestSellers.title" = "인기 상품";
+"reports.bestSellers.units.one" = "%@개 판매됨";
+"reports.bestSellers.units.other" = "%@개 판매됨";
+"reports.channels.title" = "판매 채널별";
+
+
+/* MARK: - Backup */
+"backup.error.invalidFile" = "올바른 TinyStock 백업 파일이 아닙니다.";
+"backup.error.unsupportedVersion" = "호환되지 않는 TinyStock 버전에서 생성된 백업입니다.";
+"settings.backup.file.section" = "로컬";
+"settings.backup.export" = "백업 내보내기";
+"settings.backup.import" = "백업 가져오기";
+"settings.backup.section.footer" = "JSON 파일에는 모든 스토어, 사진, 상품, 옵션, 재고 내역 및 주문이 포함됩니다.";
+"settings.backup.import.confirm.title" = "현재 데이터를 교체하시겠습니까?";
+"settings.backup.import.confirm.message.v2" = "이 백업에는 스토어 %1$d개, 상품 %2$d개, 옵션 %3$d개, 주문 %4$d건이 포함되어 있습니다. 현재 TinyStock의 모든 데이터가 교체됩니다.";
+"settings.backup.import.confirm.legacy" = "이 이전 백업에는 상품 %1$d개와 판매 %2$d건이 포함되어 있습니다. 선택한 스토어의 데이터가 교체되며 현재 형식으로 변환됩니다.";
+"settings.backup.import.confirm.action" = "백업 복원";
+"settings.backup.success.title" = "백업 완료";
+"settings.backup.export.success" = "TinyStock 백업을 내보냈습니다.";
+"settings.backup.import.success" = "TinyStock 백업을 복원했습니다.";
+"settings.backup.restore.legacy.success" = "이전 백업을 복원하고 현재 형식으로 변환했습니다.";
+"settings.backup.error.title" = "백업 실패";
+"icloud.error.unavailable" = "iCloud Drive를 사용할 수 없습니다. Apple 계정과 iCloud Drive 설정을 확인하세요.";
+"icloud.error.downloadTimeout" = "시간 내에 iCloud 백업을 다운로드하지 못했습니다. 다시 시도하세요.";
+"settings.backup.icloud.section" = "iCloud";
+"settings.backup.icloud.save" = "지금 백업";
+"settings.backup.icloud.restore" = "백업 복원";
+"settings.backup.icloud.unavailable" = "iCloud Drive 사용 불가";
+"settings.backup.icloud.unavailable.footer" = "클라우드 백업을 사용하려면 Apple 계정에 로그인하고 iCloud Drive를 켜세요.";
+"settings.backup.icloud.noBackup" = "아직 iCloud Drive에 저장된 수동 백업이 없습니다.";
+"settings.backup.icloud.lastBackup" = "마지막 백업: %@";
+"settings.backup.icloud.restore.confirm.title" = "iCloud 백업을 복원하시겠습니까?";
+"settings.backup.icloud.restore.confirm.message" = "현재 TinyStock 데이터를 교체하기 전에 iCloud 백업을 검증합니다.";
+"settings.backup.icloud.save.success" = "TinyStock 백업을 iCloud Drive에 저장했습니다.";
+"settings.backup.icloud.restore.success" = "iCloud 백업을 복원했습니다.";
+"backup.legacy.variant.default" = "기본";
+
+
+/* MARK: - Stores */
+"store.default.name" = "내 스토어";
+"store.error.emptyName" = "스토어 이름을 입력하세요.";
+"store.error.duplicateName" = "같은 이름의 스토어가 이미 있습니다.";
+"store.error.lastActiveStore" = "최소 1개의 활성 스토어를 유지해야 합니다.";
+"store.error.archivedStore" = "활성 스토어를 선택하세요.";
+"store.error.trashedStore" = "이 스토어를 편집하려면 먼저 복원하세요.";
+"store.error.storeNotInTrash" = "영구 삭제하기 전에 이 스토어를 휴지통으로 이동하세요.";
+"store.error.title" = "스토어를 저장할 수 없습니다";
+"store.switcher.accessibility" = "스토어 선택";
+"store.form.title.new" = "스토어 추가";
+"store.form.title.edit" = "스토어 편집";
+"store.form.section.identification" = "기본 정보";
+"store.form.name" = "스토어 이름";
+"store.form.photo.choose" = "스토어 이미지 선택";
+"store.form.photo.remove" = "이미지 제거";
+"stores.title" = "스토어";
+"stores.add" = "스토어 추가";
+"stores.section.active" = "사용 중";
+"stores.section.organization" = "정리";
+"stores.section.footer" = "각 스토어는 상품, 주문, 리포트를 별도로 관리합니다.";
+"stores.archived.title" = "보관된 스토어";
+"stores.archived.empty.title" = "보관된 스토어가 없습니다";
+"stores.archived.empty.message" = "보관한 스토어가 여기에 표시됩니다.";
+"stores.trash.title" = "휴지통";
+"stores.trash.empty.title" = "휴지통이 비어 있습니다";
+"stores.trash.empty.message" = "휴지통으로 이동한 스토어는 30일간 여기에 보관됩니다.";
+"stores.trash.footer" = "휴지통의 스토어는 30일 후 영구 삭제됩니다.";
+"stores.trash.expires" = "%@에 삭제됨";
+"stores.archive" = "보관";
+"stores.restore" = "복원";
+"stores.moveToTrash" = "휴지통으로 이동";
+"stores.deletePermanently" = "영구 삭제";
+"stores.current" = "현재 스토어";
+"stores.actions.accessibility" = "%@ 작업";
+"stores.select.hint" = "이 스토어를 선택합니다.";
+"stores.error.title" = "스토어 작업을 완료할 수 없습니다";
+"stores.trash.confirm.title" = "스토어를 휴지통으로 이동하시겠습니까?";
+"stores.trash.confirm.message" = "\"%@\" 스토어와 모든 데이터는 휴지통에 30일간 보관된 후 영구 삭제됩니다.";
+"stores.delete.confirm.title" = "스토어를 영구 삭제하시겠습니까?";
+"stores.delete.confirm.message" = "\"%@\" 스토어와 모든 데이터가 영구 삭제됩니다:\n\n상품: %@\n옵션: %@\n재고 변동: %@\n주문: %@\n\niPhone 캘린더에 이미 저장된 일정은 변경되지 않습니다. 이 작업은 취소할 수 없습니다.";
+"settings.store.manage" = "스토어 관리";
+
+
+/* MARK: - Data store error */
+"app.error.dataStore.title" = "데이터베이스를 열 수 없습니다";
+"app.error.dataStore.message" = "앱을 강제 종료한 후 다시 열어 보세요. 문제가 계속되면 기기를 재시동하세요.";
+"product.form.error.title" = "상품을 저장할 수 없습니다";
+"product.form.error.missingVariation" = "상품에 옵션을 최소 1개 이상 추가하세요.";
+"product.form.error.multipleVariations" = "옵션이 여러 개인 상품은 옵션을 숨길 수 없습니다.";
+"product.form.variant.title" = "옵션";
+"product.form.variant.enabled" = "옵션 있음";
+"product.form.variant.name" = "옵션 또는 색상";
+"product.form.variant.initialStock" = "초기 재고";
+"product.form.variant.available" = "현재 재고";
+"product.form.variant.disabled.footer" = "옵션이 없으면 상품 자체에서 재고를 관리합니다.";
+"product.form.variant.multiple.footer" = "기존 옵션의 재고와 내역을 유지하려면 여러 옵션이 있는 경우 옵션 기능을 켜 두어야 합니다.";
+"product.form.photo.camera" = "사진 찍기";
+"product.form.photo.error" = "이 사진을 읽을 수 없습니다. 다른 이미지를 선택하세요.";
+"product.form.photo.permission" = "카메라 접근이 비활성화되어 있습니다. 상품 사진을 찍으려면 iPhone 설정에서 접근을 허용하세요.";
+"products.catalog.search" = "상품 또는 옵션 검색";
+"products.catalog.quantity" = "재고 %@개";
+"products.edit.hint" = "상품 편집 화면을 엽니다.";
+"product.form.variant.edit.hint" = "옵션 편집 화면을 엽니다.";
+"products.delete.stock.message" = "상품과 해당 옵션 및 재고 변동 내역이 삭제됩니다. 기록된 판매 내역은 유지됩니다. 이 작업은 취소할 수 없습니다.";
+"products.error.title" = "상품을 삭제할 수 없습니다";
+"stock.entry.navigationTitle" = "입고";
+"stock.entry.newVariant" = "옵션 추가";
+"stock.entry.new" = "재고 추가";
+"product.variant.edit.title" = "옵션 편집";
+"product.variant.edit.name" = "이름";
+"product.variant.edit.stock" = "재고";
+"product.variant.new.defaultFooter" = "이 상품에는 아직 옵션이 없습니다. 다른 옵션을 추가하려면 상품을 편집하여 '옵션 있음'을 켜세요.";
+"stock.entry.quantity" = "입고 수량";
+"stock.entry.note" = "메모";
+"stock.entry.error" = "입고를 등록할 수 없습니다";
+"order.channel.direct" = "직접 판매";
+"order.channel.shopee" = "Shopee";
+"order.channel.mercadoLivre" = "Mercado Livre";
+"order.channel.other" = "기타";
+"order.channel.unknown" = "알 수 없는 채널";
+"order.fulfillment.readyStock" = "재고 출고";
+"order.fulfillment.production" = "제작";
+"order.status.new" = "신규";
+"order.status.awaitingProduction" = "제작 대기";
+"order.status.inProduction" = "제작 중";
+"order.status.readyToShip" = "발송 준비";
+"order.status.shipped" = "발송 완료";
+"order.status.completed" = "완료";
+"order.status.cancelled" = "취소됨";
+"order.item.error.quantity" = "0보다 큰 수량을 입력하세요.";
+"order.item.error.variant" = "이 옵션은 선택한 상품과 스토어에 속하지 않습니다.";
+"order.item.error.prices" = "상품 가격과 원가는 0 이상의 올바른 금액이어야 합니다.";
+"order.error.empty" = "주문에 항목을 최소 1개 이상 추가하세요.";
+"order.error.store" = "보관되지 않은 활성 스토어를 선택하세요.";
+"order.error.product" = "선택한 스토어에서 이 상품을 사용할 수 없습니다.";
+"order.error.variant" = "선택한 상품에서 이 옵션을 사용할 수 없습니다.";
+"order.error.quantity" = "0보다 큰 수량을 입력하세요.";
+"order.error.quantityOverflow" = "합산 수량이 지원되는 한도를 초과합니다.";
+"order.error.stock" = "%2$@ (%3$@) %1$@개를 요청했지만 현재 재고는 %4$@개뿐입니다.";
+"order.error.money" = "상품 가격 또는 주문 합계가 올바르지 않거나 지원되는 한도를 초과합니다.";
+"order.error.fee" = "채널 수수료는 0에서 100퍼센트 사이로 입력하세요.";
+"order.error.dates" = "올바른 주문 날짜와 마감일을 입력하세요.";
+"order.error.futureDate" = "판매일은 미래 날짜일 수 없습니다.";
+"order.error.shippingDate" = "발송일은 판매일보다 이전일 수 없습니다.";
+"order.error.productionRequired" = "이 주문의 제작 날짜를 선택하세요.";
+"order.error.productionDate" = "제작일은 판매일과 발송일 사이여야 합니다.";
+"order.error.duplicate" = "이미 등록된 주문입니다.";
+"stock.error.orderManaged" = "이 변동은 주문에 연결되어 있습니다. 재고 변동을 되돌리려면 주문을 취소하세요.";
+"product.error.activeOrders" = "이 상품에 진행 중인 주문이 있습니다. 삭제하기 전에 해당 주문을 완료하거나 취소하세요.";
+"order.form.title" = "새 판매";
+"order.form.save" = "추가";
+"order.form.error.title" = "판매를 등록할 수 없습니다";
+"order.form.section.product" = "상품";
+"order.form.noVariants" = "판매를 등록하기 전에 이 상품에 옵션을 추가하세요.";
+"order.form.variant.option" = "%1$@ (재고 %2$@개)";
+"order.form.quantity" = "수량";
+"order.form.fulfillment" = "처리 방식";
+"order.form.fulfillment.ready.footer" = "보유 재고를 사용하여 주문을 발송 준비 상태로 전환합니다.";
+"order.form.fulfillment.production.footer" = "현재 재고를 유지하고 주문을 제작 대기 목록에 추가합니다.";
+"order.form.section.customer" = "고객";
+"order.form.buyer" = "고객 이름";
+"order.form.reference" = "주문 번호 (선택)";
+"order.form.section.dates" = "날짜";
+"order.form.orderedAt" = "판매";
+"order.form.productionDueAt" = "제작";
+"order.form.shippingDueAt" = "발송";
+"order.form.section.channel" = "판매 채널";
+"order.form.channel" = "채널";
+"order.form.customChannel" = "채널 이름";
+"order.form.channelFee" = "채널 수수료";
+"order.form.section.summary" = "요약";
+"order.form.total" = "합계";
+"order.form.fee" = "수수료";
+"order.form.netProfit" = "순수익";
+"order.form.section.notes" = "메모";
+"order.form.note" = "메모 (선택)";
+"order.management.error.unavailable" = "이 주문은 더 이상 사용할 수 없습니다.";
+"order.management.error.editing" = "발송 완료, 완료 또는 취소된 주문은 편집할 수 없습니다.";
+"order.management.error.cancellation" = "이 주문은 더 이상 자동으로 취소할 수 없습니다.";
+"order.management.error.data" = "현재 버전의 TinyStock에서 안전하게 변경할 수 없는 데이터가 주문에 포함되어 있습니다.";
+"order.management.error.stockHistory" = "재고 내역이 이 주문과 일치하지 않습니다. 변경된 내용이 없습니다.";
+"order.management.error.quantityOverflow" = "이 주문을 복구하면 지원되는 재고 한도를 초과합니다.";
+"order.management.error.transition" = "이 주문은 선택한 상태로 변경할 수 없습니다.";
+"order.management.error.transitionDate" = "상태 변경일은 판매일 또는 이전 작업일보다 이전일 수 없습니다.";
+"order.queue.empty.title" = "아직 주문이 없습니다";
+"order.queue.empty.message" = "상품에서 판매를 등록하면 이 목록에 추가됩니다.";
+"order.queue.unknown" = "알 수 없는 상태";
+"order.queue.untitled" = "항목 없는 주문";
+"order.queue.moreItems" = "%1$@ 외 %2$@개";
+"order.queue.productionDate" = "%@까지 제작";
+"order.queue.shippingDate" = "%@까지 발송";
+"order.queue.shippedDate" = "%@ 발송됨";
+"order.queue.completedDate" = "%@ 완료됨";
+"order.queue.cancelledDate" = "%@ 취소됨";
+"order.queue.orderDate" = "%@ 판매됨";
+"order.action.produced" = "제작 완료";
+"order.action.shipped" = "발송 완료";
+"order.action.completed" = "완료";
+"order.action.cancel" = "주문 취소";
+"order.cancel.title" = "이 주문을 취소하시겠습니까?";
+"order.cancel.message" = "재고 출고 수량은 해당 옵션의 재고로 복구됩니다. 이 작업은 취소할 수 없습니다.";
+"order.cancel.reason" = "취소 사유 (선택)";
+"order.operation.error.title" = "주문을 업데이트할 수 없습니다";
+"order.detail.title" = "주문";
+"order.detail.open.hint" = "주문 상세 정보를 엽니다.";
+"order.detail.status" = "상태";
+"order.detail.items" = "항목";
+"order.detail.buyer" = "구매자";
+"order.detail.reference" = "주문 번호";
+"order.detail.productionStartedAt" = "제작 시작";
+"order.detail.producedAt" = "제작 완료";
+"order.detail.shippedAt" = "발송 완료";
+"order.detail.completedAt" = "완료";
+"order.detail.cancelledAt" = "취소됨";
+"order.detail.grossProfit" = "총수익";
+"order.detail.additional" = "추가 정보";
+"order.detail.cancellationReason" = "취소 사유";
+"order.edit.title" = "주문 편집";
+"order.edit.items.footer" = "상품, 옵션, 수량 및 처리 방식은 원래 판매 내역 그대로 유지됩니다.";
+"order.edit.tracking" = "운송장 번호";
+
+// Calendario operacional
+"order.calendar.mode" = "보기";
+"order.calendar.day" = "일";
+"order.calendar.list" = "목록";
+"order.calendar.today" = "오늘";
+"order.calendar.previousMonth" = "이전 달";
+"order.calendar.nextMonth" = "다음 달";
+"order.calendar.dayCount" = "주문: %@";
+"order.calendar.filter" = "주문 필터";
+"order.calendar.filter.label" = "표시";
+"order.calendar.allStatuses" = "모든 주문";
+"order.calendar.overdue" = "지연됨";
+"order.calendar.overdueBadge" = "지연";
+"order.calendar.empty" = "선택한 조건에 맞는 주문이 없습니다";
+
+/* MARK: - Order reminders */
+"reminder.production.tomorrow" = "내일 제작 마감";
+"reminder.production.today" = "오늘 제작 마감";
+"reminder.production.overdue" = "제작 지연";
+"reminder.shipping.tomorrow" = "내일 발송 마감";
+"reminder.shipping.today" = "오늘 발송 마감";
+"reminder.shipping.overdue" = "발송 지연";
+"reminder.body" = "%1$@: %2$@";
+"reminder.product.fallback" = "주문";
+
+/* Notification settings */
+"notifications.title" = "알림";
+"notifications.enabled" = "주문 알림";
+"notifications.scope" = "이 기기의 모든 활성 스토어에 적용됩니다.";
+"notifications.permission" = "iOS 권한";
+"notifications.permission.status" = "상태";
+"notifications.permission.request" = "알림 허용";
+"notifications.permission.settings" = "알림 설정 열기";
+"notifications.authorization.notDetermined" = "요청 전";
+"notifications.authorization.denied" = "iOS에서 차단됨";
+"notifications.authorization.authorized" = "허용됨";
+"notifications.authorization.provisional" = "조용히 전달";
+"notifications.authorization.unknown" = "사용 불가";
+"notifications.stages" = "단계";
+"notifications.production" = "제작";
+"notifications.shipping" = "발송";
+"notifications.when" = "알림 시점";
+"notifications.dayBefore" = "마감 하루 전";
+"notifications.dueDay" = "마감 당일";
+"notifications.overdue" = "지연 첫날";
+"notifications.time" = "알림 시간";
+"notifications.time.footer" = "알림은 주문 시간이 아닌 이 현지 시간을 기준으로 울립니다. 지연 알림은 마감 다음 날 한 번만 전송됩니다.";
+"notifications.sound" = "사운드";
+"notifications.scheduled" = "예약된 알림";
+"notifications.deferred" = "예약 대기 중";
+"notifications.capacity.footer" = "가까운 알림이 우선 예약됩니다. 여유 공간이 생길 때 나머지 알림이 예약되도록 TinyStock을 자주 열어 주세요.";
+"notifications.retry" = "다시 시도";
+"notifications.error.preferences" = "알림 설정을 불러오거나 저장할 수 없습니다. 설정을 다시 지정하세요.";
+"notifications.error.permission" = "iOS에서 권한 요청을 완료할 수 없습니다. 다시 시도하세요.";
+"notifications.error.data" = "주문 정보를 읽을 수 없습니다. 이전에 예약된 알림은 그대로 유지됩니다.";
+"notifications.error.scheduling" = "일부 알림을 업데이트할 수 없습니다. 다시 시도하세요.";
+"notifications.order.unavailable" = "주문을 찾을 수 없거나 스토어가 보관되었습니다.";
+"notifications.order.error" = "주문을 열 수 없습니다. 캘린더에서 다시 시도하세요.";
+
+/* Settings */
+"settings.section.system" = "시스템";
+"settings.section.about" = "정보";
+"settings.section.visual" = "화면";
+"settings.language" = "언어";
+"settings.language.hint" = "이 기기의 앱 설정을 엽니다.";
+"settings.backup.title" = "백업";
+"settings.appearance.title" = "화면 스타일";
+"settings.appearance.mode.header" = "모드";
+"settings.appearance.mode.system" = "기기 설정";
+"settings.appearance.mode.light" = "라이트";
+"settings.appearance.mode.dark" = "다크";
+"settings.appearance.mode.hint" = "탭하여 이 모드를 적용합니다.";
+"settings.color.subtitle" = "앱 전체에서 사용되는 강조 색상";
+"settings.color.preview" = "미리보기";
+"settings.color.preview.product" = "티셔츠";
+"settings.color.hint" = "탭하여 이 색상을 적용합니다.";
+"accessibility.selected" = "선택됨";
+"accessibility.notSelected" = "선택 안 됨";
+"color.green" = "초록색";
+"color.blue" = "파란색";
+"color.purple" = "보라색";
+"color.red" = "빨간색";
+"color.orange" = "주황색";
+"color.yellow" = "노란색";
+"color.cyan" = "청록색";
+"color.pink" = "분홍색";
+"settings.about.title" = "TinyStock 정보";
+"settings.about.description" = "TinyStock은 소규모 판매자가 상품, 옵션, 재고, 주문, 제작 및 발송 일정을 체계적으로 관리하도록 돕습니다.";
+"settings.about.developer" = "개발자";
+"settings.about.feedback" = "피드백 보내기";
+"settings.about.website" = "개발자 웹사이트";
+"settings.about.versionBuild" = "버전 %1$@ (%2$@)";
+"settings.privacy.title" = "개인정보 보호";
+"settings.privacy.local.title" = "이 기기의 데이터";
+"settings.privacy.local.message" = "상품, 재고, 스토어, 주문 데이터는 TinyStock이 이 기기에 저장합니다. TinyStock은 계정이 필요하지 않으며 이 데이터를 개발자에게 전송하지 않습니다.";
+"settings.privacy.icloud.title" = "Apple 서비스";
+"settings.privacy.icloud.message" = "백업 또는 동기화 기능을 사용할 때 데이터가 개인 iCloud 계정에 저장될 수 있으며 Apple 계정 설정에 따라 처리됩니다.";
+"settings.privacy.notifications.title" = "알림";
+"settings.privacy.notifications.message" = "주문 알림은 iOS에서 기기 내에 예약됩니다. 알림 권한과 전달 방식은 iOS 설정에서 관리합니다.";
+
+/* Calendar export */
+"settings.calendar.title" = "iPhone 캘린더";
+"settings.calendar.export.section" = "일정 내보내기";
+"settings.calendar.showExport" = "내보내기 옵션 표시";
+"settings.calendar.showExport.footer" = "켜면 해당 주문에서 제작 및 발송 일정을 캘린더로 내보낼 수 있습니다.";
+"settings.calendar.privacy" = "개인정보 보호";
+"settings.calendar.privacy.message" = "각 일정은 저장 전에 Apple 캘린더 편집기에서 직접 확인할 수 있습니다. TinyStock은 사용자의 캘린더를 읽지 않습니다.";
+"calendar.export.section" = "iPhone 캘린더";
+"calendar.export.production.action" = "제작 일정 추가";
+"calendar.export.shipping.action" = "발송 일정 추가";
+"calendar.export.production.title" = "제작: %@";
+"calendar.export.shipping.title" = "발송: %@";
+"calendar.export.subject.fallback" = "주문";
+"calendar.export.subject.multiple" = "%1$@ 외 %2$d개";
+"calendar.export.notes.store" = "스토어: %@";
+"calendar.export.notes.buyer" = "구매자: %@";
+"calendar.export.notes.reference" = "주문 번호: %@";
+"calendar.export.notes.channel" = "판매 채널: %@";
+"calendar.export.open.hint" = "캘린더 편집 화면을 엽니다.";
+"stock.entry.notePlaceholder" = "선택";
+"stock.entry.currentSummary" = "현재 재고: %@";
+"stock.entry.resultSummary" = "입고 후 재고: %@";
+"product.form.unitProfitSummary" = "개당 수익: %@";
+"product.form.variants" = "옵션";
+"order.form.section.reference" = "주문 번호";
+"order.form.optional" = "선택";
+"order.form.orderedAtTitle" = "판매일";
+"order.form.productionDueAtTitle" = "제작 마감일";
+"order.form.shippingDueAtTitle" = "발송 마감일";
+"product.details.potential" = "전체 재고 판매 시";
+"products.mode" = "보기";
+"products.mode.products" = "상품";
+"products.mode.variants" = "옵션";
+"products.variants.noVariation" = "옵션 없음";
+"products.actions" = "상품 작업";
+"products.viewMode.showGrid" = "격자로 보기";
+"products.viewMode.showList" = "목록으로 보기";
+"products.grid.hint" = "탭하여 작업을 확인합니다.";
+"store.switcher.current" = "현재 스토어";
+"store.switcher.others" = "스토어 전환";
+
+/* MARK: - Home */
+"home.add" = "추가";
+"home.box.products" = "상품";
+"home.box.units" = "재고";
+"home.box.hint" = "각 숫자의 의미를 표시합니다.";
+"home.box.a11y" = "스토어 요약: 상품 %d개, 재고 %d개, 제작 중 주문 %d건, 발송 준비 %d건, 발송 완료 %d건";
+"home.box.info.title" = "스토어 요약";
+"home.box.info.products" = "상품";
+"home.box.info.units" = "재고";
+"home.box.info.production" = "제작 중";
+"home.box.info.ready" = "발송 예정";
+"home.box.info.shipped" = "발송 완료";
+"home.box.info.orders" = "진행 중인 주문";
+"home.box.info.catalog" = "카탈로그";
+"home.status.empty" = "상품을 추가하여 시작하세요";
+"home.status.overdue" = "지연된 주문: %d건";
+"home.status.outOfStock" = "품절 상품: %d개";
+"home.status.open" = "진행 중인 주문: %d건";
+"home.status.allGood" = "모두 이상 없음";
+
+/* MARK: - Welcome */
+"welcome.button.start" = "시작하기";
+"welcome.button.continue" = "계속";
+"welcome.button.skip" = "건너뛰기";
+"welcome.button.back" = "뒤로";
+"welcome.button.finish" = "TinyStock 시작하기";
+"welcome.start.restore" = "백업 복원";
+"welcome.restore.icloud" = "iCloud Drive에서";
+"welcome.restore.file" = "JSON 파일에서";
+"welcome.step.start.title" = "안녕하세요!";
+"welcome.step.start.subtitle" = "TinyStock으로 작은 가게의 상품, 재고, 주문을 깔끔하게 관리하세요.";
+"welcome.step.store.title" = "내 스토어";
+"welcome.step.store.subtitle" = "스토어 이름은 무엇인가요? 건너뛰고 나중에 설정에서 변경할 수 있습니다.";
+"welcome.store.field" = "스토어 이름";
+"welcome.button.addNow" = "지금 추가";
+"welcome.button.addProduct" = "상품 추가";
+"welcome.step.product.title" = "첫 번째 상품";
+"welcome.step.product.subtitle" = "판매하는 상품을 등록하세요. 1분도 걸리지 않습니다.";
+"welcome.product.photo.title" = "사진";
+"welcome.product.photo.desc" = "지금 촬영하거나 앨범에서 선택하세요.";
+"welcome.product.price.title" = "가격 및 원가";
+"welcome.product.price.desc" = "둘 다 입력하면 판매마다 수익을 보여줍니다.";
+"welcome.product.stock.title" = "재고";
+"welcome.product.stock.desc" = "현재 보유 중인 수량입니다. 판매와 입고 시 자동으로 업데이트됩니다.";
+"welcome.step.variants.title" = "옵션";
+"welcome.step.variants.subtitle" = "색상이나 사이즈처럼 같은 상품의 여러 종류입니다. 옵션마다 별도의 재고를 관리합니다.";
+"welcome.variants.sizes" = "S,M,L";
+"welcome.variants.with.title" = "옵션 있음";
+"welcome.variants.with.desc" = "S, M, L 사이즈 티셔츠처럼 사이즈별로 각자 수량을 관리합니다.";
+"welcome.variants.without.title" = "옵션 없음";
+"welcome.variants.without.desc" = "단일 종류로만 판매하는 상품입니다. 등록 화면에서 '옵션 있음'을 끄세요.";
+"welcome.step.ready.title" = "준비 완료";
+"welcome.step.ready.subtitle" = "시작하기 전에 판매와 일정을 확인하는 곳을 알아보세요.";
+"welcome.ready.reports.title" = "리포트";
+"welcome.ready.reports.desc" = "판매, 수익 및 인기 상품.";
+"welcome.ready.calendar.title" = "캘린더";
+"welcome.ready.calendar.desc" = "제작 및 발송 일정.";
+"welcome.ready.notifications.title" = "주문 알림";
+"welcome.ready.notifications.desc" = "마감 전날, 당일 및 지연 시 알림.";
+"welcome.ready.allow" = "허용";
+"welcome.ready.allowed" = "허용됨";
+"welcome.ready.denied" = "거부됨";
+"a11y.welcome.progress" = "총 %2$d단계 중 %1$d단계";
