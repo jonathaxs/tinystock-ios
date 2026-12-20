@@ -28,7 +28,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .notifications: return "notifications.title"
         case .calendar:      return "settings.calendar.title"
         case .backup:        return "settings.backup.title"
-        case .colors:        return "settings.color.title"
+        case .colors:        return "settings.appearance.title"
         case .about:         return "settings.about.title"
         case .privacy:       return "settings.privacy.title"
         }
@@ -40,7 +40,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .notifications: return "bell.badge"
         case .calendar:      return "calendar.badge.plus"
         case .backup:        return "externaldrive"
-        case .colors:        return "paintpalette"
+        case .colors:        return "circle.lefthalf.filled"
         case .about:         return "info.circle"
         case .privacy:       return "hand.raised"
         }
@@ -131,7 +131,8 @@ struct SettingsView: View {
                 languageButton
             }
 
-            Section(header: sectionHeader("settings.section.appearance")) {
+            // Seção Visual: página Aparência (modo claro/escuro e cor de destaque), como no Nutshell.
+            Section(header: sectionHeader("settings.section.visual")) {
                 row(.colors, wide: wide) { pageLabel(.colors) }
             }
 

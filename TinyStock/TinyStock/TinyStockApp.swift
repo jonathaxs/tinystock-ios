@@ -21,6 +21,7 @@ struct TinyStockApp: App {
     private let storeSession: StoreSession
     private let reminderCoordinator: OrderReminderCoordinator
     @AppStorage(WelcomeStorage.didCompleteKey) private var didCompleteWelcome = false
+    @AppStorage(AppearanceMode.storageKey) private var appearanceMode: AppearanceMode = .defaultMode
 
     init() {
         let schema = TinyStockPersistence.schema
@@ -68,6 +69,8 @@ struct TinyStockApp: App {
                 }
             }
             .animation(.easeInOut(duration: 0.5), value: didCompleteWelcome)
+            // Modo escolhido em Ajustes > Aparência; no padrão (dispositivo) o sistema decide.
+            .preferredColorScheme(appearanceMode.colorScheme)
             .environment(storeSession)
             .environment(reminderCoordinator)
             .environment(appDelegate.reminderRouter)

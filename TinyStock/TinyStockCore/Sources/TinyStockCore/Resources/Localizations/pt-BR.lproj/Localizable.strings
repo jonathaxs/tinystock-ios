@@ -420,13 +420,20 @@
 /* Ajustes */
 "settings.section.system" = "Sistema";
 "settings.section.about" = "Sobre";
-"settings.section.appearance" = "Aparência";
+"settings.section.visual" = "Visual";
 "settings.language" = "Idioma";
 "settings.language.hint" = "Abre os ajustes do aplicativo neste dispositivo.";
 "settings.backup.title" = "Backups";
-"settings.color.title" = "Cores";
-"settings.color.section" = "Cor de destaque usada pelo app";
-"settings.color.hint" = "Altera a cor de destaque do aplicativo.";
+"settings.appearance.title" = "Aparência";
+"settings.appearance.mode.header" = "Modo";
+"settings.appearance.mode.system" = "Dispositivo";
+"settings.appearance.mode.light" = "Claro";
+"settings.appearance.mode.dark" = "Escuro";
+"settings.appearance.mode.hint" = "Toque para usar este modo.";
+"settings.color.subtitle" = "Cor de destaque usada em todo o app";
+"settings.color.preview" = "Prévia";
+"settings.color.preview.product" = "Camiseta";
+"settings.color.hint" = "Toque para usar esta cor.";
 "accessibility.selected" = "Selecionada";
 "accessibility.notSelected" = "Não selecionada";
 "color.green" = "Verde";

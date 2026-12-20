@@ -420,13 +420,20 @@
 /* Settings */
 "settings.section.system" = "System";
 "settings.section.about" = "About";
-"settings.section.appearance" = "Appearance";
+"settings.section.visual" = "Display";
 "settings.language" = "Language";
 "settings.language.hint" = "Opens the app settings on this device.";
 "settings.backup.title" = "Backups";
-"settings.color.title" = "Colors";
-"settings.color.section" = "Accent color used by the app";
-"settings.color.hint" = "Changes the app accent color.";
+"settings.appearance.title" = "Appearance";
+"settings.appearance.mode.header" = "Mode";
+"settings.appearance.mode.system" = "Device";
+"settings.appearance.mode.light" = "Light";
+"settings.appearance.mode.dark" = "Dark";
+"settings.appearance.mode.hint" = "Tap to use this mode.";
+"settings.color.subtitle" = "Accent color used throughout the app";
+"settings.color.preview" = "Preview";
+"settings.color.preview.product" = "T-shirt";
+"settings.color.hint" = "Tap to use this color.";
 "accessibility.selected" = "Selected";
 "accessibility.notSelected" = "Not selected";
 "color.green" = "Green";
