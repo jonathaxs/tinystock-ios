@@ -7,10 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		69E1D0012F00000000000001 /* TinyStockCore in Frameworks */ = {isa = PBXBuildFile; productRef = 69E1D0012F00000000000010 /* TinyStockCore */; };
+		69E1D0012F00000000000002 /* TinyStockWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 69E1D0012F00000000000005 /* TinyStockWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		69A1FC9F3026C61100AE8D4B /* TinyStockCore in Frameworks */ = {isa = PBXBuildFile; productRef = 69A1FC9E3026C61100AE8D4B /* TinyStockCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		69E1D0012F00000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 69730D2A300EEEDD001A58BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69E1D0012F0000000000000B;
+			remoteInfo = TinyStockWidgetExtension;
+		};
 		69730D42300EEEDE001A58BC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 69730D2A300EEEDD001A58BC /* Project object */;
@@ -27,13 +36,35 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		69E1D0012F00000000000004 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				69E1D0012F00000000000002 /* TinyStockWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		69E1D0012F00000000000005 /* TinyStockWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TinyStockWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		69730D32300EEEDD001A58BC /* TinyStock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TinyStock.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		69730D41300EEEDE001A58BC /* TinyStockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyStockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		69730D4B300EEEDE001A58BC /* TinyStockUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyStockUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		69E1D0012F00000000000006 /* Exceptions for "TinyStockWidget" folder in "TinyStockWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Info.plist,
+			);
+			target = 69E1D0012F0000000000000B /* TinyStockWidgetExtension */;
+		};
 		69C10D0132C8000000C10D01 /* Exceptions for "TinyStock" folder in "TinyStock" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -44,6 +75,14 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		69E1D0012F00000000000007 /* TinyStockWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				69E1D0012F00000000000006 /* Exceptions for "TinyStockWidget" folder in "TinyStockWidgetExtension" target */,
+			);
+			path = TinyStockWidget;
+			sourceTree = "<group>";
+		};
 		69730D34300EEEDD001A58BC /* TinyStock */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -65,6 +104,14 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		69E1D0012F00000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E1D0012F00000000000001 /* TinyStockCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69730D2F300EEEDD001A58BC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -96,6 +143,7 @@
 				69730D34300EEEDD001A58BC /* TinyStock */,
 				69730D44300EEEDE001A58BC /* TinyStockTests */,
 				69730D4E300EEEDE001A58BC /* TinyStockUITests */,
+				69E1D0012F00000000000007 /* TinyStockWidget */,
 				69A1FC9D3026C61100AE8D4B /* Frameworks */,
 				69730D33300EEEDD001A58BC /* Products */,
 			);
@@ -107,6 +155,7 @@
 				69730D32300EEEDD001A58BC /* TinyStock.app */,
 				69730D41300EEEDE001A58BC /* TinyStockTests.xctest */,
 				69730D4B300EEEDE001A58BC /* TinyStockUITests.xctest */,
+				69E1D0012F00000000000005 /* TinyStockWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -128,10 +177,12 @@
 				69730D2E300EEEDD001A58BC /* Sources */,
 				69730D2F300EEEDD001A58BC /* Frameworks */,
 				69730D30300EEEDD001A58BC /* Resources */,
+				69E1D0012F00000000000004 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				69E1D0012F0000000000000C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				69730D34300EEEDD001A58BC /* TinyStock */,
@@ -190,6 +241,29 @@
 			productReference = 69730D4B300EEEDE001A58BC /* TinyStockUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		69E1D0012F0000000000000B /* TinyStockWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69E1D0012F0000000000000F /* Build configuration list for PBXNativeTarget "TinyStockWidgetExtension" */;
+			buildPhases = (
+				69E1D0012F00000000000009 /* Sources */,
+				69E1D0012F00000000000008 /* Frameworks */,
+				69E1D0012F0000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				69E1D0012F00000000000007 /* TinyStockWidget */,
+			);
+			name = TinyStockWidgetExtension;
+			packageProductDependencies = (
+				69E1D0012F00000000000010 /* TinyStockCore */,
+			);
+			productName = TinyStockWidgetExtension;
+			productReference = 69E1D0012F00000000000005 /* TinyStockWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -221,6 +295,9 @@
 					69730D4A300EEEDE001A58BC = {
 						CreatedOnToolsVersion = 26.6;
 						TestTargetID = 69730D31300EEEDD001A58BC;
+					};
+					69E1D0012F0000000000000B = {
+						CreatedOnToolsVersion = 27.3;
 					};
 				};
 			};
@@ -261,11 +338,19 @@
 				69730D31300EEEDD001A58BC /* TinyStock */,
 				69730D40300EEEDE001A58BC /* TinyStockTests */,
 				69730D4A300EEEDE001A58BC /* TinyStockUITests */,
+				69E1D0012F0000000000000B /* TinyStockWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		69E1D0012F0000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69730D30300EEEDD001A58BC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -290,6 +375,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		69E1D0012F00000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69730D2E300EEEDD001A58BC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -314,6 +406,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		69E1D0012F0000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69E1D0012F0000000000000B /* TinyStockWidgetExtension */;
+			targetProxy = 69E1D0012F00000000000003 /* PBXContainerItemProxy */;
+		};
 		69730D43300EEEDE001A58BC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 69730D31300EEEDD001A58BC /* TinyStock */;
@@ -327,6 +424,70 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		69E1D0012F0000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TinyStockWidget/Resources/TinyStockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W8T84CC8DH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyStockWidget/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TinyStock;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonathaxs.TinyStock.TinyStockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		69E1D0012F0000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TinyStockWidget/Resources/TinyStockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W8T84CC8DH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyStockWidget/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TinyStock;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonathaxs.TinyStock.TinyStockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		69730D53300EEEDE001A58BC /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -621,6 +782,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		69E1D0012F0000000000000F /* Build configuration list for PBXNativeTarget "TinyStockWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69E1D0012F0000000000000D /* Debug */,
+				69E1D0012F0000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		69730D2D300EEEDD001A58BC /* Build configuration list for PBXProject "TinyStock" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -667,6 +837,11 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		69E1D0012F00000000000010 /* TinyStockCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 69A1FC9C3026C37800AE8D4B /* XCLocalSwiftPackageReference "TinyStockCore" */;
+			productName = TinyStockCore;
+		};
 		69A1FC9E3026C61100AE8D4B /* TinyStockCore */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 69A1FC9C3026C37800AE8D4B /* XCLocalSwiftPackageReference "TinyStockCore" */;

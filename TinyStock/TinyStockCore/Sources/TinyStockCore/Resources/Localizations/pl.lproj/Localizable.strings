@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Zezwolono";
 "welcome.ready.denied" = "Odmówiono";
 "a11y.welcome.progress" = "Krok %d z %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widżety";
+"widgets.stock.name" = "Stan magazynowy";
+"widgets.stock.description" = "Pudełko Twojego sklepu: produkty, stan magazynowy i otwarte zamówienia.";
+"widgets.orders.name" = "Zamówienia";
+"widgets.orders.description" = "Najbliższe terminy produkcji i wysyłki.";
+"widgets.orders.empty" = "Brak nadchodzących terminów";
+"widgets.orders.more" = "+%d więcej";
+"widgets.background.header" = "Tło";
+"widgets.background.mode.system" = "Domyślne";
+"widgets.background.mode.accent" = "Kolor akcentu";
+"widgets.background.mode.custom" = "Własne";
+"widgets.background.footer.system" = "Dopasowuje się do systemu, jasne lub ciemne.";
+"widgets.background.footer.accent" = "Używa koloru akcentu aplikacji.";
+"widgets.background.footer.custom" = "Wybierz dowolny kolor tła.";
+"widgets.background.picker" = "Kolor";
+"widgets.background.hint" = "Stuknij, aby użyć tego tła.";
+"widgets.howTo" = "Aby dodać widżet, dotknij i przytrzymaj ekran początkowy, stuknij Edycja, potem Dodaj widżet i wyszukaj TinyStock.";

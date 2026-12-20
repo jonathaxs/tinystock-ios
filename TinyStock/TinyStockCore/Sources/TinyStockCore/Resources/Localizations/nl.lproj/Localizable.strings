@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Toegestaan";
 "welcome.ready.denied" = "Geweigerd";
 "a11y.welcome.progress" = "Stap %d van %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgets";
+"widgets.stock.name" = "Voorraad";
+"widgets.stock.description" = "De doos van je winkel: producten, voorraad en openstaande bestellingen.";
+"widgets.orders.name" = "Bestellingen";
+"widgets.orders.description" = "Komende productie- en verzenddeadlines.";
+"widgets.orders.empty" = "Geen komende deadlines";
+"widgets.orders.more" = "+%d meer";
+"widgets.background.header" = "Achtergrond";
+"widgets.background.mode.system" = "Standaard";
+"widgets.background.mode.accent" = "Accentkleur";
+"widgets.background.mode.custom" = "Aangepast";
+"widgets.background.footer.system" = "Volgt het systeem, licht of donker.";
+"widgets.background.footer.accent" = "Gebruikt de accentkleur van de app.";
+"widgets.background.footer.custom" = "Kies zelf een kleur voor de achtergrond.";
+"widgets.background.picker" = "Kleur";
+"widgets.background.hint" = "Tik om deze achtergrond te gebruiken.";
+"widgets.howTo" = "Om een widget toe te voegen: houd het beginscherm ingedrukt, tik op Wijzig, daarna op Voeg widget toe en zoek naar TinyStock.";

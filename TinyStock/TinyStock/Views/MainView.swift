@@ -63,6 +63,19 @@ struct MainView: View {
         }
         .environment(router)
         .tint(accentColor.color)
+        // Widgets: grava o retrato da loja e abre o que o widget tocado pediu.
+        .modifier(WidgetSnapshotPublisher())
+        .onOpenURL { url in
+            guard url.scheme == "tinystock" else { return }
+            switch url.host() {
+            case "calendar":
+                router.path = []
+                router.openCalendar(filter: .all)
+            default:
+                router.sheet = nil
+                router.path = []
+            }
+        }
         .onChange(of: reminderRouter.request, initial: true) { _, route in
             guard let route else { return }
             reminderRouter.request = nil

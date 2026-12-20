@@ -3,6 +3,7 @@
 //
 //  Propósito: Resumo da loja no topo da Início: a caixa do ícone com produtos, unidades em estoque e
 //             pedidos em aberto por etapa, mais uma frase curta de status. Tocar na caixa explica os números.
+//             Os números (HomeSummary) e a caixa (StockBoxView) ficam no Core, divididos com os widgets.
 //
 //  Created by Jonathas Motta (@jonathaxs) on 2026-11-07.
 // ⌘
@@ -10,43 +11,6 @@
 import SwiftData
 import SwiftUI
 import TinyStockCore
-
-/// Números da loja que a caixa mostra.
-struct HomeSummary: Equatable {
-    var products = 0
-    var units = 0
-    var outOfStock = 0
-    var production = 0
-    var readyToShip = 0
-    var shipped = 0
-    var overdue = 0
-
-    var openOrders: Int { production + readyToShip + shipped }
-
-    init() {}
-
-    init(products: [Product], variants: [ProductVariant], orders: [SalesOrder], now: Date, calendar: Calendar) {
-        self.products = products.count
-        for product in products {
-            let quantity = variants.filter { $0.belongs(to: product) }.reduce(0) { $0 + $1.quantity }
-            units += quantity
-            if quantity <= 0 { outOfStock += 1 }
-        }
-        for order in orders {
-            guard let status = order.status else { continue }
-            switch status {
-            case .new:
-                // Pedido recém-criado segue para produção ou envio conforme o tipo.
-                if order.fulfillment == .production { production += 1 } else { readyToShip += 1 }
-            case .awaitingProduction, .inProduction: production += 1
-            case .readyToShip: readyToShip += 1
-            case .shipped: shipped += 1
-            case .completed, .cancelled: break
-            }
-            if SalesOrderSchedule.isOverdue(order, now: now, calendar: calendar) { overdue += 1 }
-        }
-    }
-}
 
 struct HomeHeroView: View {
 
@@ -105,10 +69,10 @@ struct HomeHeroView: View {
             .adaptivePopover(isPresented: $showsInfo) {
                 HomeBoxInfoPopover(summary: summary, graphite: StockBoxView.graphitePalette(for: colorScheme))
             }
-            .accessibilityLabel(accessibilityText(summary))
+            .accessibilityLabel(summary.accessibilityText)
             .accessibilityHint(String(localized: "home.box.hint", bundle: .tinyStockCore))
 
-            Text(statusText(summary))
+            Text(summary.statusText)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
@@ -131,28 +95,6 @@ struct HomeHeroView: View {
             StockBoxBar(value: summary.readyToShip, palette: StockBoxView.graphitePalette(for: colorScheme)),
             StockBoxBar(value: summary.shipped, palette: StockBoxView.deepTealPalette)
         ]
-    }
-
-    /// Uma frase só, do que mais pede atenção para o que menos pede.
-    private func statusText(_ summary: HomeSummary) -> String {
-        if summary.products == 0 {
-            return String(localized: "home.status.empty", bundle: .tinyStockCore)
-        }
-        if summary.overdue > 0 {
-            return String(format: String(localized: "home.status.overdue", bundle: .tinyStockCore), summary.overdue)
-        }
-        if summary.outOfStock > 0 {
-            return String(format: String(localized: "home.status.outOfStock", bundle: .tinyStockCore), summary.outOfStock)
-        }
-        if summary.openOrders > 0 {
-            return String(format: String(localized: "home.status.open", bundle: .tinyStockCore), summary.openOrders)
-        }
-        return String(localized: "home.status.allGood", bundle: .tinyStockCore)
-    }
-
-    private func accessibilityText(_ summary: HomeSummary) -> String {
-        String(format: String(localized: "home.box.a11y", bundle: .tinyStockCore),
-               summary.products, summary.units, summary.production, summary.readyToShip, summary.shipped)
     }
 }
 

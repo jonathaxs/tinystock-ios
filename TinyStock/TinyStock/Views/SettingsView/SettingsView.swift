@@ -17,7 +17,7 @@ import UIKit
 enum SettingsPage: Hashable, CaseIterable, Identifiable {
     case stores
     case notifications, calendar, backup
-    case colors
+    case colors, widgets
     case about, privacy
 
     var id: Self { self }
@@ -29,6 +29,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .calendar:      return "settings.calendar.title"
         case .backup:        return "settings.backup.title"
         case .colors:        return "settings.appearance.title"
+        case .widgets:       return "widgets.title"
         case .about:         return "settings.about.title"
         case .privacy:       return "settings.privacy.title"
         }
@@ -41,6 +42,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .calendar:      return "calendar.badge.plus"
         case .backup:        return "externaldrive"
         case .colors:        return "circle.lefthalf.filled"
+        case .widgets:       return "square.on.square"
         case .about:         return "info.circle"
         case .privacy:       return "hand.raised"
         }
@@ -53,6 +55,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .calendar:        return .red
         case .backup, .about:  return .gray
         case .colors:          return .pink
+        case .widgets:         return .indigo
         case .privacy:         return .blue
         }
     }
@@ -131,9 +134,10 @@ struct SettingsView: View {
                 languageButton
             }
 
-            // Seção Visual: página Aparência (modo claro/escuro e cor de destaque), como no Nutshell.
+            // Seção Visual: Aparência (modo claro/escuro e cor de destaque) e Widgets, como no Nutshell.
             Section(header: sectionHeader("settings.section.visual")) {
                 row(.colors, wide: wide) { pageLabel(.colors) }
+                row(.widgets, wide: wide) { pageLabel(.widgets) }
             }
 
             Section(header: sectionHeader("settings.section.about")) {
@@ -239,6 +243,7 @@ struct SettingsPageView: View {
         case .calendar:      CalendarExportSettingsView()
         case .backup:        BackupSettingsView(storeID: storeID)
         case .colors:        ColorSettingsView()
+        case .widgets:       WidgetSettingsView()
         case .about:         AboutView()
         case .privacy:       PrivacyView()
         }

@@ -1,8 +1,9 @@
 // ⌘
-//  TinyStock/Views/HomeView/StockBoxView.swift
+//  TinyStockCore/Views/StockBoxView.swift
 //
 //  Propósito: Caixa sem tampa nas cores do ícone do app, em perspectiva isométrica: um número em cada
 //             lado da caixa e três barras saindo do topo, com a altura proporcional ao valor.
+//             Fica no Core porque a Início e os widgets desenham a mesma caixa.
 //
 //  Created by Jonathas Motta (@jonathaxs) on 2026-11-07.
 // ⌘
@@ -10,18 +11,23 @@
 import SwiftUI
 
 /// Uma barra que sai do topo da caixa.
-struct StockBoxBar: Equatable {
-    let value: Int
-    let palette: StockBoxView.BarPalette
+public struct StockBoxBar: Equatable, Sendable {
+    public let value: Int
+    public let palette: StockBoxView.BarPalette
+
+    public init(value: Int, palette: StockBoxView.BarPalette) {
+        self.value = value
+        self.palette = palette
+    }
 }
 
-struct StockBoxView: View, Animatable {
+public struct StockBoxView: View, Animatable {
 
     /// Cores de uma barra: lado esquerdo (sombra), lado direito e topo (mais claro).
-    struct BarPalette: Equatable {
-        let left: Color
-        let right: Color
-        let top: Color
+    public struct BarPalette: Equatable, Sendable {
+        public let left: Color
+        public let right: Color
+        public let top: Color
     }
 
     let leftValue: Int
@@ -31,14 +37,27 @@ struct StockBoxView: View, Animatable {
     let bars: [StockBoxBar]
     /// 0 a 1: quanto as barras já cresceram (anima a entrada).
     var growth: CGFloat = 1
+    /// Cor do número em cima de cada barra. No widget com fundo colorido vira a cor de contraste.
+    var barLabelColor: Color = .primary
 
-    var animatableData: CGFloat {
+    public init(leftValue: Int, leftLabel: String, rightValue: Int, rightLabel: String,
+                bars: [StockBoxBar], growth: CGFloat = 1, barLabelColor: Color = .primary) {
+        self.leftValue = leftValue
+        self.leftLabel = leftLabel
+        self.rightValue = rightValue
+        self.rightLabel = rightLabel
+        self.bars = bars
+        self.growth = growth
+        self.barLabelColor = barLabelColor
+    }
+
+    public nonisolated var animatableData: CGFloat {
         get { growth }
         set { growth = newValue }
     }
 
     /// Tamanho do desenho; a caixa é uma ilustração com medidas fixas.
-    static let size = CGSize(width: 200, height: 252)
+    public static let size = CGSize(width: 200, height: 252)
 
     // MARK: - Cores (laranja do ícone, em degradê de cima para baixo)
 
@@ -47,20 +66,20 @@ struct StockBoxView: View, Animatable {
     private static let innerLeft = [Color(hex: 0xC2602F), Color(hex: 0x8A3A18)]
     private static let innerRight = [Color(hex: 0xB5582A), Color(hex: 0x7E3414)]
     /// Cor de cada lado na legenda do balão.
-    static var leftLegend: Color { leftFace[0] }
-    static var rightLegend: Color { rightFace[0] }
+    public static var leftLegend: Color { leftFace[0] }
+    public static var rightLegend: Color { rightFace[0] }
     /// Borda cortada da caixa, mais clara, como papelão cortado.
     private static let cutEdge = Color(hex: 0xFFB48C)
     private static let backCutEdge = Color(hex: 0xE88A5C)
 
-    static let tealPalette = BarPalette(
+    public static let tealPalette = BarPalette(
         left: Color(hex: 0x36A7A4), right: Color(hex: 0x51BEB9), top: Color(hex: 0x7DCBC7)
     )
-    static let deepTealPalette = BarPalette(
+    public static let deepTealPalette = BarPalette(
         left: Color(hex: 0x116B6B), right: Color(hex: 0x198E8B), top: Color(hex: 0x4DA8A5)
     )
     /// Grafite no claro e creme no escuro, como a barra do meio do ícone.
-    static func graphitePalette(for scheme: ColorScheme) -> BarPalette {
+    public static func graphitePalette(for scheme: ColorScheme) -> BarPalette {
         scheme == .dark
             ? BarPalette(left: Color(hex: 0xE7DED1), right: Color(hex: 0xF7F4EF), top: Color(hex: 0xFDFBFA))
             : BarPalette(left: Color(hex: 0x292D3A), right: Color(hex: 0x424956), top: Color(hex: 0x666E7F))
@@ -81,7 +100,7 @@ struct StockBoxView: View, Animatable {
     private let barSlots: [(p: CGFloat, q: CGFloat)] = [(0.12, 0.58), (0.40, 0.40), (0.58, 0.12)]
     private let barSide: CGFloat = 0.2
 
-    var body: some View {
+    public var body: some View {
         Canvas { context, size in
             draw(in: &context, size: size)
         }
@@ -164,7 +183,7 @@ struct StockBoxView: View, Animatable {
             let text = context.resolve(
                 Text(bars[index].value, format: .number)
                     .font(.system(size: 15, weight: .bold, design: .rounded))
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(barLabelColor)
             )
             // Acima do vértice de trás do topo, para não encostar na barra.
             context.draw(text, at: CGPoint(x: spot.x, y: spot.y - barSide * slope * halfWidth - 4), anchor: .bottom)

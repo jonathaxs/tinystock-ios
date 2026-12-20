@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Tillåtet";
 "welcome.ready.denied" = "Nekat";
 "a11y.welcome.progress" = "Steg %d av %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgetar";
+"widgets.stock.name" = "Lager";
+"widgets.stock.description" = "Butikens låda: produkter, lager och öppna beställningar.";
+"widgets.orders.name" = "Beställningar";
+"widgets.orders.description" = "Kommande tidsfrister för produktion och leverans.";
+"widgets.orders.empty" = "Inga kommande tidsfrister";
+"widgets.orders.more" = "+%d till";
+"widgets.background.header" = "Bakgrund";
+"widgets.background.mode.system" = "Standard";
+"widgets.background.mode.accent" = "Accentfärg";
+"widgets.background.mode.custom" = "Anpassad";
+"widgets.background.footer.system" = "Följer systemet, ljust eller mörkt.";
+"widgets.background.footer.accent" = "Använder appens accentfärg.";
+"widgets.background.footer.custom" = "Välj valfri färg för bakgrunden.";
+"widgets.background.picker" = "Färg";
+"widgets.background.hint" = "Tryck för att använda den här bakgrunden.";
+"widgets.howTo" = "Lägg till en widget genom att trycka och hålla på Hemskärmen, trycka på Ändra, sedan på Lägg till widget och söka efter TinyStock.";

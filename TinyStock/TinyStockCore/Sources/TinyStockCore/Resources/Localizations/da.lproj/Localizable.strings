@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Tilladt";
 "welcome.ready.denied" = "Afvist";
 "a11y.welcome.progress" = "Trin %d af %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgets";
+"widgets.stock.name" = "Lager";
+"widgets.stock.description" = "Din butiks kasse: produkter, lager og åbne ordrer.";
+"widgets.orders.name" = "Ordrer";
+"widgets.orders.description" = "Kommende produktions- og afsendelsesfrister.";
+"widgets.orders.empty" = "Ingen kommende frister";
+"widgets.orders.more" = "+%d flere";
+"widgets.background.header" = "Baggrund";
+"widgets.background.mode.system" = "Standard";
+"widgets.background.mode.accent" = "Accentfarve";
+"widgets.background.mode.custom" = "Tilpasset";
+"widgets.background.footer.system" = "Følger systemet, lys eller mørk.";
+"widgets.background.footer.accent" = "Bruger appens accentfarve.";
+"widgets.background.footer.custom" = "Vælg en valgfri farve til baggrunden.";
+"widgets.background.picker" = "Farve";
+"widgets.background.hint" = "Tryk for at bruge denne baggrund.";
+"widgets.howTo" = "For at tilføje en widget skal du holde en finger på hjemmeskærmen, trykke på Rediger, derefter på Tilføj widget og søge efter TinyStock.";

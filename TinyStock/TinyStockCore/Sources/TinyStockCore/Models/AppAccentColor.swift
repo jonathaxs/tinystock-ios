@@ -2,6 +2,7 @@
 // Created by Jonathas Motta (@jonathaxs) on 2026-09-19.
 
 import Foundation
+import SwiftUI
 
 public enum AppAccentColor: String, CaseIterable, Sendable {
     case cyan
@@ -26,6 +27,22 @@ public enum AppAccentColor: String, CaseIterable, Sendable {
         case .yellow: String(localized: "color.yellow", bundle: .tinyStockCore)
         case .cyan: String(localized: "color.cyan", bundle: .tinyStockCore)
         case .pink: String(localized: "color.pink", bundle: .tinyStockCore)
+        }
+    }
+}
+
+extension AppAccentColor {
+    /// Cor do sistema correspondente; usada no app e nos widgets.
+    public var color: Color {
+        switch self {
+        case .green: .green
+        case .blue: .blue
+        case .purple: .purple
+        case .red: .red
+        case .orange: .orange
+        case .yellow: .yellow
+        case .cyan: .cyan
+        case .pink: .pink
         }
     }
 }

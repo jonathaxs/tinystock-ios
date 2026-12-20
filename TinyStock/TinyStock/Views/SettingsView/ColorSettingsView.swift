@@ -228,19 +228,6 @@ private struct ColorPreviewCard: View {
 }
 
 extension AppAccentColor {
-    var color: Color {
-        switch self {
-        case .green: .green
-        case .blue: .blue
-        case .purple: .purple
-        case .red: .red
-        case .orange: .orange
-        case .yellow: .yellow
-        case .cyan: .cyan
-        case .pink: .pink
-        }
-    }
-
     fileprivate var checkmarkColor: Color {
         self == .yellow || self == .cyan ? .black : .white
     }

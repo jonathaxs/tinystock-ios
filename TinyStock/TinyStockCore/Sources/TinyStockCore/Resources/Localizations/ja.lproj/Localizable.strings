@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "許可済み";
 "welcome.ready.denied" = "拒否";
 "a11y.welcome.progress" = "ステップ %d / %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "ウィジェット";
+"widgets.stock.name" = "在庫";
+"widgets.stock.description" = "ショップのボックス：商品、在庫、未完了の注文。";
+"widgets.orders.name" = "注文";
+"widgets.orders.description" = "今後の制作・発送期限。";
+"widgets.orders.empty" = "今後の期限はありません";
+"widgets.orders.more" = "ほか%d件";
+"widgets.background.header" = "背景";
+"widgets.background.mode.system" = "デフォルト";
+"widgets.background.mode.accent" = "アクセントカラー";
+"widgets.background.mode.custom" = "カスタム";
+"widgets.background.footer.system" = "システムのライトまたはダークに合わせます。";
+"widgets.background.footer.accent" = "アプリのアクセントカラーを使います。";
+"widgets.background.footer.custom" = "背景に好きな色を選べます。";
+"widgets.background.picker" = "色";
+"widgets.background.hint" = "タップしてこの背景にします。";
+"widgets.howTo" = "ウィジェットを追加するには、ホーム画面を長押しして「編集」、「ウィジェットを追加」の順にタップし、TinyStockを検索してください。";

@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Allowed";
 "welcome.ready.denied" = "Denied";
 "a11y.welcome.progress" = "Step %d of %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgets";
+"widgets.stock.name" = "Stock";
+"widgets.stock.description" = "Your store's box: products, stock and open orders.";
+"widgets.orders.name" = "Orders";
+"widgets.orders.description" = "Next production and shipping deadlines.";
+"widgets.orders.empty" = "No deadlines ahead";
+"widgets.orders.more" = "+%d more";
+"widgets.background.header" = "Background";
+"widgets.background.mode.system" = "Default";
+"widgets.background.mode.accent" = "Accent colour";
+"widgets.background.mode.custom" = "Custom";
+"widgets.background.footer.system" = "Follows the system, light or dark.";
+"widgets.background.footer.accent" = "Uses the app's accent colour.";
+"widgets.background.footer.custom" = "Pick any colour for the background.";
+"widgets.background.picker" = "Colour";
+"widgets.background.hint" = "Tap to use this background.";
+"widgets.howTo" = "To add a widget, touch and hold the Home Screen, tap Edit, then Add Widget, and search for TinyStock.";

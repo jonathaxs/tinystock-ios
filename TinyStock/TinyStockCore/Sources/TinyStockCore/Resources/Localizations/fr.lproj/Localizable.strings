@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Autorisé";
 "welcome.ready.denied" = "Refusé";
 "a11y.welcome.progress" = "Étape %d sur %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgets";
+"widgets.stock.name" = "Stock";
+"widgets.stock.description" = "La boîte de votre boutique : produits, stock et commandes en cours.";
+"widgets.orders.name" = "Commandes";
+"widgets.orders.description" = "Prochaines échéances de production et d'expédition.";
+"widgets.orders.empty" = "Aucune échéance à venir";
+"widgets.orders.more" = "+%d de plus";
+"widgets.background.header" = "Arrière-plan";
+"widgets.background.mode.system" = "Par défaut";
+"widgets.background.mode.accent" = "Couleur d'accentuation";
+"widgets.background.mode.custom" = "Personnalisé";
+"widgets.background.footer.system" = "Suit le système, clair ou sombre.";
+"widgets.background.footer.accent" = "Utilise la couleur d'accentuation de l'app.";
+"widgets.background.footer.custom" = "Choisissez n'importe quelle couleur pour l'arrière-plan.";
+"widgets.background.picker" = "Couleur";
+"widgets.background.hint" = "Touchez pour utiliser cet arrière-plan.";
+"widgets.howTo" = "Pour ajouter un widget, appuyez longuement sur l'écran d'accueil, touchez Modifier, puis Ajouter un widget, et recherchez TinyStock.";

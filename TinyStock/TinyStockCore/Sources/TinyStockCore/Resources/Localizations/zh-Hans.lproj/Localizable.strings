@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "已允许";
 "welcome.ready.denied" = "已拒绝";
 "a11y.welcome.progress" = "第 %d 步，共 %d 步";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "小组件";
+"widgets.stock.name" = "库存";
+"widgets.stock.description" = "你的店铺概览：商品、库存和进行中订单。";
+"widgets.orders.name" = "订单";
+"widgets.orders.description" = "接下来的制作和发货截止日期。";
+"widgets.orders.empty" = "近期暂无截止日期";
+"widgets.orders.more" = "还有 %d 笔";
+"widgets.background.header" = "背景";
+"widgets.background.mode.system" = "默认";
+"widgets.background.mode.accent" = "强调色";
+"widgets.background.mode.custom" = "自定义";
+"widgets.background.footer.system" = "跟随系统，自动切换浅色或深色。";
+"widgets.background.footer.accent" = "使用应用的强调色。";
+"widgets.background.footer.custom" = "选择任意颜色作为背景。";
+"widgets.background.picker" = "颜色";
+"widgets.background.hint" = "轻点以使用此背景。";
+"widgets.howTo" = "要添加小组件，请按住主屏幕，轻点“编辑”，再轻点“添加小组件”，然后搜索 TinyStock。";

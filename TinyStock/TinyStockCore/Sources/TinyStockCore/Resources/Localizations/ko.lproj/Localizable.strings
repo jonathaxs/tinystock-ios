@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "허용됨";
 "welcome.ready.denied" = "거부됨";
 "a11y.welcome.progress" = "총 %2$d단계 중 %1$d단계";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "위젯";
+"widgets.stock.name" = "재고";
+"widgets.stock.description" = "내 스토어 박스: 상품, 재고, 진행 중인 주문.";
+"widgets.orders.name" = "주문";
+"widgets.orders.description" = "다가오는 제작 및 발송 마감일.";
+"widgets.orders.empty" = "예정된 마감일이 없습니다";
+"widgets.orders.more" = "외 %d건";
+"widgets.background.header" = "배경";
+"widgets.background.mode.system" = "기본";
+"widgets.background.mode.accent" = "강조 색상";
+"widgets.background.mode.custom" = "직접 설정";
+"widgets.background.footer.system" = "시스템의 라이트 또는 다크 모드를 따릅니다.";
+"widgets.background.footer.accent" = "앱의 강조 색상을 사용합니다.";
+"widgets.background.footer.custom" = "원하는 배경 색상을 선택하세요.";
+"widgets.background.picker" = "색상";
+"widgets.background.hint" = "탭하여 이 배경을 적용합니다.";
+"widgets.howTo" = "위젯을 추가하려면 홈 화면을 길게 터치한 다음 '편집', '위젯 추가'를 차례로 탭하고 TinyStock을 검색하세요.";

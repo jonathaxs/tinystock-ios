@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "İzin verildi";
 "welcome.ready.denied" = "Reddedildi";
 "a11y.welcome.progress" = "%2$d adımdan %1$d. adım";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Araç Takımları";
+"widgets.stock.name" = "Stok";
+"widgets.stock.description" = "Mağazanızın kutusu: ürünler, stok ve açık siparişler.";
+"widgets.orders.name" = "Siparişler";
+"widgets.orders.description" = "Yaklaşan üretim ve gönderim tarihleri.";
+"widgets.orders.empty" = "Yaklaşan son tarih yok";
+"widgets.orders.more" = "+%d daha";
+"widgets.background.header" = "Arka plan";
+"widgets.background.mode.system" = "Varsayılan";
+"widgets.background.mode.accent" = "Vurgu rengi";
+"widgets.background.mode.custom" = "Özel";
+"widgets.background.footer.system" = "Sistemi takip eder, açık veya koyu.";
+"widgets.background.footer.accent" = "Uygulamanın vurgu rengini kullanır.";
+"widgets.background.footer.custom" = "Arka plan için istediğiniz rengi seçin.";
+"widgets.background.picker" = "Renk";
+"widgets.background.hint" = "Bu arka planı kullanmak için dokunun.";
+"widgets.howTo" = "Araç takımı eklemek için Ana Ekran'a dokunup basılı tutun, Düzenle'ye, ardından Araç Takımı Ekle'ye dokunun ve TinyStock'u arayın.";

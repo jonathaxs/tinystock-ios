@@ -562,3 +562,23 @@
 "welcome.ready.allowed" = "Permis";
 "welcome.ready.denied" = "Refuzat";
 "a11y.welcome.progress" = "Pasul %d din %d";
+
+
+/* MARK: - Widgets */
+"widgets.title" = "Widgeturi";
+"widgets.stock.name" = "Stoc";
+"widgets.stock.description" = "Cutia magazinului tău: produse, stoc și comenzi deschise.";
+"widgets.orders.name" = "Comenzi";
+"widgets.orders.description" = "Următoarele termene de producție și expediere.";
+"widgets.orders.empty" = "Fără termene viitoare";
+"widgets.orders.more" = "+ încă %d";
+"widgets.background.header" = "Fundal";
+"widgets.background.mode.system" = "Implicit";
+"widgets.background.mode.accent" = "Culoare de accent";
+"widgets.background.mode.custom" = "Personalizat";
+"widgets.background.footer.system" = "Urmează sistemul, luminos sau întunecat.";
+"widgets.background.footer.accent" = "Folosește culoarea de accent a aplicației.";
+"widgets.background.footer.custom" = "Alege orice culoare pentru fundal.";
+"widgets.background.picker" = "Culoare";
+"widgets.background.hint" = "Atinge pentru a folosi acest fundal.";
+"widgets.howTo" = "Pentru a adăuga un widget, atinge și ține apăsat pe Ecranul principal, atinge Editați, apoi Adăugați un widget și caută TinyStock.";
