@@ -24,6 +24,9 @@ struct TinyStockApp: App {
     @AppStorage(AppearanceMode.storageKey) private var appearanceMode: AppearanceMode = .defaultMode
 
     init() {
+        #if DEBUG
+        TinyStockPersistence.initializeCloudKitSchemaIfRequested()
+        #endif
         let schema = TinyStockPersistence.schema
         let config = TinyStockPersistence.cloudConfiguration(schema: schema)
         do {
