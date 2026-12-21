@@ -130,11 +130,14 @@ public struct BackupPayload: Codable, Equatable, Sendable {
         public let createdAt: Date
         public let updatedAt: Date
         public let storeID: UUID?
+        /// Ordem manual do produto na lista. Opcional: backups antigos nao trazem o campo e, na restauracao,
+        /// o produto mantem a ordem que ja tinha (ou 0, se for novo).
+        public let sortOrder: Int?
 
         public init(
             id: UUID, name: String, category: String, quantity: Int, minimumStock: Int,
             costPrice: Decimal, salePrice: Decimal, imageData: Data?,
-            createdAt: Date, updatedAt: Date, storeID: UUID? = nil
+            createdAt: Date, updatedAt: Date, storeID: UUID? = nil, sortOrder: Int? = nil
         ) {
             self.id = id
             self.name = name
@@ -147,6 +150,7 @@ public struct BackupPayload: Codable, Equatable, Sendable {
             self.createdAt = createdAt
             self.updatedAt = updatedAt
             self.storeID = storeID
+            self.sortOrder = sortOrder
         }
     }
 

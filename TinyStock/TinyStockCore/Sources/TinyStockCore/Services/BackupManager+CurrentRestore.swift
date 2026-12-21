@@ -174,6 +174,9 @@ extension BackupManager {
         value.imageData = snapshot.imageData
         value.createdAt = snapshot.createdAt
         value.updatedAt = snapshot.updatedAt
+        if let sortOrder = snapshot.sortOrder {
+            value.sortOrder = sortOrder
+        }
     }
 
     private static func apply(

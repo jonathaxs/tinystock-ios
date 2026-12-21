@@ -96,7 +96,7 @@ extension BackupManager {
         from snapshot: BackupPayload.ProductSnapshot,
         storeID: UUID
     ) -> Product {
-        Product(
+        let product = Product(
             id: snapshot.id,
             storeID: storeID,
             name: snapshot.name,
@@ -109,6 +109,10 @@ extension BackupManager {
             createdAt: snapshot.createdAt,
             updatedAt: snapshot.updatedAt
         )
+        if let sortOrder = snapshot.sortOrder {
+            product.sortOrder = sortOrder
+        }
+        return product
     }
 
     private static func migratedOrder(

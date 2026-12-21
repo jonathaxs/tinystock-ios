@@ -189,6 +189,45 @@ struct BackupManagerTests {
         #expect(restored.imageData == Data([0x0A, 0x0B]))
     }
 
+    @Test func ordemDoProdutoAcompanhaExportacaoERestauracao() throws {
+        let context = try makeContext()
+        let store = StoreProfile(name: "Loja")
+        let first = Product(storeID: store.id, name: "Caneca")
+        let second = Product(storeID: store.id, name: "Bolsa")
+        first.sortOrder = 1
+        second.sortOrder = 0
+        context.insert(store)
+        context.insert(first)
+        context.insert(second)
+        try context.save()
+
+        let payload = try BackupManager.decode(
+            BackupManager.export(from: context, selectedStoreID: store.id, exportedAt: reference)
+        )
+        let restoredContext = try makeContext()
+        _ = try BackupManager.apply(payload, into: restoredContext)
+
+        let restored = try restoredContext.fetch(FetchDescriptor<Product>())
+        #expect(restored.first { $0.id == first.id }?.sortOrder == 1)
+        #expect(restored.first { $0.id == second.id }?.sortOrder == 0)
+    }
+
+    @Test func produtoDeBackupSemOrdemMantemAOrdemAtual() throws {
+        let payload = makeV2Payload()
+        let productSnapshot = try #require(payload.products.first)
+        #expect(productSnapshot.sortOrder == nil)
+        let context = try makeContext()
+        let product = Product(id: productSnapshot.id, storeID: productSnapshot.storeID ?? UUID(), name: "Antigo")
+        product.sortOrder = 7
+        context.insert(product)
+        try context.save()
+
+        try BackupManager.apply(payload, into: context)
+
+        let restored = try #require(context.fetch(FetchDescriptor<Product>()).first { $0.id == productSnapshot.id })
+        #expect(restored.sortOrder == 7)
+    }
+
     @Test func variacaoDeBackupAntigoSemFotoContinuaCompativel() throws {
         let json = """
         {"id":"\(UUID().uuidString)","storeID":"\(UUID().uuidString)","productID":"\(UUID().uuidString)",

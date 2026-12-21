@@ -29,7 +29,8 @@ extension BackupManager {
             imageData: value.imageData,
             createdAt: value.createdAt,
             updatedAt: value.updatedAt,
-            storeID: value.storeID
+            storeID: value.storeID,
+            sortOrder: value.sortOrder
         )
     }
 
