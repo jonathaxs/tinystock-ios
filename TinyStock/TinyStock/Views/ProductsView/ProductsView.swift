@@ -86,6 +86,8 @@ struct ProductsView: View {
         // A Inicio desenha o proprio cabecalho (loja atual). Com a barra vertical (Duo dobrado) a barra fica
         // visivel para os botoes irem para a coluna do sistema.
         .toolbar(usesVerticalBar ? .automatic : .hidden, for: .navigationBar)
+        // O título fica só para o botão de voltar: na tela, quem identifica a Início é o nome da loja.
+        .toolbar(removing: .title)
         .toolbar {
             if usesVerticalBar {
                 // Um grupo so, para a coluna seguir esta ordem de cima para baixo.

@@ -30,15 +30,21 @@ struct ReportMetricView: View {
 
                     GlassIcon(systemName: symbolName, color: tint)
                 }
+                // Com títulos de uma e de duas linhas lado a lado, os valores ficam na mesma altura.
+                .frame(maxHeight: .infinity, alignment: .top)
             }
 
             Text(value)
                 .font(.title2.bold())
                 .monospacedDigit()
+                // Valor longo diminui um pouco em vez de separar o "R$" do número em duas linhas.
+                .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
+                .minimumScaleFactor(dynamicTypeSize.isAccessibilitySize ? 1 : 0.7)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .padding(16)
-        .frame(maxWidth: .infinity, minHeight: 104, alignment: .leading)
+        // A altura máxima faz os cartões da mesma linha ficarem do mesmo tamanho.
+        .frame(maxWidth: .infinity, minHeight: 104, maxHeight: .infinity, alignment: .leading)
         .appCard()
         .accessibilityElement(children: .combine)
     }
