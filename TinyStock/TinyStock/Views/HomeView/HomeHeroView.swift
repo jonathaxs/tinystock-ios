@@ -25,6 +25,8 @@ struct HomeHeroView: View {
     @MainActor private static var hasGrown = false
     @State private var growth: CGFloat = HomeHeroView.hasGrown ? 1 : 0
     @State private var showsInfo = false
+    /// Altura do balão da caixa; acompanha o tamanho do texto.
+    @ScaledMetric(relativeTo: .body) private var infoHeight: CGFloat = 292
     /// Sobe a cada toque e dispara a quicada da caixa.
     @State private var bounceTrigger = 0
 
@@ -66,7 +68,7 @@ struct HomeHeroView: View {
                 }
             }
             .buttonStyle(.plain)
-            .adaptivePopover(isPresented: $showsInfo) {
+            .adaptivePopover(isPresented: $showsInfo, neededHeight: infoHeight) {
                 HomeBoxInfoPopover(summary: summary, graphite: StockBoxView.graphitePalette(for: colorScheme))
             }
             .accessibilityLabel(summary.accessibilityText)
@@ -108,6 +110,15 @@ private struct HomeBoxInfoPopover: View {
     let graphite: StockBoxView.BarPalette
 
     var body: some View {
+        // Com texto muito grande o balão pode passar da altura da tela: aí o conteúdo rola.
+        ViewThatFits(in: .vertical) {
+            content
+            ScrollView { content }
+        }
+        .frame(width: 320)
+    }
+
+    private var content: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(String(localized: "home.box.info.title", bundle: .tinyStockCore))
                 .font(.headline)
@@ -128,7 +139,6 @@ private struct HomeBoxInfoPopover: View {
             }
         }
         .padding(16)
-        .frame(width: 320)
     }
 
     private func tile(_ color: Color, _ titleKey: String, _ value: Int) -> some View {

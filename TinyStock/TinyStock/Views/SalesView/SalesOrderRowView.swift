@@ -40,8 +40,10 @@ struct SalesOrderRowView: View {
             } else {
                 HStack(alignment: .top, spacing: 12) {
                     GlassIcon(systemName: symbol.name, color: symbol.color)
+                    // O valor e o comprador pegam só o que precisam (até metade da linha) e o texto da
+                    // esquerda fica com todo o resto, para o prazo não quebrar em três linhas no Duo fechado.
                     mainInformation
-                    Spacer(minLength: 8)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     financialInformation
                 }
             }
@@ -60,11 +62,13 @@ struct SalesOrderRowView: View {
             }
             ForEach(Array(deadlineTitles.enumerated()), id: \.offset) { _, title in
                 Label(title, systemImage: "calendar")
+                    .labelStyle(.compact)
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
             if SalesOrderSchedule.isOverdue(order, now: now, calendar: calendar) {
                 Label(String(localized: "order.calendar.overdueBadge", bundle: .tinyStockCore), systemImage: "exclamationmark.circle")
+                    .labelStyle(.compact)
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.red)
             }
@@ -92,6 +96,7 @@ struct SalesOrderRowView: View {
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
+                .multilineTextAlignment(dynamicTypeSize.isAccessibilitySize ? .leading : .trailing)
         }
     }
 }

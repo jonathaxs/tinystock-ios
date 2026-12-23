@@ -36,6 +36,14 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         }
     }
 
+    /// Páginas feitas com List ou Form; as outras usam ScrollView e já têm margem própria.
+    var usesList: Bool {
+        switch self {
+        case .colors, .widgets: return false
+        default:                return true
+        }
+    }
+
     var symbol: String {
         switch self {
         case .stores:        return "storefront"
@@ -88,19 +96,40 @@ struct SettingsView: View {
         width >= 700 || (horizontalSizeClass == .regular && width >= 560)
     }
 
+    /// Largura máxima do conteúdo das páginas, a mesma de Aparência e Widgets.
+    private static let pageMaxWidth: CGFloat = 600
+
+    /// Margem lateral das páginas com List no layout largo: no mínimo a padrão e, com espaço sobrando,
+    /// cartões centralizados na mesma largura das páginas com ScrollView.
+    private static func listPageMargin(paneWidth: CGFloat) -> CGFloat {
+        max(AppStyle.horizontalPadding, (paneWidth - pageMaxWidth) / 2 + AppStyle.horizontalPadding)
+    }
+
     var body: some View {
         GeometryReader { geo in
             if isWide(geo.size.width) {
+                let listWidth: CGFloat = geo.size.width < 744 ? 300 : 340
+                let pageMargin = Self.listPageMargin(paneWidth: geo.size.width - listWidth - 1)
                 // As páginas que empilham outras (ex.: Lojas > loja) empilham no stack raiz, em tela cheia.
                 HStack(spacing: 0) {
                     settingsList(wide: true)
-                        .frame(width: geo.size.width < 744 ? 300 : 340)
+                        .frame(width: listWidth)
+                        // Encostada na divisória, a List fica sem margem desse lado: margem explícita nos dois.
+                        .contentMargins(.leading, AppStyle.horizontalPadding + geo.safeAreaInsets.leading,
+                                        for: .scrollContent)
+                        .contentMargins(.trailing, AppStyle.horizontalPadding, for: .scrollContent)
                     Divider()
                         .ignoresSafeArea()
                     // Título da página pequeno na barra, para não brigar com o "Ajustes" da lista.
                     destination(for: widePage)
                         .navigationBarTitleDisplayMode(.inline)
                         .id(widePage)
+                        // A margem da List conta da borda da tela, por isso soma a área segura da direita
+                        // (barra lateral do iPhone Duo aberto). nil mantém a margem das páginas com ScrollView.
+                        .contentMargins(.leading, widePage.usesList ? pageMargin : nil, for: .scrollContent)
+                        .contentMargins(.trailing,
+                                        widePage.usesList ? pageMargin + geo.safeAreaInsets.trailing : nil,
+                                        for: .scrollContent)
                         .frame(maxWidth: .infinity)
                 }
             } else {

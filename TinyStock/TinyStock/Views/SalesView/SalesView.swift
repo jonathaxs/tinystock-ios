@@ -195,6 +195,7 @@ struct SalesView: View {
             }
         }
         .listStyle(.insetGrouped)
+        .foldSafeListMargin()
     }
 
     private var filterMenu: some View {

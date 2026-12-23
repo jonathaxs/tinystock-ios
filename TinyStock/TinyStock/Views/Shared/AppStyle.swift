@@ -298,3 +298,54 @@ struct AppMenuRow<MenuContent: View>: View {
         .accessibilityValue(value)
     }
 }
+
+// MARK: - Rótulo compacto
+
+/// Ícone colado no texto. Dentro de uma List o Label padrão reserva uma coluna larga para o ícone,
+/// o que abre um vão nos textos pequenos.
+struct CompactLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 4) {
+            configuration.icon
+            configuration.title
+        }
+    }
+}
+
+extension LabelStyle where Self == CompactLabelStyle {
+    static var compact: CompactLabelStyle { CompactLabelStyle() }
+}
+
+// MARK: - Margem de listas ao desdobrar
+
+extension View {
+    /// Corrige a margem direita de uma List quando o iPhone Duo é desdobrado com outra página aberta por
+    /// cima: o sistema guarda a margem de quando havia a barra lateral e, ao voltar, o conteúdo encosta
+    /// na borda. Nos outros aparelhos não muda nada.
+    func foldSafeListMargin() -> some View {
+        modifier(FoldSafeListMargin())
+    }
+}
+
+private struct FoldSafeListMargin: ViewModifier {
+
+    /// Margem padrão da List agrupada no iPhone.
+    private static let standardMargin: CGFloat = 16
+
+    @State private var sideBarInset: CGFloat = 0
+    /// Só passa a fixar a margem depois de ver a barra lateral pelo menos uma vez.
+    @State private var hasSeenSideBar = false
+
+    private var trailingMargin: CGFloat? {
+        hasSeenSideBar ? max(sideBarInset, Self.standardMargin) : nil
+    }
+
+    func body(content: Content) -> some View {
+        content
+            .contentMargins(.trailing, trailingMargin, for: .scrollContent)
+            .onGeometryChange(for: CGFloat.self) { $0.safeAreaInsets.trailing } action: { inset in
+                sideBarInset = inset
+                if inset > 0 { hasSeenSideBar = true }
+            }
+    }
+}
