@@ -157,6 +157,41 @@ struct StoreProfileTests {
         #expect(selected.createdAt == Date(timeIntervalSince1970: 100))
     }
 
+    @Test func lojaPadraoDeAparelhoNovoNaoSubstituiALojaDoICloud() throws {
+        let context = try TestDatabase.makeCleanContext()
+        let photo = Data([1, 2, 3])
+        context.insert(StoreProfile(
+            id: StoreScope.primaryStoreID, name: "Loja real", imageData: photo,
+            createdAt: Date(timeIntervalSince1970: 100),
+            updatedAt: Date(timeIntervalSince1970: 200)
+        ))
+        // O aparelho novo cria a loja padrao com as datas atuais, sem passar pela edicao.
+        context.insert(StoreProfile(id: StoreScope.primaryStoreID, name: "Minha loja"))
+
+        let selected = try StoreProfileService.reconcileCloudStores(in: context)
+        try context.save()
+
+        let stores = try context.fetch(FetchDescriptor<StoreProfile>())
+        #expect(stores.count == 1)
+        #expect(selected.name == "Loja real")
+        #expect(selected.imageData == photo)
+        #expect(selected.updatedAt == Date(timeIntervalSince1970: 200))
+    }
+
+    @Test func copiasNuncaEditadasMantemALojaMaisAntiga() throws {
+        let context = try TestDatabase.makeCleanContext()
+        for (name, seconds) in [("Primeira", 100.0), ("Segunda", 200.0)] {
+            let date = Date(timeIntervalSince1970: seconds)
+            context.insert(StoreProfile(
+                id: StoreScope.primaryStoreID, name: name, createdAt: date, updatedAt: date
+            ))
+        }
+
+        let selected = try StoreProfileService.reconcileCloudStores(in: context)
+
+        #expect(selected.name == "Primeira")
+    }
+
     @Test func reconciliacaoSemCopiasNaoAlteraALojaInicial() throws {
         let context = try TestDatabase.makeCleanContext()
         context.insert(StoreProfile(id: StoreScope.primaryStoreID, name: "Minha loja",

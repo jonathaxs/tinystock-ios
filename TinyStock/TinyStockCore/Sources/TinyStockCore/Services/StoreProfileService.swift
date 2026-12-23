@@ -167,7 +167,10 @@ public enum StoreProfileService {
         // Sem copias nao ha o que consolidar. Reatribuir os mesmos valores marca a loja como
         // alterada, e o save resultante dispara outra notificacao remota, reiniciando o ciclo.
         if primaryCopies.count > 1, let canonical = primaryCopies.first {
-            let newest = primaryCopies.max { $0.updatedAt < $1.updatedAt } ?? canonical
+            // Um aparelho novo cria a loja padrao antes de receber o iCloud. Ela e a mais recente,
+            // mas nunca foi editada, e nao pode apagar o nome e a foto da loja verdadeira.
+            let newest = primaryCopies.filter { !isUntouched($0) }
+                .max { $0.updatedAt < $1.updatedAt } ?? canonical
             canonical.name = newest.name
             canonical.imageData = newest.imageData
             canonical.isArchived = newest.isArchived
@@ -209,6 +212,14 @@ public enum StoreProfileService {
         recovered.wasArchivedBeforeTrash = false
         recovered.updatedAt = Date()
         return recovered
+    }
+
+    /// Loja que continua como foi criada: ativa, sem foto e sem edicao depois da criacao.
+    /// A folga de um segundo existe porque as duas datas sao lidas do relogio separadamente.
+    private static func isUntouched(_ store: StoreProfile) -> Bool {
+        store.isActive
+            && store.imageData == nil
+            && store.updatedAt.timeIntervalSince(store.createdAt) < 1
     }
 
     /// Atualiza os dados sem alterar a data original de criação.
