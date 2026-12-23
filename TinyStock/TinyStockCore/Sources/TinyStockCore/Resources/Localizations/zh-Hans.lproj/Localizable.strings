@@ -423,6 +423,12 @@
 "settings.section.visual" = "显示";
 "settings.language" = "语言";
 "settings.language.hint" = "在此设备上打开应用设置。";
+"settings.currency.title" = "货币";
+"settings.currency.automatic" = "自动";
+"settings.currency.automatic.footer" = "使用此设备所在地区的货币。";
+"settings.currency.choose" = "选择货币";
+"settings.currency.choose.footer" = "更改货币只会改变价格的显示方式，已保存的金额不会换算。";
+"settings.currency.hint" = "轻点以使用此货币。";
 "settings.backup.title" = "备份";
 "settings.appearance.title" = "外观";
 "settings.appearance.mode.header" = "模式";

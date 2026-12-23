@@ -423,6 +423,12 @@
 "settings.section.visual" = "表示";
 "settings.language" = "言語";
 "settings.language.hint" = "この端末のアプリ設定を開きます。";
+"settings.currency.title" = "通貨";
+"settings.currency.automatic" = "自動";
+"settings.currency.automatic.footer" = "この端末の地域の通貨を使います。";
+"settings.currency.choose" = "通貨を選択";
+"settings.currency.choose.footer" = "通貨を変更しても、価格の表示だけが変わります。保存済みの金額は換算されません。";
+"settings.currency.hint" = "タップしてこの通貨にします。";
 "settings.backup.title" = "バックアップ";
 "settings.appearance.title" = "外観";
 "settings.appearance.mode.header" = "モード";

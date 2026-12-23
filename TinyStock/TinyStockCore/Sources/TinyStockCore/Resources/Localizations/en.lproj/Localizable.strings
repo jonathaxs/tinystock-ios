@@ -423,6 +423,12 @@
 "settings.section.visual" = "Display";
 "settings.language" = "Language";
 "settings.language.hint" = "Opens the app settings on this device.";
+"settings.currency.title" = "Currency";
+"settings.currency.automatic" = "Automatic";
+"settings.currency.automatic.footer" = "Uses the currency of this device's region.";
+"settings.currency.choose" = "Choose a currency";
+"settings.currency.choose.footer" = "Changing the currency only changes how prices are shown. Saved amounts are not converted.";
+"settings.currency.hint" = "Tap to use this currency.";
 "settings.backup.title" = "Backups";
 "settings.appearance.title" = "Appearance";
 "settings.appearance.mode.header" = "Mode";

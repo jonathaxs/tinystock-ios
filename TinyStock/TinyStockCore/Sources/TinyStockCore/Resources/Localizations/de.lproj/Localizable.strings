@@ -423,6 +423,12 @@
 "settings.section.visual" = "Anzeige";
 "settings.language" = "Sprache";
 "settings.language.hint" = "Öffnet die App-Einstellungen auf diesem Gerät.";
+"settings.currency.title" = "Währung";
+"settings.currency.automatic" = "Automatisch";
+"settings.currency.automatic.footer" = "Verwendet die Währung der Region dieses Geräts.";
+"settings.currency.choose" = "Währung wählen";
+"settings.currency.choose.footer" = "Ein Wechsel der Währung ändert nur die Anzeige der Preise. Gespeicherte Beträge werden nicht umgerechnet.";
+"settings.currency.hint" = "Tippen, um diese Währung zu verwenden.";
 "settings.backup.title" = "Backups";
 "settings.appearance.title" = "Erscheinungsbild";
 "settings.appearance.mode.header" = "Modus";

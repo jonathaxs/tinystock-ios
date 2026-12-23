@@ -1,7 +1,7 @@
 // ⌘
 //  TinyStockCore/Formatting/CurrencyFormatter.swift
 //
-//  Propósito: Exibir e interpretar valores em dinheiro no padrão brasileiro (real).
+//  Propósito: Exibir e interpretar valores em dinheiro na moeda do app (região do aparelho ou Ajustes).
 //
 //  Created by Jonathas Motta (@jonathaxs) on 2026-08-08.
 // ⌘
@@ -16,8 +16,10 @@ import Foundation
 /// Mora no Core porque a mesma regra serve o app, os testes e o futuro alvo watchOS.
 public enum CurrencyFormatter {
 
-    /// Código ISO da moeda. O app trabalha só em real por enquanto.
-    public static let currencyCode = "BRL"
+    /// Código ISO da moeda em uso: a escolhida em Ajustes ou a da região.
+    public static func currencyCode(locale: Locale = .autoupdatingCurrent) -> String {
+        AppCurrency.resolvedCode(selected: CurrencyPreference.shared.selectedCode, locale: locale)
+    }
 
     // MARK: - Exibição
 
@@ -25,8 +27,13 @@ public enum CurrencyFormatter {
     ///
     /// A locale entra como parâmetro (e não fixa) por dois motivos: respeitar o
     /// idioma do aparelho na separação de milhar e permitir teste determinístico.
-    public static func string(from value: Decimal, locale: Locale = .autoupdatingCurrent) -> String {
-        value.formatted(.currency(code: currencyCode).locale(locale))
+    /// Sem `code`, usa a moeda do app.
+    public static func string(
+        from value: Decimal,
+        code: String? = nil,
+        locale: Locale = .autoupdatingCurrent
+    ) -> String {
+        value.formatted(.currency(code: code ?? currencyCode(locale: locale)).locale(locale))
     }
 
     /// Devolve o valor para preencher um campo de formulário, por exemplo "45,90".
@@ -34,12 +41,18 @@ public enum CurrencyFormatter {
     /// Diferente do `string(from:)`, aqui não entra símbolo de moeda nem separador de
     /// milhar, porque o campo precisa continuar legível e fácil de corrigir no teclado.
     /// Zero volta como texto vazio, assim o campo mostra o placeholder em vez de "0,00".
-    public static func editableText(from value: Decimal, locale: Locale = .autoupdatingCurrent) -> String {
+    /// Moeda sem centavos (iene, won) mostra o valor inteiro sem ",00"; centavos digitados aparecem.
+    public static func editableText(
+        from value: Decimal,
+        code: String? = nil,
+        locale: Locale = .autoupdatingCurrent
+    ) -> String {
         guard value != 0 else { return "" }
 
+        let digits = AppCurrency.fractionDigits(for: code ?? currencyCode(locale: locale))
         return value.formatted(
             .number
-                .precision(.fractionLength(2))
+                .precision(.fractionLength(min(digits, 2)...2))
                 .grouping(.never)
                 .locale(locale)
         )

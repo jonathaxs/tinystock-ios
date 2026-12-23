@@ -423,6 +423,12 @@
 "settings.section.visual" = "Visning";
 "settings.language" = "Språk";
 "settings.language.hint" = "Öppnar appens inställningar på den här enheten.";
+"settings.currency.title" = "Valuta";
+"settings.currency.automatic" = "Automatisk";
+"settings.currency.automatic.footer" = "Använder valutan för den här enhetens region.";
+"settings.currency.choose" = "Välj valuta";
+"settings.currency.choose.footer" = "När du byter valuta ändras bara hur priser visas. Sparade belopp räknas inte om.";
+"settings.currency.hint" = "Tryck för att använda den här valutan.";
 "settings.backup.title" = "Säkerhetskopior";
 "settings.appearance.title" = "Utseende";
 "settings.appearance.mode.header" = "Läge";

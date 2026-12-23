@@ -54,7 +54,7 @@ struct ReportMetricView: View {
     ReportMetricView(
         title: "Total vendido",
         value: "R$ 1.240,00",
-        symbolName: "brazilianrealsign",
+        symbolName: "banknote.fill",
         tint: .green
     )
     .padding()

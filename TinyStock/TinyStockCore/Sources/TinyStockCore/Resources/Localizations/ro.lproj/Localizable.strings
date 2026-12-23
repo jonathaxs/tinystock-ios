@@ -423,6 +423,12 @@
 "settings.section.visual" = "Afișaj";
 "settings.language" = "Limbă";
 "settings.language.hint" = "Deschide setările aplicației pe acest dispozitiv.";
+"settings.currency.title" = "Monedă";
+"settings.currency.automatic" = "Automată";
+"settings.currency.automatic.footer" = "Folosește moneda regiunii acestui dispozitiv.";
+"settings.currency.choose" = "Alege moneda";
+"settings.currency.choose.footer" = "Schimbarea monedei modifică doar modul de afișare a prețurilor. Sumele salvate nu sunt convertite.";
+"settings.currency.hint" = "Atinge pentru a folosi această monedă.";
 "settings.backup.title" = "Backupuri";
 "settings.appearance.title" = "Aspect";
 "settings.appearance.mode.header" = "Mod";

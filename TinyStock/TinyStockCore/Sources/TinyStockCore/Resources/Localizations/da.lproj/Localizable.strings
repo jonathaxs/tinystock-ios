@@ -423,6 +423,12 @@
 "settings.section.visual" = "Visning";
 "settings.language" = "Sprog";
 "settings.language.hint" = "Åbner appens indstillinger på denne enhed.";
+"settings.currency.title" = "Valuta";
+"settings.currency.automatic" = "Automatisk";
+"settings.currency.automatic.footer" = "Bruger valutaen for denne enheds område.";
+"settings.currency.choose" = "Vælg valuta";
+"settings.currency.choose.footer" = "Når du skifter valuta, ændres kun visningen af priser. Gemte beløb omregnes ikke.";
+"settings.currency.hint" = "Tryk for at bruge denne valuta.";
 "settings.backup.title" = "Sikkerhedskopier";
 "settings.appearance.title" = "Udseende";
 "settings.appearance.mode.header" = "Tilstand";

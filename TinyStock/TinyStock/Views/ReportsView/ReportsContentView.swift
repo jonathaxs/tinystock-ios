@@ -38,7 +38,7 @@ struct ReportsContentView: View {
                 ReportMetricView(
                     title: String(localized: "reports.metric.revenue", bundle: .tinyStockCore),
                     value: totals.revenue.currencyText,
-                    symbolName: "brazilianrealsign",
+                    symbolName: "banknote.fill",
                     tint: .green
                 )
                 ReportMetricView(

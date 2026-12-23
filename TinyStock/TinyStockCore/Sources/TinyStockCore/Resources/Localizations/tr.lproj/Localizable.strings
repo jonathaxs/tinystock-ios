@@ -423,6 +423,12 @@
 "settings.section.visual" = "Ekran";
 "settings.language" = "Dil";
 "settings.language.hint" = "Bu cihazdaki uygulama ayarlarını açar.";
+"settings.currency.title" = "Para birimi";
+"settings.currency.automatic" = "Otomatik";
+"settings.currency.automatic.footer" = "Bu cihazın bölgesindeki para birimini kullanır.";
+"settings.currency.choose" = "Para birimi seçin";
+"settings.currency.choose.footer" = "Para birimini değiştirmek yalnızca fiyatların gösterimini değiştirir. Kayıtlı tutarlar dönüştürülmez.";
+"settings.currency.hint" = "Bu para birimini kullanmak için dokunun.";
 "settings.backup.title" = "Yedeklemeler";
 "settings.appearance.title" = "Görünüm";
 "settings.appearance.mode.header" = "Mod";

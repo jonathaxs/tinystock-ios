@@ -423,6 +423,12 @@
 "settings.section.visual" = "Weergave";
 "settings.language" = "Taal";
 "settings.language.hint" = "Opent de app-instellingen op dit apparaat.";
+"settings.currency.title" = "Valuta";
+"settings.currency.automatic" = "Automatisch";
+"settings.currency.automatic.footer" = "Gebruikt de valuta van de regio van dit apparaat.";
+"settings.currency.choose" = "Kies een valuta";
+"settings.currency.choose.footer" = "Een andere valuta verandert alleen hoe prijzen worden getoond. Opgeslagen bedragen worden niet omgerekend.";
+"settings.currency.hint" = "Tik om deze valuta te gebruiken.";
 "settings.backup.title" = "Back-ups";
 "settings.appearance.title" = "Uiterlijk";
 "settings.appearance.mode.header" = "Modus";

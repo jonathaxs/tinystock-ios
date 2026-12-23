@@ -423,6 +423,12 @@
 "settings.section.visual" = "화면";
 "settings.language" = "언어";
 "settings.language.hint" = "이 기기의 앱 설정을 엽니다.";
+"settings.currency.title" = "통화";
+"settings.currency.automatic" = "자동";
+"settings.currency.automatic.footer" = "이 기기 지역의 통화를 사용합니다.";
+"settings.currency.choose" = "통화 선택";
+"settings.currency.choose.footer" = "통화를 변경하면 가격 표시만 바뀝니다. 저장된 금액은 환산되지 않습니다.";
+"settings.currency.hint" = "탭하여 이 통화를 적용합니다.";
 "settings.backup.title" = "백업";
 "settings.appearance.title" = "화면 스타일";
 "settings.appearance.mode.header" = "모드";

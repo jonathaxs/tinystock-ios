@@ -423,6 +423,12 @@
 "settings.section.visual" = "Wyświetlanie";
 "settings.language" = "Język";
 "settings.language.hint" = "Otwiera ustawienia aplikacji na tym urządzeniu.";
+"settings.currency.title" = "Waluta";
+"settings.currency.automatic" = "Automatyczna";
+"settings.currency.automatic.footer" = "Używa waluty regionu tego urządzenia.";
+"settings.currency.choose" = "Wybierz walutę";
+"settings.currency.choose.footer" = "Zmiana waluty zmienia tylko sposób wyświetlania cen. Zapisane kwoty nie są przeliczane.";
+"settings.currency.hint" = "Stuknij, aby użyć tej waluty.";
 "settings.backup.title" = "Kopie zapasowe";
 "settings.appearance.title" = "Wygląd";
 "settings.appearance.mode.header" = "Tryb";

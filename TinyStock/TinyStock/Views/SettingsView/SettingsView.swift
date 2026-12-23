@@ -16,7 +16,7 @@ import UIKit
 /// Páginas dos Ajustes, na ordem da lista. Cada uma tem o título, o ícone de vidro e a cor.
 enum SettingsPage: Hashable, CaseIterable, Identifiable {
     case stores
-    case notifications, calendar, backup
+    case notifications, calendar, backup, currency
     case colors, widgets
     case about, privacy
 
@@ -28,6 +28,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .notifications: return "notifications.title"
         case .calendar:      return "settings.calendar.title"
         case .backup:        return "settings.backup.title"
+        case .currency:      return "settings.currency.title"
         case .colors:        return "settings.appearance.title"
         case .widgets:       return "widgets.title"
         case .about:         return "settings.about.title"
@@ -41,6 +42,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .notifications: return "bell.badge"
         case .calendar:      return "calendar.badge.plus"
         case .backup:        return "externaldrive"
+        case .currency:      return "banknote"
         case .colors:        return "circle.lefthalf.filled"
         case .widgets:       return "square.on.square"
         case .about:         return "info.circle"
@@ -54,6 +56,7 @@ enum SettingsPage: Hashable, CaseIterable, Identifiable {
         case .notifications:   return .red
         case .calendar:        return .red
         case .backup, .about:  return .gray
+        case .currency:        return .green
         case .colors:          return .pink
         case .widgets:         return .indigo
         case .privacy:         return .blue
@@ -128,7 +131,7 @@ struct SettingsView: View {
             }
 
             Section(header: sectionHeader("settings.section.system")) {
-                ForEach([SettingsPage.notifications, .calendar, .backup]) { page in
+                ForEach([SettingsPage.notifications, .calendar, .backup, .currency]) { page in
                     row(page, wide: wide) { pageLabel(page) }
                 }
                 languageButton
@@ -242,6 +245,7 @@ struct SettingsPageView: View {
         case .notifications: NotificationSettingsView()
         case .calendar:      CalendarExportSettingsView()
         case .backup:        BackupSettingsView(storeID: storeID)
+        case .currency:      CurrencySettingsView()
         case .colors:        ColorSettingsView()
         case .widgets:       WidgetSettingsView()
         case .about:         AboutView()
