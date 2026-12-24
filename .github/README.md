@@ -12,7 +12,7 @@ Dá para ter mais de uma loja, cada uma com seus produtos, e as notificações a
 
 O app tem o ciclo operacional completo de uma pequena loja: cadastro de produtos com variações, controle de estoque auditável, pedidos de pronta entrega ou sob encomenda, prazos de produção e despacho no calendário e relatórios financeiros por período.
 
-**Em breve na App Store** para iPhone e iPad. A versão para Android já está disponível em [APK](https://jonathasmotta.com/downloads/TinyStock-1.0-beta.apk).
+**Em breve na App Store** para iPhone e iPad. A versão para Android já está disponível em [APK](https://jonathasmotta.com/downloads/TinyStock-1.0.apk).
 
 ## Funcionalidades - Versão 1.0
 
@@ -136,7 +136,7 @@ You can have more than one store, each with its own products, and notifications 
 
 The app covers the full operating cycle of a small store: a product catalog with variants, auditable stock control, ready-to-ship or made-to-order orders, production and shipping deadlines on the calendar and financial reports by period.
 
-**Coming soon to the App Store** for iPhone and iPad. The Android version is already available as an [APK](https://jonathasmotta.com/downloads/TinyStock-1.0-beta.apk).
+**Coming soon to the App Store** for iPhone and iPad. The Android version is already available as an [APK](https://jonathasmotta.com/downloads/TinyStock-1.0.apk).
 
 ## Features - Version 1.0
 
