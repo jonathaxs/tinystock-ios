@@ -1,0 +1,9 @@
+{
+  "id" : "c295facd-5b0a-4128-b150-43a17a9b1f2a",
+  "targets" : [
+    {
+      "id" : "004e1196-abf5-4c59-9d4b-d6ff871ebe49",
+      "name" : "TinyStock"
+    }
+  ]
+}
