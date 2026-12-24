@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Delete Product";
 "product.delete.confirm.title" = "Delete this product?";
 "product.error.emptyName" = "Enter a name for the product.";
 "product.error.duplicateName" = "A product with this name already exists in this store.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" and all its data will remain in the Bin for 30 days before being permanently deleted.";
 "stores.delete.confirm.title" = "Permanently delete store?";
 "stores.delete.confirm.message" = "\"%@\" and all its data will be permanently deleted:\n\nProducts: %@\nVariations: %@\nStock movements: %@\nOrders: %@\n\nEvents already saved in the iPhone Calendar will not be changed. This action cannot be undone.";
+"stores.eraseAll" = "Delete Everything";
+"stores.eraseAll.confirm.title" = "Delete everything?";
+"stores.eraseAll.confirm.message" = "All stores and their data will be permanently deleted, including archived stores and the Bin:\n\nProducts: %@\nVariations: %@\nStock movements: %@\nOrders: %@\n\nIf you use iCloud, they are also deleted from your other devices. To keep a copy, export a backup first. This action cannot be undone.";
 "settings.store.manage" = "Manage stores";
 
 

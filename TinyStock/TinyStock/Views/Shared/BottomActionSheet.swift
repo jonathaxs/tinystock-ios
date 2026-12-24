@@ -50,10 +50,12 @@ struct SheetActionButton: View {
     let title: String
     let systemImage: String
     var isSelected = false
+    /// Apagar e afins: o texto e o icone ficam vermelhos.
+    var isDestructive = false
     let action: () -> Void
 
     var body: some View {
-        Button(action: action) {
+        Button(role: isDestructive ? .destructive : nil, action: action) {
             HStack(spacing: 8) {
                 Label(title, systemImage: systemImage)
                     .font(.title3.weight(.semibold))
@@ -80,7 +82,7 @@ struct SheetActionButtonStyle: ButtonStyle {
         configuration.label
             .padding(.horizontal, 16)
             .padding(.vertical, 8)
-            .foregroundStyle(.tint)
+            .foregroundStyle(configuration.role == .destructive ? AnyShapeStyle(.red) : AnyShapeStyle(.tint))
             .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
             .opacity(configuration.isPressed || !isEnabled ? 0.5 : 1)
             .contentShape(.rect(cornerRadius: 16))

@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Product verwijderen";
 "product.delete.confirm.title" = "Dit product verwijderen?";
 "product.error.emptyName" = "Voer een naam in voor het product.";
 "product.error.duplicateName" = "Er bestaat al een product met deze naam in deze winkel.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" en alle bijbehorende gegevens blijven 30 dagen in de prullenmand staan voordat ze definitief worden verwijderd.";
 "stores.delete.confirm.title" = "Winkel definitief verwijderen?";
 "stores.delete.confirm.message" = "\"%@\" en alle bijbehorende gegevens worden definitief verwijderd:\n\nProducten: %@\nVarianten: %@\nVoorraadmutaties: %@\nBestellingen: %@\n\nActiviteiten die al in de iPhone-agenda zijn opgeslagen, worden niet gewijzigd. Deze actie kan niet ongedaan worden gemaakt.";
+"stores.eraseAll" = "Alles verwijderen";
+"stores.eraseAll.confirm.title" = "Alles verwijderen?";
+"stores.eraseAll.confirm.message" = "Alle winkels en hun gegevens worden definitief verwijderd, ook gearchiveerde winkels en winkels in de prullenmand:\n\nProducten: %@\nVarianten: %@\nVoorraadmutaties: %@\nBestellingen: %@\n\nAls je iCloud gebruikt, worden ze ook van je andere apparaten verwijderd. Exporteer eerst een back-up als je een kopie wilt bewaren. Deze actie kan niet ongedaan worden gemaakt.";
 "settings.store.manage" = "Winkels beheren";
 
 

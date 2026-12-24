@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Slet produkt";
 "product.delete.confirm.title" = "Slet dette produkt?";
 "product.error.emptyName" = "Indtast et navn til produktet.";
 "product.error.duplicateName" = "Der findes allerede et produkt med dette navn i denne butik.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" og alle tilhørende data bliver liggende i papirkurven i 30 dage, før de slettes permanent.";
 "stores.delete.confirm.title" = "Slet butik permanent?";
 "stores.delete.confirm.message" = "\"%@\" og alle tilhørende data bliver slettet permanent:\n\nProdukter: %@\nVarianter: %@\nLagerbevægelser: %@\nOrdrer: %@\n\nBegivenheder, der allerede er gemt i iPhone-kalenderen, bliver ikke ændret. Denne handling kan ikke fortrydes.";
+"stores.eraseAll" = "Slet alt";
+"stores.eraseAll.confirm.title" = "Slet alt?";
+"stores.eraseAll.confirm.message" = "Alle butikker og deres data bliver slettet permanent, også arkiverede butikker og dem i papirkurven:\n\nProdukter: %@\nVarianter: %@\nLagerbevægelser: %@\nOrdrer: %@\n\nHvis du bruger iCloud, bliver de også slettet fra dine andre enheder. Eksporter en sikkerhedskopi først, hvis du vil gemme en kopi. Denne handling kan ikke fortrydes.";
 "settings.store.manage" = "Administrer butikker";
 
 

@@ -6,7 +6,7 @@ import TinyStockCore
 
 struct ProductActionsSheet: View {
     enum Action {
-        case details, sale, stockEntry, newVariant, editVariant, edit
+        case details, sale, stockEntry, newVariant, editVariant, edit, delete
     }
 
     let product: Product
@@ -23,12 +23,14 @@ struct ProductActionsSheet: View {
             button(.editVariant, "product.variant.edit.title", "square.and.pencil")
             button(.edit, "product.form.title.edit", "pencil")
             button(.details, "products.details", "info.circle")
+            button(.delete, "product.delete", "trash", isDestructive: true)
         }
     }
 
-    private func button(_ action: Action, _ titleKey: String, _ systemImage: String) -> some View {
+    private func button(_ action: Action, _ titleKey: String, _ systemImage: String,
+                        isDestructive: Bool = false) -> some View {
         SheetActionButton(title: String(localized: String.LocalizationValue(titleKey), bundle: .tinyStockCore),
-                          systemImage: systemImage) { onSelect(action) }
+                          systemImage: systemImage, isDestructive: isDestructive) { onSelect(action) }
     }
 }
 

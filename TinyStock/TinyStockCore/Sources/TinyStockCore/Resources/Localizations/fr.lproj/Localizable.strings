@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Supprimer le produit";
 "product.delete.confirm.title" = "Supprimer ce produit ?";
 "product.error.emptyName" = "Entrez un nom pour le produit.";
 "product.error.duplicateName" = "Un produit portant ce nom existe déjà dans cette boutique.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" et toutes ses données resteront dans la Corbeille pendant 30 jours avant d'être supprimées définitivement.";
 "stores.delete.confirm.title" = "Supprimer définitivement la boutique ?";
 "stores.delete.confirm.message" = "\"%@\" et toutes ses données seront supprimées définitivement :\n\nProduits : %@\nVariantes : %@\nMouvements de stock : %@\nCommandes : %@\n\nLes événements déjà enregistrés dans le Calendrier de l'iPhone ne seront pas modifiés. Cette action est irréversible.";
+"stores.eraseAll" = "Tout supprimer";
+"stores.eraseAll.confirm.title" = "Tout supprimer ?";
+"stores.eraseAll.confirm.message" = "Toutes les boutiques et leurs données seront supprimées définitivement, y compris les boutiques archivées et celles de la Corbeille :\n\nProduits : %@\nVariantes : %@\nMouvements de stock : %@\nCommandes : %@\n\nSi vous utilisez iCloud, elles seront aussi supprimées de vos autres appareils. Pour garder une copie, exportez d'abord une sauvegarde. Cette action est irréversible.";
 "settings.store.manage" = "Gérer les boutiques";
 
 

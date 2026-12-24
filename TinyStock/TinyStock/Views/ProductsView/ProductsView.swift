@@ -12,6 +12,12 @@ struct ProductsView: View {
     @Query private var products: [Product]
     @Query private var variants: [ProductVariant]
     @State private var editMode: EditMode = .inactive
+    /// Tela que mostra os produtos: a ScrollView ou, no Editar, o List nativo. O List entra um passo antes do
+    /// Editar e sai um passo depois, para o menos e a alca de mover deslizarem em vez de a tela trocar de uma vez.
+    @State private var catalogLayer: CatalogLayer = .scroll
+    /// As duas telas montadas por um instante, a nova ainda invisivel, para ela rolar ate o mesmo ponto.
+    @State private var isSwappingLayer = false
+    @State private var layerTracker = CatalogLayerTracker()
     @State private var isPresentingForm = false
     @State private var editingProduct: Product?
     @State private var stockProduct: Product?
@@ -104,7 +110,13 @@ struct ProductsView: View {
         .sheet(item: $stockProduct) { StockEntryView(product: $0) }
         .sheet(item: $salesProduct) { SalesOrderFormView(storeID: $0.storeID, product: $0) }
         .sheet(item: $variantRequest) { NewProductVariantView(storeID: storeID, productID: $0.productID) }
-        .sheet(item: $detailProduct) { ProductDetailView(product: $0) }
+        // Confirmado nos detalhes: a folha fecha primeiro, para nao mostrar um produto que ja nao existe.
+        .sheet(item: $detailProduct, onDismiss: deleteProducts) { product in
+            ProductDetailView(product: product) {
+                pendingDeletion = [product]
+                detailProduct = nil
+            }
+        }
         .sheet(item: $variantEditProduct) { EditProductVariantView(product: $0) }
         .sheet(isPresented: $isPresentingModeSheet) { modeSheet }
         .sheet(item: $actionProduct, onDismiss: runPendingAction) { product in
@@ -141,15 +153,15 @@ struct ProductsView: View {
             isPresentingSale = false
             isPresentingModeSheet = false
             variantEdit = nil
-            editMode = .inactive
+            stopEditing()
             searchText = ""
         }
         .onChange(of: products.isEmpty) { _, empty in
-            if empty { editMode = .inactive }
+            if empty { stopEditing() }
         }
-        .onChange(of: catalogMode) { _, _ in editMode = .inactive }
+        .onChange(of: catalogMode) { _, _ in stopEditing() }
         // Editar (apagar e reordenar) so existe na lista.
-        .onChange(of: viewMode) { _, _ in editMode = .inactive }
+        .onChange(of: viewMode) { _, _ in stopEditing() }
     }
 
     // MARK: - Layout largo
@@ -234,8 +246,17 @@ struct ProductsView: View {
     /// nativos) usam o List.
     @ViewBuilder
     private func catalogContent(showsHome: Bool) -> some View {
-        if catalogMode == .products && !editMode.isEditing {
-            catalogScroll(showsHome: showsHome)
+        if catalogMode == .products {
+            ZStack {
+                if catalogLayer == .scroll || isSwappingLayer {
+                    catalogScroll(showsHome: showsHome)
+                        .opacity(catalogLayer == .scroll ? 1 : 0)
+                }
+                if catalogLayer == .list || isSwappingLayer {
+                    catalogList(showsHome: showsHome)
+                        .opacity(catalogLayer == .list ? 1 : 0)
+                }
+            }
         } else {
             catalogList(showsHome: showsHome)
         }
@@ -250,7 +271,7 @@ struct ProductsView: View {
                 }
                 if (!showsHome || !SystemSearch.isAvailable) && !products.isEmpty {
                     CatalogSearchField(text: $searchText)
-                        .padding(.bottom, 20)
+                        .padding(.bottom, showsHome ? 20 : 28)
                 }
                 if products.isEmpty {
                     emptyCatalog
@@ -258,6 +279,7 @@ struct ProductsView: View {
                     ContentUnavailableView.search(text: searchText)
                 } else {
                     catalogHeader
+                        .background { CatalogLayerProbe(layer: .scroll, tracker: layerTracker) }
                         .padding(.horizontal, 4)
                         .padding(.bottom, 29)
                     productCatalog
@@ -265,7 +287,7 @@ struct ProductsView: View {
             }
             .padding(.horizontal, 16)
             // Mesma altura do List (Editar e variacoes), para a troca entre os dois nao pular.
-            .padding(.top, 43)
+            .padding(.top, showsHome ? 43 : 39)
             .padding(.bottom, 12)
             // O modo muda pelo @AppStorage de outra tela (fora da transacao do botao), entao a animacao fica aqui.
             .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.82),
@@ -297,7 +319,10 @@ struct ProductsView: View {
             } else if filteredProducts.isEmpty {
                 Section { ContentUnavailableView.search(text: searchText) }
             } else {
-                Section { catalogHeader }
+                Section {
+                    catalogHeader
+                        .background { CatalogLayerProbe(layer: .list, tracker: layerTracker) }
+                }
                 if viewMode == .grid {
                     gridSections
                 } else if catalogMode == .variants {
@@ -306,9 +331,9 @@ struct ProductsView: View {
                     Section {
                         ForEach(filteredProducts) { product in
                             productRow(product)
-                                .deleteDisabled(!editMode.isEditing)
                         }
-                        // O menos nativo so aparece em Editar; a confirmacao usa os objetos da lista filtrada.
+                        // Apagar e mover ficam sempre ligados aqui (esta lista so existe no Editar): ligar junto com
+                        // o Editar faz o menos aparecer sem deslizar. A confirmacao usa os objetos da lista filtrada.
                         .onDelete(perform: requestDeletion)
                         .onMove(perform: moveAction)
                     }
@@ -316,6 +341,13 @@ struct ProductsView: View {
             }
         }
         .listSectionSpacing(.compact)
+        // Mesmas margens da ScrollView: as do sistema mudam com o aparelho e somem ao lado da coluna no layout largo.
+        .contentMargins(.leading, 16, for: .scrollContent)
+        // Com a barra vertical (Duo), a margem da direita passaria por baixo dela (o recuo vai por fora do List) e o
+        // topo do sistema e menor.
+        .contentMargins(.trailing, usesVerticalBar ? nil : 16, for: .scrollContent)
+        .contentMargins(.top, usesVerticalBar ? 35 : nil, for: .scrollContent)
+        .padding(.trailing, usesVerticalBar ? 16 : 0)
         .environment(\.editMode, $editMode)
         // O modo muda pelo @AppStorage de outra tela (fora da transacao do botao), entao a animacao da troca
         // lista/grade fica aqui.
@@ -359,9 +391,7 @@ struct ProductsView: View {
             if catalogMode == .products && viewMode == .list {
                 Button(editMode.isEditing
                        ? String(localized: "common.done", bundle: .tinyStockCore)
-                       : String(localized: "common.edit", bundle: .tinyStockCore)) {
-                    withAnimation { editMode = editMode.isEditing ? .inactive : .active }
-                }
+                       : String(localized: "common.edit", bundle: .tinyStockCore), action: toggleEditing)
                 .buttonStyle(.borderless)
                 .font(.body.weight(.semibold))
             }
@@ -474,20 +504,23 @@ struct ProductsView: View {
             .accessibilityHidden(true)
     }
 
-    @ViewBuilder
+    /// Uma linha so para os dois modos: no Editar os botoes somem e o toque na linha abre o editor. Duas linhas
+    /// diferentes apareceriam dobradas durante a animacao.
     private func productRow(_ product: Product) -> some View {
-        if editMode.isEditing {
-            Button { editingProduct = product } label: {
-                rowLabel(product)
-            }
-            .buttonStyle(.plain)
-            .accessibilityHint(String(localized: "products.edit.hint", bundle: .tinyStockCore))
-        } else {
+        let isEditing = editMode.isEditing
+        return HStack(spacing: 4) {
+            ProductRowView(product: product, quantity: quantity(of: product))
+                .contentShape(Rectangle())
+                .gesture(TapGesture().onEnded { editingProduct = product }, isEnabled: isEditing)
+                .accessibilityAddTraits(isEditing ? .isButton : [])
+                .accessibilityHint(isEditing ? String(localized: "products.edit.hint", bundle: .tinyStockCore) : "")
             // Botoes separados deixam claro o que cada toque faz; a linha em si nao reage.
-            HStack(spacing: 4) {
-                ProductRowView(product: product, quantity: quantity(of: product))
-                rowButton("info.circle", "products.details") { detailProduct = product }
-                rowButton("ellipsis.circle", "products.actions") { actionProduct = product }
+            if !isEditing {
+                Group {
+                    rowButton("info.circle", "products.details") { detailProduct = product }
+                    rowButton("ellipsis.circle", "products.actions") { actionProduct = product }
+                }
+                .transition(.opacity)
             }
         }
     }
@@ -502,12 +535,6 @@ struct ProductsView: View {
         }
         .buttonStyle(.borderless)
         .accessibilityLabel(String(localized: String.LocalizationValue(labelKey), bundle: .tinyStockCore))
-    }
-
-    private func rowLabel(_ product: Product) -> some View {
-        ProductRowView(product: product, quantity: quantity(of: product))
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .contentShape(Rectangle())
     }
 
     private func quantity(of product: Product) -> Decimal {
@@ -525,7 +552,50 @@ struct ProductsView: View {
         case .newVariant: variantRequest = NewVariantRequest(productID: product.id)
         case .editVariant: variantEditProduct = product
         case .edit: editingProduct = product
+        case .delete:
+            pendingDeletion = [product]
+            isConfirmingDelete = true
         }
+    }
+
+    private func toggleEditing() {
+        let animation: Animation = reduceMotion ? .easeInOut(duration: 0.2) : .default
+        if editMode.isEditing {
+            withAnimation(animation) { editMode = .inactive } completion: {
+                // Um toque rapido em Editar pode ter reaberto a edicao durante a animacao.
+                if !editMode.isEditing { showCatalogLayer(.scroll) { } }
+            }
+        } else {
+            showCatalogLayer(.list) {
+                withAnimation(animation) { editMode = .active }
+            }
+        }
+    }
+
+    /// Monta a outra tela invisivel, alinha a rolagem e so entao troca as duas.
+    private func showCatalogLayer(_ layer: CatalogLayer, then action: @escaping () -> Void) {
+        guard !isSwappingLayer else { return }
+        guard catalogLayer != layer else { return action() }
+        isSwappingLayer = true
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(50))
+            // O modo do catalogo pode ter mudado nesse meio tempo.
+            guard isSwappingLayer else { return }
+            layerTracker.align(layer)
+            catalogLayer = layer
+            isSwappingLayer = false
+            // O List so liga o menos e a alca se o Editar mudar depois de ele estar na tela.
+            try? await Task.sleep(for: .milliseconds(50))
+            guard catalogLayer == layer else { return }
+            action()
+        }
+    }
+
+    /// Saida sem animacao, quando o catalogo muda por outro motivo.
+    private func stopEditing() {
+        editMode = .inactive
+        catalogLayer = .scroll
+        isSwappingLayer = false
     }
 
     private func requestDeletion(at offsets: IndexSet) {
@@ -535,7 +605,7 @@ struct ProductsView: View {
 
     /// A ordem manual so vale para o catalogo completo, em modo de edicao e sem busca ativa.
     private var moveAction: ((IndexSet, Int) -> Void)? {
-        guard editMode.isEditing, searchText.isEmpty else { return nil }
+        guard searchText.isEmpty else { return nil }
         return { source, destination in moveProducts(from: source, to: destination) }
     }
 
@@ -555,14 +625,17 @@ struct ProductsView: View {
     }
 
     private func deleteProducts() {
+        guard !pendingDeletion.isEmpty else { return }
         // Preserva pendencias anteriores caso a gravacao deste lote falhe.
         do { try modelContext.save() } catch {
             errorMessage = error.localizedDescription
             return
         }
         do {
-            for product in pendingDeletion { try ProductService.delete(product, in: modelContext) }
-            try modelContext.save()
+            try withAnimation {
+                for product in pendingDeletion { try ProductService.delete(product, in: modelContext) }
+                try modelContext.save()
+            }
             pendingDeletion = []
         } catch {
             modelContext.rollback()
@@ -570,6 +643,68 @@ struct ProductsView: View {
             errorMessage = (error as? ProductError)?.localizedMessage ?? error.localizedDescription
         }
     }
+}
+
+// MARK: - Troca entre a ScrollView e o List
+
+private enum CatalogLayer {
+    case scroll, list
+}
+
+/// Guarda onde o cabecalho do catalogo esta em cada tela, para a nova abrir no mesmo ponto da rolagem. O List so
+/// aceita rolar ate uma linha no topo, no meio ou no fim, entao o ajuste fino e feito na UIScrollView.
+@MainActor
+private final class CatalogLayerTracker {
+    private var headers: [CatalogLayer: WeakView] = [:]
+
+    func register(_ header: UIView, for layer: CatalogLayer) {
+        headers[layer] = WeakView(view: header)
+    }
+
+    func align(_ layer: CatalogLayer) {
+        let previous: CatalogLayer = layer == .list ? .scroll : .list
+        guard let source = headers[previous]?.view, let sourceScroll = source.enclosingScrollView,
+              let target = headers[layer]?.view, let targetScroll = target.enclosingScrollView else { return }
+        // No topo as duas ja estao na mesma altura.
+        let scrolled = sourceScroll.contentOffset.y + sourceScroll.adjustedContentInset.top
+        guard scrolled > 1 else { return }
+        targetScroll.contentOffset.y = scrolled - targetScroll.adjustedContentInset.top
+        targetScroll.layoutIfNeeded()
+        targetScroll.contentOffset.y += target.windowY - source.windowY
+    }
+
+    private struct WeakView {
+        weak var view: UIView?
+    }
+}
+
+/// Fica atras do cabecalho so para o `CatalogLayerTracker` achar a posicao e a rolagem dele.
+private struct CatalogLayerProbe: UIViewRepresentable {
+    let layer: CatalogLayer
+    let tracker: CatalogLayerTracker
+
+    func makeUIView(context: Context) -> UIView {
+        let view = UIView()
+        view.isUserInteractionEnabled = false
+        view.isAccessibilityElement = false
+        tracker.register(view, for: layer)
+        return view
+    }
+
+    func updateUIView(_ view: UIView, context: Context) { }
+}
+
+private extension UIView {
+    var enclosingScrollView: UIScrollView? {
+        var view = superview
+        while let current = view {
+            if let scroll = current as? UIScrollView { return scroll }
+            view = current.superview
+        }
+        return nil
+    }
+
+    var windowY: CGFloat { convert(bounds, to: nil).minY }
 }
 
 private extension View {

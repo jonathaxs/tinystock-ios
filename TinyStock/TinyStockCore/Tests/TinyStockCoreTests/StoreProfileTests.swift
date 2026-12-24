@@ -440,6 +440,65 @@ struct StoreProfileTests {
         #expect(try context.fetchCount(FetchDescriptor<SaleItem>()) == 0)
     }
 
+    @Test func apagarTudoDeixaSoALojaInicialVazia() throws {
+        let context = try TestDatabase.makeCleanContext()
+        let initial = StoreProfile(id: StoreScope.primaryStoreID, name: "Loja da Ana", imageData: Data([1]),
+                                   isArchived: true, archivedAt: .now, sortOrder: 3)
+        let active = StoreProfile(name: "Ativa")
+        let trashed = StoreProfile(name: "Lixeira", isArchived: true, trashedAt: .now)
+        for store in [initial, active, trashed] {
+            context.insert(store)
+            let product = Product(storeID: store.id, name: "Produto")
+            let variant = ProductVariant(storeID: store.id, productID: product.id, name: "Padrao", quantity: 1)
+            let order = SalesOrder(storeID: store.id)
+            let item = SalesOrderItem(storeID: store.id, productID: product.id, variantID: variant.id,
+                                      productName: product.name, variantName: variant.name, quantity: 1)
+            context.insert(product)
+            context.insert(variant)
+            context.insert(StockMovement(storeID: store.id, productID: product.id, variantID: variant.id,
+                                         kind: .initialStock, quantityDelta: 1, balanceAfter: 1))
+            context.insert(order)
+            context.insert(item)
+            item.order = order
+        }
+        let sale = Sale(storeID: active.id)
+        context.insert(sale)
+        try context.save()
+
+        #expect(try StoreProfileService.eraseAllSummary(in: context) == StoreDeletionSummary(
+            productCount: 3, variantCount: 3, stockMovementCount: 3, orderCount: 4
+        ))
+
+        let date = Date(timeIntervalSince1970: 1_800_000_000)
+        let remaining = try StoreProfileService.eraseAllData(date: date, in: context)
+        try context.save()
+
+        // O mesmo registro continua, para o iCloud nao ver duas lojas iniciais.
+        #expect(remaining === initial)
+        #expect(try context.fetch(FetchDescriptor<StoreProfile>()).map(\.id) == [StoreScope.primaryStoreID])
+        #expect(remaining.isActive)
+        #expect(remaining.name == StoreProfileService.localizedDefaultName)
+        #expect(remaining.imageData == nil)
+        #expect(remaining.archivedAt == nil)
+        #expect(remaining.sortOrder == 0)
+        #expect(remaining.createdAt == date)
+        #expect(remaining.updatedAt == date)
+        #expect(try StoreProfileService.eraseAllSummary(in: context) == StoreDeletionSummary(
+            productCount: 0, variantCount: 0, stockMovementCount: 0, orderCount: 0
+        ))
+        #expect(try context.fetchCount(FetchDescriptor<SalesOrderItem>()) == 0)
+    }
+
+    @Test func apagarTudoSemLojasCriaALojaInicial() throws {
+        let context = try TestDatabase.makeCleanContext()
+
+        let store = try StoreProfileService.eraseAllData(in: context)
+        try context.save()
+
+        #expect(store.id == StoreScope.primaryStoreID)
+        #expect(try context.fetchCount(FetchDescriptor<StoreProfile>()) == 1)
+    }
+
     @Test func ultimaLojaAtivaNaoPodeIrParaLixeira() throws {
         let context = try TestDatabase.makeCleanContext()
         let store = try StoreProfileService.create(name: "Loja principal", in: context)

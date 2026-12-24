@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Șterge produsul";
 "product.delete.confirm.title" = "Ștergi acest produs?";
 "product.error.emptyName" = "Introdu un nume pentru produs.";
 "product.error.duplicateName" = "Există deja un produs cu acest nume în acest magazin.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" și toate datele sale vor rămâne în Coșul de gunoi timp de 30 de zile înainte de a fi șterse definitiv.";
 "stores.delete.confirm.title" = "Ștergi definitiv magazinul?";
 "stores.delete.confirm.message" = "\"%@\" și toate datele sale vor fi șterse definitiv:\n\nProduse: %@\nVariante: %@\nMișcări de stoc: %@\nComenzi: %@\n\nEvenimentele salvate deja în Calendarul iPhone nu vor fi modificate. Această acțiune nu poate fi anulată.";
+"stores.eraseAll" = "Șterge tot";
+"stores.eraseAll.confirm.title" = "Ștergi tot?";
+"stores.eraseAll.confirm.message" = "Toate magazinele și datele lor vor fi șterse definitiv, inclusiv cele arhivate și cele din Coșul de gunoi:\n\nProduse: %@\nVariante: %@\nMișcări de stoc: %@\nComenzi: %@\n\nDacă folosești iCloud, vor fi șterse și de pe celelalte dispozitive ale tale. Pentru a păstra o copie, exportă mai întâi un backup. Această acțiune nu poate fi anulată.";
 "settings.store.manage" = "Gestionează magazinele";
 
 

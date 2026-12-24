@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "删除商品";
 "product.delete.confirm.title" = "删除此商品？";
 "product.error.emptyName" = "请输入商品名称。";
 "product.error.duplicateName" = "此店铺中已存在同名商品。";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "“%@”及其所有数据将在回收站中保留 30 天，之后将被永久删除。";
 "stores.delete.confirm.title" = "永久删除店铺？";
 "stores.delete.confirm.message" = "“%@”及其所有数据将被永久删除：\n\n商品：%@\n规格：%@\n库存变动：%@\n订单：%@\n\n已保存在 iPhone 日历中的日程不会受到影响。此操作无法撤销。";
+"stores.eraseAll" = "全部删除";
+"stores.eraseAll.confirm.title" = "全部删除？";
+"stores.eraseAll.confirm.message" = "所有店铺及其数据将被永久删除，包括已归档和回收站中的店铺：\n\n商品：%@\n规格：%@\n库存变动：%@\n订单：%@\n\n如果您使用 iCloud，其他设备上的数据也会被删除。如需保留副本，请先导出备份。此操作无法撤销。";
 "settings.store.manage" = "管理店铺";
 
 

@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Eliminar producto";
 "product.delete.confirm.title" = "¿Eliminar este producto?";
 "product.error.emptyName" = "Ingresa un nombre para el producto.";
 "product.error.duplicateName" = "Ya existe un producto con este nombre en esta tienda.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" y todos sus datos permanecerán en la Papelera durante 30 días antes de eliminarse permanentemente.";
 "stores.delete.confirm.title" = "¿Eliminar tienda permanentemente?";
 "stores.delete.confirm.message" = "\"%@\" y todos sus datos se eliminarán permanentemente:\n\nProductos: %@\nVariantes: %@\nMovimientos de inventario: %@\nPedidos: %@\n\nLos eventos ya guardados en el Calendario del iPhone no cambiarán. Esta acción no se puede deshacer.";
+"stores.eraseAll" = "Eliminar todo";
+"stores.eraseAll.confirm.title" = "¿Eliminar todo?";
+"stores.eraseAll.confirm.message" = "Todas las tiendas y sus datos se eliminarán permanentemente, incluidas las archivadas y las de la Papelera:\n\nProductos: %@\nVariantes: %@\nMovimientos de inventario: %@\nPedidos: %@\n\nSi usas iCloud, también se eliminarán de tus otros dispositivos. Para guardar una copia, exporta antes un respaldo. Esta acción no se puede deshacer.";
 "settings.store.manage" = "Administrar tiendas";
 
 

@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Apagar produto";
 "product.delete.confirm.title" = "Apagar este produto?";
 "product.error.emptyName" = "Introduza um nome para o produto.";
 "product.error.duplicateName" = "Já existe um produto com este nome nesta loja.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" e todos os respetivos dados ficam no Lixo durante 30 dias antes de serem apagados permanentemente.";
 "stores.delete.confirm.title" = "Apagar loja permanentemente?";
 "stores.delete.confirm.message" = "\"%@\" e todos os respetivos dados serão apagados permanentemente:\n\nProdutos: %@\nVariações: %@\nMovimentos de stock: %@\nEncomendas: %@\n\nOs eventos já guardados no Calendário do iPhone não serão alterados. Esta ação não pode ser anulada.";
+"stores.eraseAll" = "Apagar tudo";
+"stores.eraseAll.confirm.title" = "Apagar tudo?";
+"stores.eraseAll.confirm.message" = "Todas as lojas e os respetivos dados serão apagados permanentemente, incluindo as arquivadas e as que estão no Lixo:\n\nProdutos: %@\nVariações: %@\nMovimentos de stock: %@\nEncomendas: %@\n\nSe utiliza o iCloud, também serão apagados dos seus outros dispositivos. Para guardar uma cópia, exporte primeiro uma cópia de segurança. Esta ação não pode ser anulada.";
 "settings.store.manage" = "Gerir lojas";
 
 

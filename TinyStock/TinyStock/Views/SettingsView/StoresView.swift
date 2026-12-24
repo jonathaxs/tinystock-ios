@@ -14,10 +14,12 @@ struct StoresView: View {
 
     @Environment(\.modelContext) private var modelContext
     @Environment(StoreSession.self) private var storeSession
+    @AppStorage(WelcomeStorage.didCompleteKey) private var didCompleteWelcome = true
     @Query private var stores: [StoreProfile]
 
     @State private var formRoute: StoreFormRoute?
     @State private var trashRequest: StoreTrashRequest?
+    @State private var eraseRequest: StoreDeletionSummary?
     @State private var errorMessage: String?
 
     private var activeStores: [StoreProfile] {
@@ -78,6 +80,35 @@ struct StoresView: View {
                         bundle: .tinyStockCore
                     ),
                     request.storeName
+                )
+            )
+        }
+        .alert(
+            String(localized: "stores.eraseAll.confirm.title", bundle: .tinyStockCore),
+            isPresented: Binding(
+                get: { eraseRequest != nil },
+                set: { if !$0 { eraseRequest = nil } }
+            ),
+            presenting: eraseRequest
+        ) { _ in
+            Button(
+                String(localized: "stores.eraseAll", bundle: .tinyStockCore),
+                role: .destructive,
+                action: eraseAll
+            )
+            Button(String(localized: "common.cancel", bundle: .tinyStockCore), role: .cancel) {}
+        } message: { summary in
+            Text(
+                String(
+                    format: String(
+                        localized: "stores.eraseAll.confirm.message",
+                        bundle: .tinyStockCore
+                    ),
+                    locale: .autoupdatingCurrent,
+                    summary.productCount.formatted(),
+                    summary.variantCount.formatted(),
+                    summary.stockMovementCount.formatted(),
+                    summary.orderCount.formatted()
                 )
             )
         }
@@ -159,15 +190,24 @@ struct StoresView: View {
                 }
                 .disabled(activeStores.count == 1)
 
-                Button(role: .destructive) {
-                    trashRequest = StoreTrashRequest(store: store)
-                } label: {
-                    Label(
-                        String(localized: "stores.moveToTrash", bundle: .tinyStockCore),
-                        systemImage: "trash"
-                    )
+                // A unica loja ativa nao vai para a lixeira; no lugar entra apagar tudo e recomecar.
+                if activeStores.count == 1 {
+                    Button(role: .destructive, action: requestEraseAll) {
+                        Label(
+                            String(localized: "stores.eraseAll", bundle: .tinyStockCore),
+                            systemImage: "trash"
+                        )
+                    }
+                } else {
+                    Button(role: .destructive) {
+                        trashRequest = StoreTrashRequest(store: store)
+                    } label: {
+                        Label(
+                            String(localized: "stores.moveToTrash", bundle: .tinyStockCore),
+                            systemImage: "trash"
+                        )
+                    }
                 }
-                .disabled(activeStores.count == 1)
             } label: {
                 Image(systemName: "ellipsis.circle")
                     .font(.title3)
@@ -245,6 +285,29 @@ struct StoresView: View {
         } catch {
             modelContext.rollback()
             errorMessage = error.localizedDescription
+        }
+    }
+
+    private func requestEraseAll() {
+        do {
+            eraseRequest = try StoreProfileService.eraseAllSummary(in: modelContext)
+        } catch {
+            errorMessage = error.localizedDescription
+        }
+    }
+
+    /// Apaga os dados de todas as lojas e volta para as boas-vindas, como na primeira abertura.
+    private func eraseAll() {
+        do {
+            // Preserva pendencias anteriores caso a gravacao falhe.
+            try modelContext.save()
+            let store = try StoreProfileService.eraseAllData(in: modelContext)
+            try modelContext.save()
+            try storeSession.select(store)
+            didCompleteWelcome = false
+        } catch {
+            modelContext.rollback()
+            errorMessage = (error as? StoreProfileError)?.localizedMessage ?? error.localizedDescription
         }
     }
 

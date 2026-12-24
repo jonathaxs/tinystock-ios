@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Elimina prodotto";
 "product.delete.confirm.title" = "Eliminare questo prodotto?";
 "product.error.emptyName" = "Inserisci un nome per il prodotto.";
 "product.error.duplicateName" = "Esiste già un prodotto con questo nome in questo negozio.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" e tutti i suoi dati rimarranno nel Cestino per 30 giorni prima di essere eliminati definitivamente.";
 "stores.delete.confirm.title" = "Eliminare definitivamente il negozio?";
 "stores.delete.confirm.message" = "\"%@\" e tutti i suoi dati saranno eliminati definitivamente:\n\nProdotti: %@\nVarianti: %@\nMovimenti di magazzino: %@\nOrdini: %@\n\nGli eventi già salvati nel Calendario dell'iPhone non saranno modificati. Questa azione non può essere annullata.";
+"stores.eraseAll" = "Elimina tutto";
+"stores.eraseAll.confirm.title" = "Eliminare tutto?";
+"stores.eraseAll.confirm.message" = "Tutti i negozi e i relativi dati saranno eliminati definitivamente, compresi quelli archiviati e nel Cestino:\n\nProdotti: %@\nVarianti: %@\nMovimenti di magazzino: %@\nOrdini: %@\n\nSe usi iCloud, saranno eliminati anche dagli altri tuoi dispositivi. Per conservarne una copia, esporta prima un backup. Questa azione non può essere annullata.";
 "settings.store.manage" = "Gestisci negozi";
 
 

@@ -8,13 +8,17 @@ import TinyStockCore
 struct ProductDetailView: View {
     @Environment(\.dismiss) private var dismiss
     let product: Product
+    /// Chamado depois da confirmacao; quem abriu a tela fecha a folha e apaga o produto.
+    let onDelete: () -> Void
     @Query private var variants: [ProductVariant]
     @State private var editingVariant: ProductVariant?
     @State private var editFocus: ProductFormView.PriceField?
     @State private var isEditingProduct = false
+    @State private var isConfirmingDelete = false
 
-    init(product: Product) {
+    init(product: Product, onDelete: @escaping () -> Void) {
         self.product = product
+        self.onDelete = onDelete
         let productID = product.id
         let storeID = product.storeID
         _variants = Query(filter: #Predicate<ProductVariant> {
@@ -100,6 +104,12 @@ struct ProductDetailView: View {
                 } footer: {
                     Text(String(localized: "product.details.potentialFooter", bundle: .tinyStockCore))
                 }
+                Section {
+                    Button(role: .destructive) { isConfirmingDelete = true } label: {
+                        Text(String(localized: "product.delete", bundle: .tinyStockCore))
+                            .frame(maxWidth: .infinity)
+                    }
+                }
             }
             .navigationTitle(String(localized: "product.details.title", bundle: .tinyStockCore))
             .navigationBarTitleDisplayMode(.inline)
@@ -107,6 +117,14 @@ struct ProductDetailView: View {
                 ToolbarItem(placement: .cancellationAction) {
                     SheetCloseButton { dismiss() }
                 }
+            }
+            .alert(String(localized: "product.delete.confirm.title", bundle: .tinyStockCore),
+                   isPresented: $isConfirmingDelete) {
+                Button(String(localized: "common.cancel", bundle: .tinyStockCore), role: .cancel) { }
+                Button(String(localized: "common.delete", bundle: .tinyStockCore), role: .destructive, action: onDelete)
+            } message: {
+                Text(product.name + "\n\n"
+                     + String(localized: "products.delete.stock.message", bundle: .tinyStockCore))
             }
             .sheet(item: $editingVariant) { EditProductVariantView(product: product, variantID: $0.id) }
             .sheet(isPresented: $isEditingProduct) { ProductFormView(storeID: product.storeID, product: product) }
@@ -143,6 +161,6 @@ struct ProductDetailView: View {
 }
 
 #Preview {
-    ProductDetailView(product: Product(name: "Bolsa", costPrice: 20, salePrice: 60))
+    ProductDetailView(product: Product(name: "Bolsa", costPrice: 20, salePrice: 60)) { }
         .modelContainer(for: [Product.self, ProductVariant.self, StockMovement.self], inMemory: true)
 }

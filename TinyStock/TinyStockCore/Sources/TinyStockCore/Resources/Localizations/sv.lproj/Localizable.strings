@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Radera produkt";
 "product.delete.confirm.title" = "Radera den här produkten?";
 "product.error.emptyName" = "Ange ett namn för produkten.";
 "product.error.duplicateName" = "Det finns redan en produkt med det här namnet i den här butiken.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" och all tillhörande data ligger kvar i papperskorgen i 30 dagar innan den raderas permanent.";
 "stores.delete.confirm.title" = "Radera butiken permanent?";
 "stores.delete.confirm.message" = "\"%@\" och all tillhörande data raderas permanent:\n\nProdukter: %@\nVarianter: %@\nLagerrörelser: %@\nBeställningar: %@\n\nHändelser som redan sparats i Kalender på iPhone ändras inte. Åtgärden kan inte ångras.";
+"stores.eraseAll" = "Radera allt";
+"stores.eraseAll.confirm.title" = "Radera allt?";
+"stores.eraseAll.confirm.message" = "Alla butiker och deras data raderas permanent, även arkiverade butiker och de i papperskorgen:\n\nProdukter: %@\nVarianter: %@\nLagerrörelser: %@\nBeställningar: %@\n\nOm du använder iCloud raderas de även från dina andra enheter. Exportera en säkerhetskopia först om du vill behålla en kopia. Åtgärden kan inte ångras.";
 "settings.store.manage" = "Hantera butiker";
 
 

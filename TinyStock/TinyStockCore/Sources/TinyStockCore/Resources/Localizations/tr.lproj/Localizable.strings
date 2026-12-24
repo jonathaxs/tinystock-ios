@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Ürünü sil";
 "product.delete.confirm.title" = "Bu ürün silinsin mi?";
 "product.error.emptyName" = "Ürün için bir ad girin.";
 "product.error.duplicateName" = "Bu mağazada bu adda bir ürün zaten var.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" ve tüm verileri kalıcı olarak silinmeden önce 30 gün boyunca Çöp Kutusunda kalacak.";
 "stores.delete.confirm.title" = "Mağaza kalıcı olarak silinsin mi?";
 "stores.delete.confirm.message" = "\"%@\" ve tüm verileri kalıcı olarak silinecek:\n\nÜrünler: %@\nVaryantlar: %@\nStok hareketleri: %@\nSiparişler: %@\n\niPhone Takvimi'ne kaydedilmiş etkinlikler değiştirilmeyecek. Bu işlem geri alınamaz.";
+"stores.eraseAll" = "Her şeyi sil";
+"stores.eraseAll.confirm.title" = "Her şey silinsin mi?";
+"stores.eraseAll.confirm.message" = "Arşivlenenler ve Çöp Kutusundakiler dahil tüm mağazalar ve verileri kalıcı olarak silinecek:\n\nÜrünler: %@\nVaryantlar: %@\nStok hareketleri: %@\nSiparişler: %@\n\niCloud kullanıyorsan diğer cihazlarından da silinir. Bir kopya saklamak için önce yedeği dışa aktar. Bu işlem geri alınamaz.";
 "settings.store.manage" = "Mağazaları yönet";
 
 

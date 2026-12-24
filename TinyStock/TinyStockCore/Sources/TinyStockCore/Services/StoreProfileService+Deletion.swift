@@ -160,6 +160,56 @@ public extension StoreProfileService {
         return remainingActiveStores.first
     }
 
+    /// Soma os dados de todas as lojas (ativas, arquivadas e na lixeira) para a confirmacao de Apagar tudo.
+    @MainActor
+    static func eraseAllSummary(in context: ModelContext) throws -> StoreDeletionSummary {
+        StoreDeletionSummary(
+            productCount: try context.fetchCount(FetchDescriptor<Product>()),
+            variantCount: try context.fetchCount(FetchDescriptor<ProductVariant>()),
+            stockMovementCount: try context.fetchCount(FetchDescriptor<StockMovement>()),
+            orderCount: try context.fetchCount(FetchDescriptor<SalesOrder>())
+                + context.fetchCount(FetchDescriptor<Sale>())
+        )
+    }
+
+    /// Apaga os dados de todas as lojas e deixa so a loja inicial, vazia, como na primeira abertura.
+    /// O registro da loja inicial e reaproveitado: um registro novo com a mesma identidade viraria copia nos
+    /// outros aparelhos do iCloud. O chamador salva ou desfaz o contexto ao terminar.
+    @MainActor
+    @discardableResult
+    static func eraseAllData(
+        date: Date = Date(),
+        in context: ModelContext
+    ) throws -> StoreProfile {
+        for item in try context.fetch(FetchDescriptor<SalesOrderItem>()) { context.delete(item) }
+        for order in try context.fetch(FetchDescriptor<SalesOrder>()) { context.delete(order) }
+        for item in try context.fetch(FetchDescriptor<SaleItem>()) { context.delete(item) }
+        for sale in try context.fetch(FetchDescriptor<Sale>()) { context.delete(sale) }
+        for movement in try context.fetch(FetchDescriptor<StockMovement>()) { context.delete(movement) }
+        for variant in try context.fetch(FetchDescriptor<ProductVariant>()) { context.delete(variant) }
+        for product in try context.fetch(FetchDescriptor<Product>()) { context.delete(product) }
+
+        let stores = try context.fetch(
+            FetchDescriptor<StoreProfile>(sortBy: [SortDescriptor(\StoreProfile.createdAt)])
+        )
+        guard let initial = stores.first(where: { $0.id == StoreScope.primaryStoreID }) ?? stores.first else {
+            return try ensureDefaultStore(in: context)
+        }
+        for store in stores where store !== initial { context.delete(store) }
+
+        initial.id = StoreScope.primaryStoreID
+        initial.name = localizedDefaultName
+        initial.imageData = nil
+        initial.isArchived = false
+        initial.archivedAt = nil
+        initial.trashedAt = nil
+        initial.wasArchivedBeforeTrash = false
+        initial.sortOrder = 0
+        initial.createdAt = date
+        initial.updatedAt = date
+        return initial
+    }
+
     @MainActor
     private static func validateDeletion(
         of store: StoreProfile,

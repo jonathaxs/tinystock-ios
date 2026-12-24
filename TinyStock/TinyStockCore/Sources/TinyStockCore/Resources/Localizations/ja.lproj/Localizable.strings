@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "商品を削除";
 "product.delete.confirm.title" = "この商品を削除しますか？";
 "product.error.emptyName" = "商品名を入力してください。";
 "product.error.duplicateName" = "このショップには同じ名前の商品がすでにあります。";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "「%@」とすべてのデータは30日間ゴミ箱に保管された後、完全に削除されます。";
 "stores.delete.confirm.title" = "ショップを完全に削除しますか？";
 "stores.delete.confirm.message" = "「%@」とすべてのデータが完全に削除されます：\n\n商品：%@\nバリエーション：%@\n在庫変動：%@\n注文：%@\n\niPhoneのカレンダーに保存済みの予定は変更されません。この操作は取り消せません。";
+"stores.eraseAll" = "すべて削除";
+"stores.eraseAll.confirm.title" = "すべて削除しますか？";
+"stores.eraseAll.confirm.message" = "アーカイブ済みやゴミ箱内のショップも含め、すべてのショップとデータが完全に削除されます：\n\n商品：%@\nバリエーション：%@\n在庫変動：%@\n注文：%@\n\niCloudを使用している場合は、ほかのデバイスからも削除されます。データを残したい場合は、先にバックアップを書き出してください。この操作は取り消せません。";
 "settings.store.manage" = "ショップを管理";
 
 

@@ -220,6 +220,8 @@ private struct ProductActionsPopover: View {
                     row(.edit, "product.form.title.edit", "pencil")
                     Divider().padding(.leading, 52)
                     row(.details, "products.details", "info.circle")
+                    Divider().padding(.leading, 52)
+                    row(.delete, "product.delete", "trash", isDestructive: true)
                 }
                 .background(Color(.secondarySystemGroupedBackground),
                             in: RoundedRectangle(cornerRadius: 16, style: .continuous))
@@ -234,16 +236,17 @@ private struct ProductActionsPopover: View {
         .background(Color(.systemGroupedBackground))
     }
 
-    private func row(_ action: ProductActionsSheet.Action, _ titleKey: String, _ systemImage: String) -> some View {
-        Button { onPick(action) } label: {
+    private func row(_ action: ProductActionsSheet.Action, _ titleKey: String, _ systemImage: String,
+                     isDestructive: Bool = false) -> some View {
+        Button(role: isDestructive ? .destructive : nil) { onPick(action) } label: {
             HStack(spacing: 12) {
                 Image(systemName: systemImage)
                     .font(.title3)
-                    .foregroundStyle(accentColor)
+                    .foregroundStyle(isDestructive ? .red : accentColor)
                     .frame(width: 28)
                     .accessibilityHidden(true)
                 Text(String(localized: String.LocalizationValue(titleKey), bundle: .tinyStockCore))
-                    .foregroundStyle(Color.primary)
+                    .foregroundStyle(isDestructive ? .red : Color.primary)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 12)

@@ -57,6 +57,7 @@
 
 
 /* MARK: - Product detail */
+"product.delete" = "Produkt löschen";
 "product.delete.confirm.title" = "Dieses Produkt löschen?";
 "product.error.emptyName" = "Gib einen Namen für das Produkt ein.";
 "product.error.duplicateName" = "Ein Produkt mit diesem Namen gibt es in diesem Shop bereits.";
@@ -217,6 +218,9 @@
 "stores.trash.confirm.message" = "\"%@\" und alle zugehörigen Daten bleiben 30 Tage im Papierkorb, bevor sie endgültig gelöscht werden.";
 "stores.delete.confirm.title" = "Shop endgültig löschen?";
 "stores.delete.confirm.message" = "\"%@\" und alle zugehörigen Daten werden endgültig gelöscht:\n\nProdukte: %@\nVarianten: %@\nBestandsbewegungen: %@\nBestellungen: %@\n\nBereits im iPhone-Kalender gespeicherte Ereignisse werden nicht geändert. Diese Aktion kann nicht rückgängig gemacht werden.";
+"stores.eraseAll" = "Alles löschen";
+"stores.eraseAll.confirm.title" = "Alles löschen?";
+"stores.eraseAll.confirm.message" = "Alle Shops und ihre Daten werden endgültig gelöscht, auch archivierte Shops und solche im Papierkorb:\n\nProdukte: %@\nVarianten: %@\nBestandsbewegungen: %@\nBestellungen: %@\n\nWenn du iCloud verwendest, werden sie auch von deinen anderen Geräten gelöscht. Exportiere vorher ein Backup, um eine Kopie zu behalten. Diese Aktion kann nicht rückgängig gemacht werden.";
 "settings.store.manage" = "Shops verwalten";
 
 
