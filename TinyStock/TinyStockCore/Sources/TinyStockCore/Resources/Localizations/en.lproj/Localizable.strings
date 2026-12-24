@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Previous field";
 "keyboard.next" = "Next field";
+"keyboard.hide" = "Hide keyboard";
 "common.close" = "Close";
 "common.decrease" = "Decrease";
 "common.increase" = "Increase";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Revenue";
 "product.details.potentialProfit" = "Profit";
 "product.details.potentialFooter" = "Based on current stock and registered prices, without sales channel fees.";
+"product.form.photo.add" = "Add photo";
 "product.form.photo.choose" = "Choose photo";
 "product.form.photo.change" = "Change photo";
 "product.form.photo.remove" = "Remove photo";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continue";
 "welcome.button.skip" = "Skip";
 "welcome.button.back" = "Back";
-"welcome.button.finish" = "Start Using TinyStock";
+"welcome.button.finish" = "Start Now";
 "welcome.start.restore" = "Restore Backup";
 "welcome.restore.icloud" = "From iCloud Drive";
 "welcome.restore.file" = "From a JSON File";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "What is your store called? You can skip this and change it later in Settings.";
 "welcome.store.field" = "Store name";
 "welcome.button.addNow" = "Add Now";
-"welcome.button.addProduct" = "Add Product";
 "welcome.step.product.title" = "Your First Product";
 "welcome.step.product.subtitle" = "Add something you sell. It takes less than a minute.";
 "welcome.product.photo.title" = "Photo";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Versions of the same product, like color or size. Each one has its own stock.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "With variations";
-"welcome.variants.with.desc" = "A T-shirt in S, M and L, each size with its own quantity.";
+"welcome.variants.with.desc" = "Example: a 3D cat in S, M and L, each size with its own quantity.";
 "welcome.variants.without.title" = "Without variations";
 "welcome.variants.without.desc" = "A product that comes one way only. In the form, turn off Has variations.";
 "welcome.step.ready.title" = "All Set";

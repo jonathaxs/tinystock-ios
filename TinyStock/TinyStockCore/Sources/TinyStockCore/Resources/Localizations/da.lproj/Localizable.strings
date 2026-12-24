@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Forrige felt";
 "keyboard.next" = "Næste felt";
+"keyboard.hide" = "Skjul tastatur";
 "common.close" = "Luk";
 "common.decrease" = "Mindsk";
 "common.increase" = "Forøg";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Omsætning";
 "product.details.potentialProfit" = "Fortjeneste";
 "product.details.potentialFooter" = "Baseret på aktuelt lager og registrerede priser uden gebyrer fra salgskanaler.";
+"product.form.photo.add" = "Tilføj foto";
 "product.form.photo.choose" = "Vælg foto";
 "product.form.photo.change" = "Skift foto";
 "product.form.photo.remove" = "Fjern foto";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Fortsæt";
 "welcome.button.skip" = "Spring over";
 "welcome.button.back" = "Tilbage";
-"welcome.button.finish" = "Begynd at bruge TinyStock";
+"welcome.button.finish" = "Start nu";
 "welcome.start.restore" = "Gendan sikkerhedskopi";
 "welcome.restore.icloud" = "Fra iCloud Drive";
 "welcome.restore.file" = "Fra en JSON-fil";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Hvad hedder din butik? Du kan springe dette over og ændre det senere i Indstillinger.";
 "welcome.store.field" = "Butiksnavn";
 "welcome.button.addNow" = "Tilføj nu";
-"welcome.button.addProduct" = "Tilføj produkt";
 "welcome.step.product.title" = "Dit første produkt";
 "welcome.step.product.subtitle" = "Tilføj noget, du sælger. Det tager mindre end et minut.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Udgaver af det samme produkt, som farve eller størrelse. Hver variant har sit eget lager.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Med varianter";
-"welcome.variants.with.desc" = "En T-shirt i S, M og L, hvor hver størrelse har sit eget antal.";
+"welcome.variants.with.desc" = "Eksempel: en 3D-kat i S, M og L, hvor hver størrelse har sit eget antal.";
 "welcome.variants.without.title" = "Uden varianter";
 "welcome.variants.without.desc" = "Et produkt, der kun findes i én udgave. Slå Har varianter fra i formularen.";
 "welcome.step.ready.title" = "Alt er klar";

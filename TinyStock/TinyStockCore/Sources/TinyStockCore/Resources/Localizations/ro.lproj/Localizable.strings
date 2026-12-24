@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Câmpul anterior";
 "keyboard.next" = "Câmpul următor";
+"keyboard.hide" = "Ascunde tastatura";
 "common.close" = "Închide";
 "common.decrease" = "Scade";
 "common.increase" = "Crește";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Venituri";
 "product.details.potentialProfit" = "Profit";
 "product.details.potentialFooter" = "Calculat pe baza stocului actual și a prețurilor înregistrate, fără comisioanele canalelor de vânzare.";
+"product.form.photo.add" = "Adaugă o fotografie";
 "product.form.photo.choose" = "Alege o fotografie";
 "product.form.photo.change" = "Schimbă fotografia";
 "product.form.photo.remove" = "Elimină fotografia";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continuă";
 "welcome.button.skip" = "Omite";
 "welcome.button.back" = "Înapoi";
-"welcome.button.finish" = "Începe să folosești TinyStock";
+"welcome.button.finish" = "Începe acum";
 "welcome.start.restore" = "Restaurează backup";
 "welcome.restore.icloud" = "Din iCloud Drive";
 "welcome.restore.file" = "Dintr-un fișier JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Cum se numește magazinul tău? Poți omite acest pas și îl poți schimba mai târziu în Setări.";
 "welcome.store.field" = "Numele magazinului";
 "welcome.button.addNow" = "Adaugă acum";
-"welcome.button.addProduct" = "Adaugă produs";
 "welcome.step.product.title" = "Primul tău produs";
 "welcome.step.product.subtitle" = "Adaugă ceva ce vinzi. Durează mai puțin de un minut.";
 "welcome.product.photo.title" = "Fotografie";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Versiuni ale aceluiași produs, precum culoarea sau mărimea. Fiecare are propriul stoc.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Cu variante";
-"welcome.variants.with.desc" = "Un tricou în S, M și L, fiecare mărime cu propria cantitate.";
+"welcome.variants.with.desc" = "Exemplu: o pisică 3D în S, M și L, fiecare mărime cu propria cantitate.";
 "welcome.variants.without.title" = "Fără variante";
 "welcome.variants.without.desc" = "Un produs disponibil într-un singur fel. În formular, dezactivează Are variante.";
 "welcome.step.ready.title" = "Totul e pregătit";

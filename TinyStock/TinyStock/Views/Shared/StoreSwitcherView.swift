@@ -50,7 +50,7 @@ struct StoreSwitcherView: View {
         } label: {
             // Titulo da Inicio: foto e nome da loja atual, com a seta do menu.
             HStack(spacing: 10) {
-                StoreImageView(imageData: selectedStore?.imageData, side: 34)
+                StoreImageView(imageData: selectedStore?.displayPhoto, side: 34)
                 Text(selectedStore?.name ?? StoreProfileService.localizedDefaultName)
                     .font(.title.weight(.bold))
                     .foregroundStyle(.primary)

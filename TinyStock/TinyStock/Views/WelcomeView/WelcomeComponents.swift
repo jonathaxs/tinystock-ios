@@ -61,19 +61,24 @@ struct WelcomeStepHeader: View {
 
     let step: WelcomeStep
     var accentColor: Color = .accentColor
+    /// Sai com o teclado aberto, para sobrar altura para o campo.
+    var showsEmoji = true
 
     var body: some View {
         VStack(spacing: 12) {
-            // No Tudo pronto o emoji fica menor, para os cartões e os botões caberem sem rolar.
-            let side: CGFloat = step == .ready ? 64 : 88
-            Text(step.emoji)
-                .font(.system(size: side / 2))
-                .frame(width: side, height: side)
-                .background(Circle().fill(accentColor.opacity(0.15)))
-                .appGlass(in: Circle())
-                // Decorativo: o título logo abaixo já diz a etapa.
-                .accessibilityHidden(true)
-                .padding(.bottom, 4)
+            if showsEmoji {
+                // No Tudo pronto o emoji fica menor, para os cartões e os botões caberem sem rolar.
+                let side: CGFloat = step == .ready ? 64 : 88
+                Text(step.emoji)
+                    .font(.system(size: side / 2))
+                    .frame(width: side, height: side)
+                    .background(Circle().fill(accentColor.opacity(0.15)))
+                    .appGlass(in: Circle())
+                    // Decorativo: o título logo abaixo já diz a etapa.
+                    .accessibilityHidden(true)
+                    .padding(.bottom, 4)
+                    .transition(.scale(scale: 0.5).combined(with: .opacity))
+            }
 
             Text(step.title)
                 .font(.largeTitle.bold())
@@ -102,6 +107,8 @@ struct WelcomeContextPanel<Buttons: View>: View {
 
     let currentStep: WelcomeStep
     let accentColor: Color
+    /// Com o teclado aberto (Sua loja) o cabeçalho sobe junto com o campo.
+    var isKeyboardUp = false
     @ViewBuilder var buttons: Buttons
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -117,8 +124,9 @@ struct WelcomeContextPanel<Buttons: View>: View {
                         .transition(.opacity)
                 }
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: isKeyboardUp ? .top : .center)
             .padding(.horizontal)
+            .padding(.top, isKeyboardUp ? 12 : 0)
 
             buttons
                 .frame(maxWidth: isStart ? 260 : .infinity)
@@ -138,6 +146,8 @@ struct WelcomeContextPanel<Buttons: View>: View {
         .ignoresSafeArea(.keyboard)
         .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.55, dampingFraction: 0.85),
                    value: currentStep)
+        .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.45, dampingFraction: 0.9),
+                   value: isKeyboardUp)
     }
 }
 
@@ -257,17 +267,30 @@ struct WelcomeButtonsSlot: View {
 /// Conteúdo rolável e centralizado na altura, com as margens das etapas.
 struct WelcomeStepScroll<Content: View>: View {
 
+    var alignment: Alignment = .center
+    /// Limite acima do teclado, na tela (nil = fechado): o conteúdo pode rolar até ficar acima dele.
+    var keyboardTop: CGFloat?
+    /// Item que precisa ficar visível acima do teclado (letras grandes, tela baixa).
+    var scrollTarget: String?
     @ViewBuilder var content: Content
 
     var body: some View {
         GeometryReader { geo in
-            ScrollView {
-                content
-                    .padding(.horizontal, AppStyle.horizontalPadding)
-                    .padding(.vertical)
-                    .frame(maxWidth: .infinity, minHeight: geo.size.height, alignment: .center)
+            let covered = keyboardTop.map { max(0, geo.frame(in: .global).maxY - $0) } ?? 0
+            ScrollViewReader { reader in
+                ScrollView {
+                    content
+                        .padding(.horizontal, AppStyle.horizontalPadding)
+                        .padding(.vertical)
+                        .frame(maxWidth: .infinity, minHeight: max(0, geo.size.height - covered), alignment: alignment)
+                }
+                .contentMargins(.bottom, covered, for: .scrollContent)
+                .scrollBounceBehavior(.basedOnSize)
+                .onChange(of: scrollTarget) { _, target in
+                    guard let target else { return }
+                    withAnimation { reader.scrollTo(target) }
+                }
             }
-            .scrollBounceBehavior(.basedOnSize)
         }
     }
 }

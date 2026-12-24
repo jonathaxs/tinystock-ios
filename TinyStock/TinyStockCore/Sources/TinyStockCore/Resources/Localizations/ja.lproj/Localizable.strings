@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "前の項目";
 "keyboard.next" = "次の項目";
+"keyboard.hide" = "キーボードを閉じる";
 "common.close" = "閉じる";
 "common.decrease" = "減らす";
 "common.increase" = "増やす";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "売上見込み";
 "product.details.potentialProfit" = "利益見込み";
 "product.details.potentialFooter" = "現在の在庫と登録価格をもとに計算しています（販売チャネル手数料は含みません）。";
+"product.form.photo.add" = "写真を追加";
 "product.form.photo.choose" = "写真を選択";
 "product.form.photo.change" = "写真を変更";
 "product.form.photo.remove" = "写真を削除";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "続ける";
 "welcome.button.skip" = "スキップ";
 "welcome.button.back" = "戻る";
-"welcome.button.finish" = "TinyStockを使い始める";
+"welcome.button.finish" = "今すぐ始める";
 "welcome.start.restore" = "バックアップを復元";
 "welcome.restore.icloud" = "iCloud Driveから";
 "welcome.restore.file" = "JSONファイルから";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "ショップ名は何にしますか？スキップして、あとから「設定」で変更することもできます。";
 "welcome.store.field" = "ショップ名";
 "welcome.button.addNow" = "今すぐ追加";
-"welcome.button.addProduct" = "商品を追加";
 "welcome.step.product.title" = "最初の商品";
 "welcome.step.product.subtitle" = "販売している商品を登録しましょう。1分もかかりません。";
 "welcome.product.photo.title" = "写真";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "色やサイズなど、同じ商品の種類です。それぞれに在庫を持てます。";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "バリエーションあり";
-"welcome.variants.with.desc" = "S、M、LのTシャツなど、サイズごとに在庫数を管理できます。";
+"welcome.variants.with.desc" = "例：S、M、Lの3Dの猫。サイズごとに在庫数を管理できます。";
 "welcome.variants.without.title" = "バリエーションなし";
 "welcome.variants.without.desc" = "1種類のみの商品です。フォームで「バリエーションあり」をオフにしてください。";
 "welcome.step.ready.title" = "準備完了";

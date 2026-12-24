@@ -475,7 +475,7 @@ struct ProductsView: View {
                 ForEach(variants(of: product)) { variant in
                     Button { variantEdit = VariantEditRequest(product: product, variantID: variant.id) } label: {
                         HStack(spacing: 12) {
-                            ProductImageView(imageData: variant.imageData, side: 44)
+                            ProductImageView(imageData: variant.displayPhoto, side: 44)
                             Text(variant.isDefault
                                  ? String(localized: "products.variants.noVariation", bundle: .tinyStockCore)
                                  : variant.name)

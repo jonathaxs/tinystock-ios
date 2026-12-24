@@ -10,7 +10,7 @@ struct ProductSheetHeader: View {
     var body: some View {
         Section {
             HStack(spacing: 12) {
-                ProductImageView(imageData: product.imageData, side: 48)
+                ProductImageView(imageData: product.displayPhoto, side: 48)
                 Text(product.name)
                     .font(.title3.bold())
                     .fixedSize(horizontal: false, vertical: true)

@@ -45,21 +45,24 @@ struct ProductPhotoEditor: View {
                     }
                 }
             } label: {
-                ZStack(alignment: .bottomTrailing) {
-                    ProductImageView(imageData: imageData, side: 104)
-                    Image(systemName: "camera.fill")
-                        .foregroundStyle(.white)
-                        .padding(8)
-                        .background(.tint, in: Circle())
-                        .overlay(Circle().stroke(Color(.systemBackground), lineWidth: 3))
+                VStack(spacing: 10) {
+                    Text(photoLabel)
+                        .font(.headline)
+                        .foregroundStyle(.tint)
+                    ZStack(alignment: .bottomTrailing) {
+                        ProductImageView(imageData: imageData, side: 104)
+                        Image(systemName: "camera.fill")
+                            .foregroundStyle(.white)
+                            .padding(8)
+                            .background(.tint, in: Circle())
+                            .overlay(Circle().stroke(Color(.systemBackground), lineWidth: 3))
+                    }
+                    .overlay { if isProcessing { ProgressView() } }
                 }
-                .overlay { if isProcessing { ProgressView() } }
             }
             .buttonStyle(.plain)
             .disabled(isProcessing)
-            .accessibilityLabel(
-                String(localized: "product.form.photo.change", bundle: .tinyStockCore)
-            )
+            .accessibilityLabel(photoLabel)
             .frame(maxWidth: .infinity)
             .padding(.vertical, 8)
             .listRowBackground(Color.clear)
@@ -100,6 +103,12 @@ struct ProductPhotoEditor: View {
             }
             .ignoresSafeArea()
         }
+    }
+
+    private var photoLabel: String {
+        imageData == nil
+            ? String(localized: "product.form.photo.add", bundle: .tinyStockCore)
+            : String(localized: "product.form.photo.change", bundle: .tinyStockCore)
     }
 
     private func preparePhoto(_ data: Data) async throws {

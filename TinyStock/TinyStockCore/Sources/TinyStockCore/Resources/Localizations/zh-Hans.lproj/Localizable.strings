@@ -25,6 +25,7 @@
 "common.ok" = "好";
 "keyboard.previous" = "上一栏";
 "keyboard.next" = "下一栏";
+"keyboard.hide" = "隐藏键盘";
 "common.close" = "关闭";
 "common.decrease" = "减少";
 "common.increase" = "增加";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "营收";
 "product.details.potentialProfit" = "利润";
 "product.details.potentialFooter" = "按当前库存和已填价格计算，不含销售渠道费用。";
+"product.form.photo.add" = "添加照片";
 "product.form.photo.choose" = "选择照片";
 "product.form.photo.change" = "更换照片";
 "product.form.photo.remove" = "移除照片";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "继续";
 "welcome.button.skip" = "跳过";
 "welcome.button.back" = "返回";
-"welcome.button.finish" = "开始使用 TinyStock";
+"welcome.button.finish" = "立即开始";
 "welcome.start.restore" = "恢复备份";
 "welcome.restore.icloud" = "从 iCloud Drive";
 "welcome.restore.file" = "从 JSON 文件";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "你的店铺叫什么名字？也可以先跳过，稍后在设置中修改。";
 "welcome.store.field" = "店铺名称";
 "welcome.button.addNow" = "立即添加";
-"welcome.button.addProduct" = "添加商品";
 "welcome.step.product.title" = "第一件商品";
 "welcome.step.product.subtitle" = "添加一件你在卖的商品，不到一分钟就能完成。";
 "welcome.product.photo.title" = "照片";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "同一商品的不同款式，如颜色或尺码。每个规格各有独立库存。";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "包含规格";
-"welcome.variants.with.desc" = "例如 S、M、L 码的 T 恤，每个尺码各有独立数量。";
+"welcome.variants.with.desc" = "示例：S、M、L 三种尺寸的 3D 小猫，每个尺寸各有独立数量。";
 "welcome.variants.without.title" = "不包含规格";
 "welcome.variants.without.desc" = "只有单一形态的商品。在表单中关闭“包含规格”即可。";
 "welcome.step.ready.title" = "准备就绪";

@@ -99,7 +99,7 @@ struct ProductCatalogGrid: View {
             UISelectionFeedbackGenerator().selectionChanged()
             openProductID = product.id
         } label: {
-            CatalogGridTile(imageData: product.imageData, title: product.name,
+            CatalogGridTile(imageData: product.displayPhoto, title: product.name,
                             detail: quantityText(quantity), morphID: product.id)
         }
         .buttonStyle(.plain)
@@ -131,7 +131,7 @@ struct VariantCatalogGrid: View {
                     ? String(localized: "products.variants.noVariation", bundle: .tinyStockCore)
                     : variant.name
                 Button { onSelect(variant) } label: {
-                    CatalogGridTile(imageData: variant.imageData, title: title,
+                    CatalogGridTile(imageData: variant.displayPhoto, title: title,
                                     detail: quantityText(Decimal(variant.quantity)))
                 }
                 .buttonStyle(.plain)

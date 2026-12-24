@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Campo anterior";
 "keyboard.next" = "Siguiente campo";
+"keyboard.hide" = "Ocultar teclado";
 "common.close" = "Cerrar";
 "common.decrease" = "Disminuir";
 "common.increase" = "Aumentar";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Ingresos";
 "product.details.potentialProfit" = "Ganancia";
 "product.details.potentialFooter" = "Calculado con el inventario actual y los precios registrados, sin comisiones de los canales de venta.";
+"product.form.photo.add" = "Agregar foto";
 "product.form.photo.choose" = "Elegir foto";
 "product.form.photo.change" = "Cambiar foto";
 "product.form.photo.remove" = "Quitar foto";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continuar";
 "welcome.button.skip" = "Omitir";
 "welcome.button.back" = "Atrás";
-"welcome.button.finish" = "Empezar a usar TinyStock";
+"welcome.button.finish" = "Empezar ahora";
 "welcome.start.restore" = "Restaurar respaldo";
 "welcome.restore.icloud" = "Desde iCloud Drive";
 "welcome.restore.file" = "Desde un archivo JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "¿Cómo se llama tu tienda? Puedes omitir este paso y cambiarlo después en Configuración.";
 "welcome.store.field" = "Nombre de la tienda";
 "welcome.button.addNow" = "Agregar ahora";
-"welcome.button.addProduct" = "Agregar producto";
 "welcome.step.product.title" = "Tu primer producto";
 "welcome.step.product.subtitle" = "Agrega algo que vendas. Toma menos de un minuto.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Versiones del mismo producto, como color o talla. Cada una tiene su propio inventario.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Con variantes";
-"welcome.variants.with.desc" = "Una camiseta en S, M y L, cada talla con su propia cantidad.";
+"welcome.variants.with.desc" = "Ejemplo: un gatito 3D en S, M y L, cada tamaño con su propia cantidad.";
 "welcome.variants.without.title" = "Sin variantes";
 "welcome.variants.without.desc" = "Un producto con una sola presentación. En el formulario, desactiva Tiene variantes.";
 "welcome.step.ready.title" = "Todo listo";

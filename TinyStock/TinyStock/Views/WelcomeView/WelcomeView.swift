@@ -46,6 +46,7 @@ struct WelcomeView: View {
     @State private var isGoingForward = true
     @State private var storeName = ""
     @State private var storeError: String?
+    @FocusState private var isStoreNameFocused: Bool
 
     // Formulário real do primeiro produto, aberto pela dica de variações.
     @State private var isPresentingProductForm = false
@@ -84,19 +85,28 @@ struct WelcomeView: View {
         @Bindable var backupCoordinator = backupCoordinator
 
         GeometryReader { proxy in
+            // O teclado entra na área segura de baixo; com teclado físico ela não muda e nada se move.
+            let isKeyboardUp = isStoreNameFocused && proxy.safeAreaInsets.bottom > 120
+            // Desconta a faixa do botão de fechar o teclado, para ele não ficar sobre o campo.
+            let keyboardTop = isKeyboardUp ? proxy.frame(in: .global).maxY - 60 : nil
             if HomeLayout.isWide(width: proxy.size.width, sizeClass: horizontalSizeClass) {
-                HStack(spacing: 0) {
-                    WelcomeContextPanel(currentStep: currentStep, accentColor: accentColor) {
+                HStack(alignment: .top, spacing: 0) {
+                    WelcomeContextPanel(currentStep: currentStep, accentColor: accentColor,
+                                        isKeyboardUp: isKeyboardUp) {
                         buttonPair
                     }
                     .frame(width: proxy.size.width < HomeLayout.compactWideLimit
                            ? HomeLayout.compactHeroWidth : HomeLayout.heroWidth)
                     Divider()
                         .ignoresSafeArea()
-                    stepContent(isWide: true)
+                    stepContent(isWide: true, keyboardTop: keyboardTop)
                 }
+                // Se o painel não cabe acima do teclado (iPad deitado), o que sobra fica atrás dele, embaixo.
+                .frame(height: proxy.size.height, alignment: .top)
+                .overlay(alignment: .bottomTrailing) { hideKeyboardButton(isVisible: isKeyboardUp) }
             } else {
-                stepContent(isWide: false)
+                stepContent(isWide: false, keyboardTop: keyboardTop)
+                    .overlay(alignment: .bottomTrailing) { hideKeyboardButton(isVisible: isKeyboardUp) }
             }
         }
         .background { background }
@@ -182,7 +192,7 @@ struct WelcomeView: View {
 
     // MARK: - Etapas
 
-    private func stepContent(isWide: Bool) -> some View {
+    private func stepContent(isWide: Bool, keyboardTop: CGFloat?) -> some View {
         VStack(spacing: 0) {
             WelcomeProgressBar(steps: steps, currentStep: currentStep, activeColor: accentColor)
                 .frame(minHeight: 44)
@@ -192,8 +202,9 @@ struct WelcomeView: View {
             Group {
                 switch currentStep {
                 case .start: WelcomeStartStep(accentColor: accentColor, isWide: isWide)
-                case .store: WelcomeStoreStep(storeName: $storeName, accentColor: accentColor, isWide: isWide,
-                                              onSubmit: advance)
+                case .store: WelcomeStoreStep(storeName: $storeName, isFocused: $isStoreNameFocused,
+                                              accentColor: accentColor, isWide: isWide,
+                                              keyboardTop: keyboardTop, onSubmit: advance)
                 case .product: WelcomeProductStep(accentColor: accentColor, isWide: isWide)
                 case .variants: WelcomeVariantsStep(accentColor: accentColor, isWide: isWide)
                 case .ready: WelcomeReadyStep(accentColor: accentColor, isWide: isWide)
@@ -225,8 +236,29 @@ struct WelcomeView: View {
         }
         .frame(maxWidth: 600)
         .frame(maxWidth: .infinity)
-        // Os botões ficam fixos na base com o teclado aberto; o ScrollView de cada etapa se ajusta.
+        // Os botões ficam fixos na base com o teclado aberto; a etapa Sua loja sobe o conteúdo sozinha.
         .ignoresSafeArea(.keyboard)
+    }
+
+    /// Fecha o teclado sem sair da etapa. Fica logo acima dele, no canto.
+    @ViewBuilder
+    private func hideKeyboardButton(isVisible: Bool) -> some View {
+        if isVisible {
+            Button { isStoreNameFocused = false } label: {
+                Image(systemName: "keyboard.chevron.compact.down")
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(accentColor)
+                    // O ícone para de crescer antes de passar da cápsula.
+                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                    .frame(width: 52, height: 44)
+                    .contentShape(Capsule())
+            }
+            .appGlass(in: Capsule(), interactive: true)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 8)
+            .accessibilityLabel(String(localized: "keyboard.hide", bundle: .tinyStockCore))
+            .transition(.opacity)
+        }
     }
 
     // MARK: - Botões do rodapé
@@ -293,8 +325,7 @@ struct WelcomeView: View {
         switch currentStep {
         case .start: String(localized: "welcome.button.start", bundle: .tinyStockCore)
         case .store where trimmedStoreName.isEmpty: String(localized: "welcome.button.skip", bundle: .tinyStockCore)
-        case .product: String(localized: "welcome.button.addNow", bundle: .tinyStockCore)
-        case .variants: String(localized: "welcome.button.addProduct", bundle: .tinyStockCore)
+        case .product, .variants: String(localized: "welcome.button.addNow", bundle: .tinyStockCore)
         case .ready: String(localized: "welcome.button.finish", bundle: .tinyStockCore)
         default: String(localized: "welcome.button.continue", bundle: .tinyStockCore)
         }

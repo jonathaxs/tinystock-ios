@@ -197,7 +197,7 @@ struct SettingsView: View {
     /// Foto e nome da loja atual, com "Gerenciar lojas" embaixo.
     private var storeLabel: some View {
         HStack(spacing: 12) {
-            StoreImageView(imageData: selectedStores.first?.imageData)
+            StoreImageView(imageData: selectedStores.first?.displayPhoto)
             VStack(alignment: .leading, spacing: 2) {
                 Text(selectedStores.first?.name ?? StoreProfileService.localizedDefaultName)
                     .foregroundStyle(.primary)

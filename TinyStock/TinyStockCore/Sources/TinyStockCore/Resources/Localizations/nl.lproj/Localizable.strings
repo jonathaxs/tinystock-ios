@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Vorig veld";
 "keyboard.next" = "Volgend veld";
+"keyboard.hide" = "Verberg toetsenbord";
 "common.close" = "Sluiten";
 "common.decrease" = "Verlagen";
 "common.increase" = "Verhogen";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Omzet";
 "product.details.potentialProfit" = "Winst";
 "product.details.potentialFooter" = "Gebaseerd op de huidige voorraad en geregistreerde prijzen, zonder kosten van verkoopkanalen.";
+"product.form.photo.add" = "Foto toevoegen";
 "product.form.photo.choose" = "Foto kiezen";
 "product.form.photo.change" = "Foto wijzigen";
 "product.form.photo.remove" = "Foto verwijderen";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Doorgaan";
 "welcome.button.skip" = "Overslaan";
 "welcome.button.back" = "Terug";
-"welcome.button.finish" = "TinyStock gebruiken";
+"welcome.button.finish" = "Nu beginnen";
 "welcome.start.restore" = "Back-up herstellen";
 "welcome.restore.icloud" = "Vanuit iCloud Drive";
 "welcome.restore.file" = "Uit een JSON-bestand";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Hoe heet je winkel? Je kunt dit overslaan en later wijzigen in Instellingen.";
 "welcome.store.field" = "Winkelnaam";
 "welcome.button.addNow" = "Nu toevoegen";
-"welcome.button.addProduct" = "Product toevoegen";
 "welcome.step.product.title" = "Je eerste product";
 "welcome.step.product.subtitle" = "Voeg iets toe wat je verkoopt. Het duurt nog geen minuut.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Uitvoeringen van hetzelfde product, zoals kleur of maat. Elke variant heeft een eigen voorraad.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Met varianten";
-"welcome.variants.with.desc" = "Een T-shirt in S, M en L, met voor elke maat een eigen aantal.";
+"welcome.variants.with.desc" = "Voorbeeld: een 3D-kat in S, M en L, met voor elke maat een eigen aantal.";
 "welcome.variants.without.title" = "Zonder varianten";
 "welcome.variants.without.desc" = "Een product dat maar in één uitvoering bestaat. Zet in het formulier Heeft varianten uit.";
 "welcome.step.ready.title" = "Helemaal klaar";

@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Campo precedente";
 "keyboard.next" = "Campo successivo";
+"keyboard.hide" = "Nascondi tastiera";
 "common.close" = "Chiudi";
 "common.decrease" = "Diminuisci";
 "common.increase" = "Aumenta";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Ricavi";
 "product.details.potentialProfit" = "Profitto";
 "product.details.potentialFooter" = "Calcolato in base alle scorte attuali e ai prezzi inseriti, senza le commissioni dei canali di vendita.";
+"product.form.photo.add" = "Aggiungi foto";
 "product.form.photo.choose" = "Scegli foto";
 "product.form.photo.change" = "Cambia foto";
 "product.form.photo.remove" = "Rimuovi foto";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continua";
 "welcome.button.skip" = "Salta";
 "welcome.button.back" = "Indietro";
-"welcome.button.finish" = "Inizia a usare TinyStock";
+"welcome.button.finish" = "Inizia ora";
 "welcome.start.restore" = "Ripristina backup";
 "welcome.restore.icloud" = "Da iCloud Drive";
 "welcome.restore.file" = "Da un file JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Come si chiama il tuo negozio? Puoi saltare questo passaggio e cambiarlo dopo nelle Impostazioni.";
 "welcome.store.field" = "Nome del negozio";
 "welcome.button.addNow" = "Aggiungi ora";
-"welcome.button.addProduct" = "Aggiungi prodotto";
 "welcome.step.product.title" = "Il tuo primo prodotto";
 "welcome.step.product.subtitle" = "Aggiungi qualcosa che vendi. Ci vuole meno di un minuto.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Versioni dello stesso prodotto, come colore o taglia. Ognuna ha le proprie scorte.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Con varianti";
-"welcome.variants.with.desc" = "Una maglietta nelle taglie S, M e L, ognuna con la propria quantità.";
+"welcome.variants.with.desc" = "Esempio: un gattino 3D nelle misure S, M e L, ognuna con la propria quantità.";
 "welcome.variants.without.title" = "Senza varianti";
 "welcome.variants.without.desc" = "Un prodotto in una sola versione. Nel modulo, disattiva Ha varianti.";
 "welcome.step.ready.title" = "Tutto pronto";

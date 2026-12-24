@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Poprzednie pole";
 "keyboard.next" = "Następne pole";
+"keyboard.hide" = "Ukryj klawiaturę";
 "common.close" = "Zamknij";
 "common.decrease" = "Zmniejsz";
 "common.increase" = "Zwiększ";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Przychód";
 "product.details.potentialProfit" = "Zysk";
 "product.details.potentialFooter" = "Na podstawie obecnego stanu magazynowego i wpisanych cen, bez prowizji kanałów sprzedaży.";
+"product.form.photo.add" = "Dodaj zdjęcie";
 "product.form.photo.choose" = "Wybierz zdjęcie";
 "product.form.photo.change" = "Zmień zdjęcie";
 "product.form.photo.remove" = "Usuń zdjęcie";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Dalej";
 "welcome.button.skip" = "Pomiń";
 "welcome.button.back" = "Wstecz";
-"welcome.button.finish" = "Zacznij korzystać z TinyStock";
+"welcome.button.finish" = "Zacznij teraz";
 "welcome.start.restore" = "Przywróć kopię zapasową";
 "welcome.restore.icloud" = "Z iCloud Drive";
 "welcome.restore.file" = "Z pliku JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Jak nazywa się Twój sklep? Możesz to pominąć i zmienić później w Ustawieniach.";
 "welcome.store.field" = "Nazwa sklepu";
 "welcome.button.addNow" = "Dodaj teraz";
-"welcome.button.addProduct" = "Dodaj produkt";
 "welcome.step.product.title" = "Twój pierwszy produkt";
 "welcome.step.product.subtitle" = "Dodaj coś, co sprzedajesz. To zajmie mniej niż minutę.";
 "welcome.product.photo.title" = "Zdjęcie";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Wersje tego samego produktu, np. kolor lub rozmiar. Każdy wariant ma własny stan.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Z wariantami";
-"welcome.variants.with.desc" = "Koszulka w rozmiarach S, M i L, każdy rozmiar z własną ilością.";
+"welcome.variants.with.desc" = "Przykład: kotek 3D w rozmiarach S, M i L, każdy rozmiar z własną ilością.";
 "welcome.variants.without.title" = "Bez wariantów";
 "welcome.variants.without.desc" = "Produkt w jednej wersji. W formularzu wyłącz opcję Ma warianty.";
 "welcome.step.ready.title" = "Wszystko gotowe";

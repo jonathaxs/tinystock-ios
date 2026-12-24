@@ -25,6 +25,7 @@
 "common.ok" = "확인";
 "keyboard.previous" = "이전 입력란";
 "keyboard.next" = "다음 입력란";
+"keyboard.hide" = "키보드 숨기기";
 "common.close" = "닫기";
 "common.decrease" = "감소";
 "common.increase" = "증가";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "매출";
 "product.details.potentialProfit" = "수익";
 "product.details.potentialFooter" = "현재 재고와 등록된 가격을 기준으로 계산되며, 판매 채널 수수료는 제외됩니다.";
+"product.form.photo.add" = "사진 추가";
 "product.form.photo.choose" = "사진 선택";
 "product.form.photo.change" = "사진 변경";
 "product.form.photo.remove" = "사진 제거";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "계속";
 "welcome.button.skip" = "건너뛰기";
 "welcome.button.back" = "뒤로";
-"welcome.button.finish" = "TinyStock 시작하기";
+"welcome.button.finish" = "지금 시작하기";
 "welcome.start.restore" = "백업 복원";
 "welcome.restore.icloud" = "iCloud Drive에서";
 "welcome.restore.file" = "JSON 파일에서";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "스토어 이름은 무엇인가요? 건너뛰고 나중에 설정에서 변경할 수 있습니다.";
 "welcome.store.field" = "스토어 이름";
 "welcome.button.addNow" = "지금 추가";
-"welcome.button.addProduct" = "상품 추가";
 "welcome.step.product.title" = "첫 번째 상품";
 "welcome.step.product.subtitle" = "판매하는 상품을 등록하세요. 1분도 걸리지 않습니다.";
 "welcome.product.photo.title" = "사진";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "색상이나 사이즈처럼 같은 상품의 여러 종류입니다. 옵션마다 별도의 재고를 관리합니다.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "옵션 있음";
-"welcome.variants.with.desc" = "S, M, L 사이즈 티셔츠처럼 사이즈별로 각자 수량을 관리합니다.";
+"welcome.variants.with.desc" = "예: S, M, L 사이즈의 3D 고양이. 사이즈별로 수량을 따로 관리합니다.";
 "welcome.variants.without.title" = "옵션 없음";
 "welcome.variants.without.desc" = "단일 종류로만 판매하는 상품입니다. 등록 화면에서 '옵션 있음'을 끄세요.";
 "welcome.step.ready.title" = "준비 완료";

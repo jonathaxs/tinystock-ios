@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Champ précédent";
 "keyboard.next" = "Champ suivant";
+"keyboard.hide" = "Masquer le clavier";
 "common.close" = "Fermer";
 "common.decrease" = "Diminuer";
 "common.increase" = "Augmenter";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Revenus";
 "product.details.potentialProfit" = "Bénéfice";
 "product.details.potentialFooter" = "Calculé selon le stock actuel et les prix enregistrés, sans les frais des canaux de vente.";
+"product.form.photo.add" = "Ajouter une photo";
 "product.form.photo.choose" = "Choisir une photo";
 "product.form.photo.change" = "Changer la photo";
 "product.form.photo.remove" = "Supprimer la photo";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continuer";
 "welcome.button.skip" = "Ignorer";
 "welcome.button.back" = "Retour";
-"welcome.button.finish" = "Commencer avec TinyStock";
+"welcome.button.finish" = "Commencer maintenant";
 "welcome.start.restore" = "Restaurer une sauvegarde";
 "welcome.restore.icloud" = "Depuis iCloud Drive";
 "welcome.restore.file" = "Depuis un fichier JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Comment s'appelle votre boutique ? Vous pouvez ignorer cette étape et la modifier plus tard dans Réglages.";
 "welcome.store.field" = "Nom de la boutique";
 "welcome.button.addNow" = "Ajouter maintenant";
-"welcome.button.addProduct" = "Ajouter un produit";
 "welcome.step.product.title" = "Votre premier produit";
 "welcome.step.product.subtitle" = "Ajoutez quelque chose que vous vendez. Cela prend moins d'une minute.";
 "welcome.product.photo.title" = "Photo";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Des versions d'un même produit, comme la couleur ou la taille. Chacune a son propre stock.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Avec variantes";
-"welcome.variants.with.desc" = "Un t-shirt en S, M et L, chaque taille ayant sa propre quantité.";
+"welcome.variants.with.desc" = "Exemple : un chat 3D en S, M et L, chaque taille ayant sa propre quantité.";
 "welcome.variants.without.title" = "Sans variantes";
 "welcome.variants.without.desc" = "Un produit décliné en un seul modèle. Dans le formulaire, désactivez Avec variantes.";
 "welcome.step.ready.title" = "Tout est prêt";

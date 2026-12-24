@@ -17,12 +17,12 @@ struct ProductRowView: View {
         Group {
             if dynamicTypeSize.isAccessibilitySize {
                 VStack(alignment: .leading, spacing: 8) {
-                    CatalogMorphImage(imageData: product.imageData, morphID: product.id, side: 52)
+                    CatalogMorphImage(imageData: product.displayPhoto, morphID: product.id, side: 52)
                     details
                 }
             } else {
                 HStack(spacing: 12) {
-                    CatalogMorphImage(imageData: product.imageData, morphID: product.id, side: 52)
+                    CatalogMorphImage(imageData: product.displayPhoto, morphID: product.id, side: 52)
                     details
                 }
             }

@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Forrige felt";
 "keyboard.next" = "Neste felt";
+"keyboard.hide" = "Skjul tastaturet";
 "common.close" = "Lukk";
 "common.decrease" = "Reduser";
 "common.increase" = "Øk";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Inntekt";
 "product.details.potentialProfit" = "Fortjeneste";
 "product.details.potentialFooter" = "Basert på nåværende lager og registrerte priser, uten gebyrer fra salgskanaler.";
+"product.form.photo.add" = "Legg til bilde";
 "product.form.photo.choose" = "Velg bilde";
 "product.form.photo.change" = "Bytt bilde";
 "product.form.photo.remove" = "Fjern bilde";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Fortsett";
 "welcome.button.skip" = "Hopp over";
 "welcome.button.back" = "Tilbake";
-"welcome.button.finish" = "Begynn å bruke TinyStock";
+"welcome.button.finish" = "Start nå";
 "welcome.start.restore" = "Gjenopprett sikkerhetskopi";
 "welcome.restore.icloud" = "Fra iCloud Drive";
 "welcome.restore.file" = "Fra en JSON-fil";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Hva heter butikken din? Du kan hoppe over dette og endre det senere i Innstillinger.";
 "welcome.store.field" = "Butikknavn";
 "welcome.button.addNow" = "Legg til nå";
-"welcome.button.addProduct" = "Legg til produkt";
 "welcome.step.product.title" = "Ditt første produkt";
 "welcome.step.product.subtitle" = "Legg til noe du selger. Det tar mindre enn ett minutt.";
 "welcome.product.photo.title" = "Bilde";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Utgaver av samme produkt, som farge eller størrelse. Hver variant har sitt eget lager.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Med varianter";
-"welcome.variants.with.desc" = "En T-skjorte i S, M og L, der hver størrelse har sitt eget antall.";
+"welcome.variants.with.desc" = "Eksempel: en 3D-katt i S, M og L, der hver størrelse har sitt eget antall.";
 "welcome.variants.without.title" = "Uten varianter";
 "welcome.variants.without.desc" = "Et produkt som bare finnes i én utgave. I skjemaet slår du av Har varianter.";
 "welcome.step.ready.title" = "Alt er klart";

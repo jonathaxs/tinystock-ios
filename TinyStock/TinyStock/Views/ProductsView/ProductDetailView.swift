@@ -43,7 +43,7 @@ struct ProductDetailView: View {
                 Section {
                     Button { isEditingProduct = true } label: {
                         HStack(spacing: 16) {
-                            ProductImageView(imageData: product.imageData, side: 80)
+                            ProductImageView(imageData: product.displayPhoto, side: 80)
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(product.name)
                                     .font(.title3.bold())
@@ -65,7 +65,7 @@ struct ProductDetailView: View {
                         ForEach(variants) { variant in
                             Button { editingVariant = variant } label: {
                                 HStack(spacing: 12) {
-                                    ProductImageView(imageData: variant.imageData, side: 40)
+                                    ProductImageView(imageData: variant.displayPhoto, side: 40)
                                     Text(variant.name)
                                     Spacer(minLength: 8)
                                     tappableValue(Text(variant.quantity, format: .number).monospacedDigit())

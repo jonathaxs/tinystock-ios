@@ -58,7 +58,7 @@ struct WelcomeProductStep: View {
 
 // MARK: - Variações
 
-/// Com ou sem variações, com o exemplo dos tamanhos de uma camiseta.
+/// Com ou sem variações, com o exemplo dos tamanhos de um produto.
 struct WelcomeVariantsStep: View {
     let accentColor: Color
     var isWide = false
@@ -104,19 +104,26 @@ struct WelcomeVariantsStep: View {
 // MARK: - Sua loja
 
 /// Nome da loja atual. Em branco mantém o nome padrão, e o botão do rodapé vira Pular.
+/// Com o teclado aberto o título e o campo sobem para o topo, sem o emoji, para o teclado não cobrir o campo.
 struct WelcomeStoreStep: View {
     @Binding var storeName: String
+    let isFocused: FocusState<Bool>.Binding
     let accentColor: Color
     var isWide = false
+    /// Até onde o conteúdo pode ir acima do teclado (nil = fechado).
+    var keyboardTop: CGFloat?
     let onSubmit: () -> Void
 
-    @FocusState private var isFocused: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    private var isKeyboardUp: Bool { keyboardTop != nil }
 
     var body: some View {
-        WelcomeStepScroll {
+        WelcomeStepScroll(alignment: isKeyboardUp ? .top : .center, keyboardTop: keyboardTop,
+                          scrollTarget: isKeyboardUp ? Self.fieldID : nil) {
             VStack(spacing: 20) {
                 if !isWide {
-                    WelcomeStepHeader(step: .store, accentColor: accentColor)
+                    WelcomeStepHeader(step: .store, accentColor: accentColor, showsEmoji: !isKeyboardUp)
                 }
 
                 VStack(alignment: .leading, spacing: 6) {
@@ -124,16 +131,21 @@ struct WelcomeStoreStep: View {
                     TextField(StoreProfileService.localizedDefaultName, text: $storeName)
                         .textInputAutocapitalization(.words)
                         .submitLabel(.done)
-                        .focused($isFocused)
+                        .focused(isFocused)
                         .onSubmit(onSubmit)
                         .padding()
                         .appCard()
                         .accessibilityLabel(String(localized: "welcome.store.field", bundle: .tinyStockCore))
                 }
+                .id(Self.fieldID)
             }
         }
+        .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.45, dampingFraction: 0.9),
+                   value: isKeyboardUp)
         .scrollDismissesKeyboard(.interactively)
     }
+
+    private static let fieldID = "storeNameField"
 }
 
 // MARK: - Tudo pronto

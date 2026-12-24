@@ -15,6 +15,44 @@ import Testing
 @MainActor
 struct ProductServiceTests {
 
+    /// A lista ainda desenha a linha apagada durante a animacao; ler a foto nao pode encerrar o app.
+    @Test func fotoDeRegistroApagadoNaoEncerraOApp() throws {
+        let setup = try TestDatabase.makeCleanContext()
+        let photo = Data(repeating: 7, count: 300_000)
+        let newProduct = Product(name: "Gato", salePrice: 20)
+        newProduct.imageData = photo
+        setup.insert(newProduct)
+        setup.insert(ProductVariant(productID: newProduct.id, name: "P", imageData: photo))
+        let newStore = StoreProfile(name: "Loja")
+        newStore.imageData = photo
+        setup.insert(newStore)
+        try setup.save()
+
+        // Outro contexto: a foto ainda nao foi carregada quando o registro e apagado.
+        let context = ModelContext(TestDatabase.container)
+        let product = try #require(try context.fetch(FetchDescriptor<Product>()).first)
+        let variant = try #require(try context.fetch(FetchDescriptor<ProductVariant>()).first)
+        let store = try #require(try context.fetch(FetchDescriptor<StoreProfile>()).first)
+        context.delete(product)
+        context.delete(variant)
+        context.delete(store)
+        try context.save()
+
+        #expect(product.displayPhoto == nil)
+        #expect(variant.displayPhoto == nil)
+        #expect(store.displayPhoto == nil)
+    }
+
+    @Test func fotoDeRegistroSalvoContinuaDisponivel() throws {
+        let context = try TestDatabase.makeCleanContext()
+        let product = Product(name: "Gato", salePrice: 20)
+        product.imageData = Data([1, 2, 3])
+        context.insert(product)
+        try context.save()
+
+        #expect(product.displayPhoto == Data([1, 2, 3]))
+    }
+
     @Test func criacaoPreservaSomenteOsDadosCanonicos() throws {
         let context = try TestDatabase.makeCleanContext()
         let storeID = UUID()

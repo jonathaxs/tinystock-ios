@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Föregående fält";
 "keyboard.next" = "Nästa fält";
+"keyboard.hide" = "Göm tangentbordet";
 "common.close" = "Stäng";
 "common.decrease" = "Minska";
 "common.increase" = "Öka";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Intäkt";
 "product.details.potentialProfit" = "Vinst";
 "product.details.potentialFooter" = "Baserat på aktuellt lager och registrerade priser, utan avgifter för försäljningskanaler.";
+"product.form.photo.add" = "Lägg till foto";
 "product.form.photo.choose" = "Välj foto";
 "product.form.photo.change" = "Byt foto";
 "product.form.photo.remove" = "Ta bort foto";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Fortsätt";
 "welcome.button.skip" = "Hoppa över";
 "welcome.button.back" = "Tillbaka";
-"welcome.button.finish" = "Börja använda TinyStock";
+"welcome.button.finish" = "Börja nu";
 "welcome.start.restore" = "Återställ säkerhetskopia";
 "welcome.restore.icloud" = "Från iCloud Drive";
 "welcome.restore.file" = "Från en JSON-fil";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Vad heter din butik? Du kan hoppa över det här och ändra det senare i Inställningar.";
 "welcome.store.field" = "Butiksnamn";
 "welcome.button.addNow" = "Lägg till nu";
-"welcome.button.addProduct" = "Lägg till produkt";
 "welcome.step.product.title" = "Din första produkt";
 "welcome.step.product.subtitle" = "Lägg till något du säljer. Det tar mindre än en minut.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Versioner av samma produkt, som färg eller storlek. Varje variant har sitt eget lager.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Med varianter";
-"welcome.variants.with.desc" = "En T-shirt i S, M och L, där varje storlek har sitt eget antal.";
+"welcome.variants.with.desc" = "Exempel: en 3D-katt i S, M och L, där varje storlek har sitt eget antal.";
 "welcome.variants.without.title" = "Utan varianter";
 "welcome.variants.without.desc" = "En produkt som bara finns i ett utförande. Stäng av Har varianter i formuläret.";
 "welcome.step.ready.title" = "Allt klart";

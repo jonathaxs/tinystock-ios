@@ -18,7 +18,7 @@ struct StoreManagementRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            StoreImageView(imageData: store.imageData)
+            StoreImageView(imageData: store.displayPhoto)
 
             VStack(alignment: .leading, spacing: 3) {
                 Text(store.name)

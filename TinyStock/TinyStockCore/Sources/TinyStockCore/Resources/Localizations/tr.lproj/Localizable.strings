@@ -25,6 +25,7 @@
 "common.ok" = "Tamam";
 "keyboard.previous" = "Önceki alan";
 "keyboard.next" = "Sonraki alan";
+"keyboard.hide" = "Klavyeyi gizle";
 "common.close" = "Kapat";
 "common.decrease" = "Azalt";
 "common.increase" = "Artır";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Gelir";
 "product.details.potentialProfit" = "Kâr";
 "product.details.potentialFooter" = "Mevcut stok ve kayıtlı fiyatlara göre, satış kanalı komisyonları hariç hesaplanır.";
+"product.form.photo.add" = "Fotoğraf ekle";
 "product.form.photo.choose" = "Fotoğraf seç";
 "product.form.photo.change" = "Fotoğrafı değiştir";
 "product.form.photo.remove" = "Fotoğrafı kaldır";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Devam";
 "welcome.button.skip" = "Atla";
 "welcome.button.back" = "Geri";
-"welcome.button.finish" = "TinyStock'u kullanmaya başla";
+"welcome.button.finish" = "Şimdi başla";
 "welcome.start.restore" = "Yedeği geri yükle";
 "welcome.restore.icloud" = "iCloud Drive'dan";
 "welcome.restore.file" = "JSON dosyasından";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Mağazanızın adı nedir? Bunu atlayıp daha sonra Ayarlar'dan değiştirebilirsiniz.";
 "welcome.store.field" = "Mağaza adı";
 "welcome.button.addNow" = "Şimdi ekle";
-"welcome.button.addProduct" = "Ürün ekle";
 "welcome.step.product.title" = "İlk ürününüz";
 "welcome.step.product.subtitle" = "Sattığınız bir şeyi ekleyin. Bir dakikadan az sürer.";
 "welcome.product.photo.title" = "Fotoğraf";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "Aynı ürünün renk veya beden gibi farklı türleri. Her birinin kendi stoğu olur.";
 "welcome.variants.sizes" = "S,M,L";
 "welcome.variants.with.title" = "Varyantlı";
-"welcome.variants.with.desc" = "S, M ve L bedenlerinde bir tişört, her bedenin kendi adediyle.";
+"welcome.variants.with.desc" = "Örnek: S, M ve L boylarında 3D bir kedi, her boyun kendi adediyle.";
 "welcome.variants.without.title" = "Varyantsız";
 "welcome.variants.without.desc" = "Tek tip olan bir ürün. Formda Varyantları var seçeneğini kapatın.";
 "welcome.step.ready.title" = "Her şey hazır";

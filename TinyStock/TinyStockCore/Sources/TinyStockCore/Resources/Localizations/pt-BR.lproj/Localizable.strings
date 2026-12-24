@@ -25,6 +25,7 @@
 "common.ok" = "OK";
 "keyboard.previous" = "Campo anterior";
 "keyboard.next" = "Próximo campo";
+"keyboard.hide" = "Ocultar teclado";
 "common.close" = "Fechar";
 "common.decrease" = "Diminuir";
 "common.increase" = "Aumentar";
@@ -51,6 +52,7 @@
 "product.details.potentialRevenue" = "Receita";
 "product.details.potentialProfit" = "Lucro";
 "product.details.potentialFooter" = "Calculado com o estoque atual e os preços cadastrados, sem as taxas dos canais de venda.";
+"product.form.photo.add" = "Adicionar foto";
 "product.form.photo.choose" = "Escolher foto";
 "product.form.photo.change" = "Trocar foto";
 "product.form.photo.remove" = "Remover foto";
@@ -534,7 +536,7 @@
 "welcome.button.continue" = "Continuar";
 "welcome.button.skip" = "Pular";
 "welcome.button.back" = "Voltar";
-"welcome.button.finish" = "Começar a usar";
+"welcome.button.finish" = "Começar agora";
 "welcome.start.restore" = "Restaurar backup";
 "welcome.restore.icloud" = "Do iCloud Drive";
 "welcome.restore.file" = "De um arquivo JSON";
@@ -544,7 +546,6 @@
 "welcome.step.store.subtitle" = "Como sua loja se chama? Se preferir, pule e mude depois em Ajustes.";
 "welcome.store.field" = "Nome da loja";
 "welcome.button.addNow" = "Adicionar agora";
-"welcome.button.addProduct" = "Adicionar produto";
 "welcome.step.product.title" = "Seu primeiro produto";
 "welcome.step.product.subtitle" = "Cadastre algo que você vende. Leva menos de um minuto.";
 "welcome.product.photo.title" = "Foto";
@@ -557,7 +558,7 @@
 "welcome.step.variants.subtitle" = "São versões do mesmo produto, como cor ou tamanho. Cada uma tem o próprio estoque.";
 "welcome.variants.sizes" = "P,M,G";
 "welcome.variants.with.title" = "Com variações";
-"welcome.variants.with.desc" = "Uma camiseta em P, M e G, cada tamanho com a sua quantidade.";
+"welcome.variants.with.desc" = "Exemplo: um gatinho 3D em P, M e G, cada tamanho com a sua quantidade.";
 "welcome.variants.without.title" = "Sem variações";
 "welcome.variants.without.desc" = "Um produto de um jeito só. No formulário, desligue Possui variações.";
 "welcome.step.ready.title" = "Tudo pronto";
