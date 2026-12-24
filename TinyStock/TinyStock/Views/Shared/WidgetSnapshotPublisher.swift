@@ -42,7 +42,7 @@ struct WidgetSnapshotPublisher: ViewModifier {
 
     private func publish() {
         // Só lê o banco; um erro aqui deixa o widget com o retrato anterior, sem atrapalhar o app.
-        try? WidgetSnapshotStore.publish(storeID: storeSession.selectedStoreID, accentColorRaw: accentRaw, in: modelContext)
+        _ = try? WidgetSnapshotStore.publish(storeID: storeSession.selectedStoreID, accentColorRaw: accentRaw, in: modelContext)
         WidgetCenter.shared.reloadAllTimelines()
     }
 }
