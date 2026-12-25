@@ -68,7 +68,10 @@ struct TinyStockApp: App {
                     MainView()
                         .modifier(OrderReminderLifecycle(coordinator: reminderCoordinator))
                 } else {
-                    WelcomeView { didCompleteWelcome = true }
+                    WelcomeView {
+                        HomeHeroView.playEntranceAfterWelcome()
+                        didCompleteWelcome = true
+                    }
                 }
             }
             .animation(.easeInOut(duration: 0.5), value: didCompleteWelcome)

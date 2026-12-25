@@ -21,14 +21,21 @@ struct HomeHeroView: View {
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Query private var orders: [SalesOrder]
-    /// As barras crescem so na primeira vez que a caixa aparece; ao entrar e sair do Editar ela e recriada.
-    @MainActor private static var hasGrown = false
-    @State private var growth: CGFloat = HomeHeroView.hasGrown ? 1 : 0
+    /// Quando as barras crescem: na primeira vez que a caixa aparece e ao sair das boas-vindas. Fora disso ela
+    /// ja nasce pronta, porque e recriada ao entrar e sair do Editar.
+    private enum Entrance { case launch, afterWelcome, done }
+    @MainActor private static var entrance = Entrance.launch
+    @State private var growth: CGFloat = HomeHeroView.entrance == .done ? 1 : 0
     @State private var showsInfo = false
     /// Altura do balão da caixa; acompanha o tamanho do texto.
     @ScaledMetric(relativeTo: .body) private var infoHeight: CGFloat = 292
     /// Sobe a cada toque e dispara a quicada da caixa.
     @State private var bounceTrigger = 0
+
+    /// Chamado ao concluir as boas-vindas, antes de a Inicio aparecer.
+    @MainActor static func playEntranceAfterWelcome() {
+        entrance = .afterWelcome
+    }
 
     init(storeID: UUID, products: [Product], variants: [ProductVariant]) {
         self.products = products
@@ -82,11 +89,15 @@ struct HomeHeroView: View {
         .frame(maxWidth: .infinity)
         .onAppear {
             guard growth == 0 else { return }
-            Self.hasGrown = true
+            // Espera as boas-vindas terminarem de sumir (0,5 s no TinyStockApp), para a subida ser vista.
+            // Ali a subida tambem e um pouco mais lenta.
+            let isAfterWelcome = Self.entrance == .afterWelcome
+            Self.entrance = .done
             if reduceMotion {
                 growth = 1
             } else {
-                withAnimation(.spring(response: 0.7, dampingFraction: 0.8).delay(0.15)) { growth = 1 }
+                withAnimation(.spring(response: isAfterWelcome ? 0.9 : 0.7, dampingFraction: 0.8)
+                    .delay(isAfterWelcome ? 0.6 : 0.15)) { growth = 1 }
             }
         }
     }
